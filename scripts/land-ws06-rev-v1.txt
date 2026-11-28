@@ -1,0 +1,222 @@
+---
+id: land-ws06-rev-v1
+unit: u-bpp-Land-06
+guide_hash: e77848b6cf
+made: 2026-11-28T21:44:14+00:00
+kind: revision
+title: Land WS06 · Revision · 22 min
+map:
+- Registered land: the first question and priority
+- Registrable dispositions: legal interests
+- Equitable interests protected by entry: notices and restrictions
+- Overreaching
+- Overriding interests
+- Unregistered land: first registration and the pre- and post-1926 rules
+- Land charges
+- The doctrine of notice
+- Outside the sessions: adverse possession, equities, rectification and notices
+recap:
+- A registrable disposition for value, once registered, beats every interest neither protected on the register nor overriding, whatever the buyer knew.
+- In registered land, an express easement or legal charge operates at law only once registered; until then it is at best equitable.
+- A notice can't protect a beneficial interest under a trust of land: that needs a restriction ensuring overreaching, or actual occupation.
+- Pay at least two trustees or a trust corporation and beneficial interests are overreached, occupation or not; pay a single trustee and they aren't.
+- A proprietary interest overrides, for the part occupied only, if its holder is in actual occupation at the disposition, unless it is overreached or one of four exceptions applies.
+- Legal interests bind everyone, except a puisne mortgage, which binds a purchaser only if registered; registrable equitable interests bind a buyer only if registered as land charges; residual ones depend on the doctrine of notice.
+- An unregistered land charge is void against the purchaser its class protects, whatever that purchaser knew, but it still binds a donee.
+- A bona fide purchaser for value of a legal estate without actual, constructive or imputed notice takes free of an equitable interest; anyone else is bound.
+- Twelve years' adverse possession extinguishes an unregistered title; ten years on registered land only lets the squatter apply to be registered.
+summary: First ask whether title is registered: there, a registered buyer for value takes free of anything neither protected on the register nor overriding; in unregistered land, ask whether the right is legal, a registrable land charge or left to the doctrine of notice.
+invented:
+- Dan
+- Kim
+- Ana
+- Rosa
+- Lena
+- Sam
+- Jo
+guide_only:
+- P:LL-1.4-02 (the four things a registered buyer for value still takes subject to)
+- P:LL-1.2-04 (the three stages of buying land)
+- P:LL-2.1.1-01 (the estates that can be registered with their own title)
+- P:LL-1.3-02 (the three steps that make an expressly created interest legal)
+- P:LL-2.1.3-08 (the list of interests needing protection on the register)
+- P:LL-2.1.3-07 (an equitable easement binds only if protected by a notice)
+- P:LL-2.1.2-05 (the other interests a notice cannot protect)
+- P:LL-1.4-09 (the interests overreaching never catches)
+- P:LL-2.1.3-09 (an occupier whose interest is not a trust interest)
+- P:LL-2.1.3-04 (what counts as actual occupation)
+- P:LL-2.1.3-06 (which legal easements override)
+- add:6 (the period of use that lets a legal easement override)
+- P:LL-2.2.1-03 (a first legal mortgagee kept the title deeds)
+- P:LL-2.2.3-05 (the doctrine of notice has no role in registered land)
+- P:NEW-LL-03 (the transitional rule for squatters on registered land)
+- add:12 (the transitional date for squatters on registered land)
+- P:LL-1.3-10 (equities and rights of pre-emption in registered land)
+- P:LL-2.1.1-07 (rectification and indemnity)
+- P:LL-2.1.2-02 (agreed and unilateral notices)
+- P:NEW-LL-04 (the constructive trust exception to the priority rule)
+---
+## Map
+Will: Land law, and enforcement: when does an existing interest bind someone who acquires the land? Nine areas, in three parts. Enforcement over registered land: priority, registrable dispositions and protection by entry, then overreaching and overriding interests. Enforcement over unregistered land: which rights bind, land charges and the doctrine of notice. Last, extra topics outside those two, chiefly adverse possession.
+Hannah: A warm-up from last time: a lease for more than seven years is granted by deed out of a registered title but never registered; is it legal?
+Will (scenario pause): <think>
+Will: It isn't. The tempting answer is that the deed makes it legal, but until the grant is completed by registration it takes effect in equity only.
+Hannah: Yes: without registration, that lease is only equitable.
+## Block 1: Registered land: the first question and priority
+Will: Registered land first, and the first question: is title registered or unregistered? Registered land uses register entries and overriding interests. Unregistered land uses legal or equitable status, land charges and the doctrine of notice.
+Hannah: Who gets priority in registered land?
+Will: A registrable disposition for valuable consideration, once registered, takes priority over any interest not protected on the register at the time and not overriding. That covers a transfer, a lease over seven years or a legal charge. The buyer's actual knowledge of an unprotected interest is irrelevant.
+Hannah: Does a donee get that priority?
+Will: A volunteer, taking by gift or inheritance, gets none. Interests rank in order of creation, so a donee is bound by all existing interests, protected or not. Priority needs a registrable disposition for valuable consideration completed by registration, with one addition.
+Hannah: What is that one addition?
+Will: A short legal lease. The length is seven years or less. Its grant for value isn't a registrable disposition, but is treated as if registered, so the tenant takes free of earlier interests neither protected nor overriding.
+Hannah (summing up): A registrable disposition for value, once registered, beats every interest neither protected on the register nor overriding, whatever the buyer knew.
+Will: Yes: value plus registration gives priority, and knowledge is irrelevant.
+## Block 2: Registrable dispositions: legal interests
+Hannah: Before registrable dispositions, a question on priority: Dan buys and registers a registered house, knowing of an unprotected estate contract whose holder isn't in occupation; is he bound?
+Will (scenario pause): <think>
+Will: He isn't. The tempting answer is that his knowledge binds him, but actual knowledge is irrelevant: the contract was neither protected nor overriding.
+Hannah: Yes: priority turned on the register, not on what Dan knew.
+Will: Now registrable dispositions, the legal interests: which dealings take effect at law only once registered? For leases, the figure is more than seven years. The grant of a legal lease that long is a registrable disposition, and a legal lease with more than seven years left to run can be registered with its own title.
+Hannah: How is an express easement or a legal charge completed?
+Will: Each operates at law only once registered. For an easement, that means a notice on the servient title and, if the dominant estate is registered, its proprietor entered as proprietor of the easement. For a charge, the lender is entered as proprietor of the charge.
+Hannah (summing up): In registered land, an express easement or legal charge operates at law only once registered; until then it is at best equitable.
+Will: Yes: registration, not the deed alone, makes them legal.
+## Block 3: Equitable interests protected by entry: notices and restrictions
+Hannah: Before notices and restrictions, a question on registrable dispositions: Kim grants a right of way by deed over her registered land, but nothing is entered on her title; is it legal?
+Will (scenario pause): <think>
+Will: It isn't. The tempting answer is that the deed makes it legal, but an express easement over a registered estate operates at law only once registered.
+Hannah: Right: the missing step was the entry on Kim's title.
+Will: Now equitable interests protected by entry on the register: how does a notice or a restriction make an interest bind a buyer? A notice, agreed or unilateral, protects a third-party interest that burdens the title. There are many, including restrictive covenants, equitable easements, estate contracts and options.
+Hannah: Which other interests can a notice protect?
+Will: Equitable leases, rights of pre-emption and home rights. A notice protects priority if the interest is valid, but it doesn't make an invalid interest valid.
+Hannah: Is there anything a notice can't protect?
+Will: Yes, including two to learn. First, a short lease. A lease of three years or less, not required to be registered, can't be protected by a notice. Second, any beneficial interest under a trust of land.
+Hannah: Then how is that trust interest protected?
+Will: If at all, by a restriction ensuring overreaching, or it binds as an overriding interest through actual occupation. A restriction regulates dealings with the registered estate, and it is the method for protecting these trust interests. For example, the standard one bars a disposition by a sole proprietor, other than a trust corporation, under which capital money arises, unless authorised by the court.
+Hannah (summing up): A notice can't protect a beneficial interest under a trust of land: that needs a restriction ensuring overreaching, or actual occupation.
+Will: Yes: notices for third-party burdens, restrictions for trust interests.
+## Block 4: Overreaching
+Hannah: Before overreaching, a question on notices and restrictions: Ana has a beneficial interest under a trust of a registered house; can a notice protect it?
+Will (scenario pause): <think>
+Will: It can't. The tempting answer is a notice, but that suits third-party burdens. Ana's protection, if any, is a restriction ensuring overreaching, or actual occupation.
+Hannah: Right: a restriction, not a notice, was the entry open to Ana.
+Will: Now overreaching: when does a buyer or lender take free of beneficial interests under a trust of land? The number to learn is at least two trustees. When the capital money is paid to that many trustees, or to a trust corporation, those interests are detached from the land and attach to the proceeds. So the buyer or lender takes free, whether or not the beneficiaries are in occupation.
+Hannah: What happens when the money goes to a single trustee?
+Will: Overreaching doesn't occur. The beneficiary's interest then binds the buyer or lender if it is overriding, through actual occupation, or in unregistered land under the doctrine of notice.
+Hannah (summing up): Pay at least two trustees or a trust corporation and beneficial interests are overreached, occupation or not; pay a single trustee and they aren't.
+Will: Yes: two trustees or a trust corporation, and the buyer takes free.
+## Block 5: Overriding interests
+Hannah: Before overriding interests, a question mixing overreaching and occupation: a lender pays two registered owners, who hold on trust for themselves and Rosa, who lives there; is the lender bound?
+Will (scenario pause): <think>
+Will: It isn't. The tempting answer is that her occupation makes the interest overriding, but two trustees received the money, so it was overreached.
+Hannah: Yes: payment to two trustees meant occupation couldn't save Rosa's interest.
+Will: Now overriding interests: which interests bind a buyer of registered land although they aren't on the register? There are three main kinds: legal leases of seven years or less, the interests of persons in actual occupation, and legal easements and profits that qualify. There are others too, including customary and public rights, local land charges, and mines and minerals.
+Hannah: Why does the short legal lease override?
+Will: It can't be registered with its own title. The limit is seven years or less. So it is an overriding interest if it is legal. The special cases that can be registered include right-to-buy leases, and reversionary leases taking effect more than three months after grant.
+Hannah: What is the basic rule on actual occupation?
+Will: A person with a proprietary interest, in actual occupation of the land at the time of the disposition, has an overriding interest in so far as they occupy the land. So it covers only the part occupied, and it protects only a proprietary interest held by the occupier.
+Hannah: Where does that leave a licensee living there?
+Will: With nothing to override, even in actual occupation, whether the licence is bare or contractual, like a relative allowed to live there rent-free. That changes only where an estoppel or constructive trust gives them a proprietary interest. And home rights are excluded by statute.
+Hannah: When must the occupation exist?
+Will: At the date of the disposition, meaning completion of the transfer or mortgage, and the interest must exist then too. And a beneficiary whose interest is overreached isn't protected, even in occupation.
+Hannah: Which occupiers do the exceptions leave unprotected?
+Will: There are four exceptions. One: Settled Land Act interests. Two: an occupier who was asked before the disposition and failed to disclose the right when reasonably expected to.
+Hannah: What are the third and fourth?
+Will: Three: occupation that wasn't obvious on a reasonably careful inspection at the time, unless the buyer actually knew of the interest. Four: a lease granted to take effect in possession over three months after grant and not yet in possession.
+Hannah (summing up): A proprietary interest overrides, for the part occupied only, if its holder is in actual occupation at the disposition, unless it is overreached or one of four exceptions applies.
+Will: Yes: a proprietary interest plus actual occupation at the disposition, for the part occupied only, unless overreached or excepted.
+## Block 6: Unregistered land: first registration and the pre- and post-1926 rules
+Hannah: Before unregistered land, a question on overriding interests: Lena's mother lives in Lena's registered flat purely by permission, and Lena sells; does the mother's occupation bind the buyer?
+Will (scenario pause): <think>
+Will: It doesn't. The tempting answer is that occupation alone binds the buyer, but she is a licensee, with no proprietary interest and so nothing to override.
+Hannah: Right: occupation protects a proprietary interest, and a bare licence isn't one.
+Will: Now unregistered land: first registration, then which rights bind a buyer. A conveyance by deed transfers the legal title, but a sale triggers compulsory first registration. The time limit is two months. The buyer must apply within it, sending the deeds with the application.
+Hannah: When do those two months start to run?
+Will: From completion of the sale.
+Hannah: What happens when the buyer misses that deadline?
+Will: The transfer becomes void as to the legal estate. Legal title reverts to the seller, who holds it on bare trust for the buyer. A late application can still be accepted, though.
+Hannah: How do I tell whether a right binds a buyer?
+Will: Sort it into one of three kinds. One: legal interests bind everyone. The exception is a puisne mortgage, a legal mortgage not protected by deposit of title deeds, which must be registered as a Class C one land charge. Two: a registrable equitable interest binds a buyer only if it is registered as a land charge against the estate owner's name. Three: residual equitable interests depend on the doctrine of notice.
+Hannah (summing up): Legal interests bind everyone, except a puisne mortgage, which binds a purchaser only if registered; registrable equitable interests bind a buyer only if registered as land charges; residual ones depend on the doctrine of notice.
+Will: Yes: whether the right is legal, registrable or residual decides which rule applies to the buyer.
+## Block 7: Land charges
+Hannah: Before land charges, a question on unregistered land: a buyer of unregistered land had no idea a neighbour holds a legal easement over it; is the buyer bound?
+Will (scenario pause): <think>
+Will: The buyer is bound. The tempting answer is that a buyer without notice takes free, but notice matters only for residual equitable interests, and legal interests bind everyone.
+Hannah: Yes: the easement was legal, so the buyer's ignorance didn't matter.
+Will: Now land charges: which interests must be registered, and what follows when they aren't? Start with mortgages. A legal mortgage not protected by deposit of deeds is a puisne mortgage, and it must be registered as a Class C one land charge to bind a purchaser.
+Hannah: Which classes of land charge matter?
+Will: Six, all registered against the name of the estate owner, not against the land. C one is the puisne mortgage. C three is a general equitable charge. C four is an estate contract, such as a contract to buy, an option, a right of pre-emption or a contract for a lease.
+Hannah: What are the other three classes?
+Will: D two is a restrictive covenant created after 1925, other than one between lessor and lessee. D three is an equitable easement created after 1925. And Class F is the home rights of a non-owning spouse or civil partner.
+Hannah: What about covenants and equitable easements from before 1926?
+Will: Those aren't registrable land charges, so they depend on the doctrine of notice.
+Hannah: How are those home rights protected in registered land?
+Will: By a notice, where unregistered land uses the Class F land charge. They are never overriding, even if the spouse is in actual occupation.
+Hannah: What does registering a land charge achieve?
+Will: Registration is deemed actual notice to all persons for all purposes connected with the land. So a registered charge binds a buyer whether or not they knew of it or searched. But a clear official search certificate is conclusive in the buyer's favour.
+Hannah: What happens to a charge that was never registered?
+Will: It is void against a purchaser, and which purchaser depends on the class. An unregistered C four or Class D charge is void against a purchaser for money or money's worth of a legal estate. An unregistered C one, or one in the other classes, is void against a purchaser for value of any interest. Either way, the buyer's knowledge and good faith are irrelevant.
+Hannah: Does that voidness help someone given the land?
+Will: It doesn't. A gift recipient isn't a purchaser, so they are bound by an unregistered land charge, because the voidness rule protects purchasers only.
+Hannah (summing up): An unregistered land charge is void against the purchaser its class protects, whatever that purchaser knew, but it still binds a donee.
+Will: Yes: only purchasers gain from a failure to register.
+## Block 8: The doctrine of notice
+Hannah: Before the doctrine of notice, a question on land charges: Sam's option over unregistered land was never registered, and the owner gives the land to her son; is the son bound?
+Will (scenario pause): <think>
+Will: He is bound. The tempting answer is that failing to register always defeats the charge, but it is void only against a purchaser, and the son is a gift recipient.
+Hannah: Right: the voidness rule protects purchasers only, and the son paid nothing.
+Will: Now the doctrine of notice: when does a buyer of unregistered land take free under it? It still governs equitable interests that are neither registrable land charges nor overreachable. There are four. One: restrictive covenants and equitable easements from before 1926. Two: beneficial interests under a trust where only one trustee received the money. Three: equitable rights from estoppel. Four: equitable rights of entry.
+Hannah: Who takes free of those interests?
+Will: A bona fide purchaser for value of a legal estate without notice takes free of an equitable interest. Anyone else is bound, which means a donee, a buyer with notice or a buyer of an equitable interest.
+Hannah: What kinds of notice are there?
+Will: Three: actual, constructive and imputed. Constructive notice is what the buyer would have learned from the inquiries and inspections, of land and title, that ought reasonably to have been made. An occupier's presence usually puts the buyer on inquiry. Imputed notice is what the buyer's solicitor or agent, in the same transaction, knew or would have learned by such inquiries.
+Hannah: Can the interest revive against a later owner who knows of it?
+Will: Generally it can't. Once a bona fide purchaser takes free, anyone deriving title from them also takes free, even with notice. The exception is a successor who is the original trustee who disposed of the property in breach of trust, who holds it on the trust again.
+Hannah (summing up): A bona fide purchaser for value of a legal estate without actual, constructive or imputed notice takes free of an equitable interest; anyone else is bound.
+Will: Yes: a legal estate, value, good faith and none of the three kinds of notice.
+## Block 9: Outside the sessions: adverse possession, equities, rectification and notices
+Hannah: Before adverse possession, a question on the doctrine of notice: a buyer of unregistered land knows nothing of a covenant from before 1926, but her solicitor learned of it in the same transaction; is she bound?
+Will (scenario pause): <think>
+Will: She is bound. The tempting answer is that she takes free because she personally knew nothing, but what her solicitor knew in the same transaction is imputed notice.
+Hannah: Yes: her solicitor's knowledge in that transaction counted as her notice.
+Will: Now, from the extra topics, adverse possession: how does a squatter gain title? In unregistered land the period is twelve years. After that, the paper owner's title is extinguished. In registered land the period is ten years, and after it the squatter may apply to be registered.
+Hannah: What happens once the squatter applies?
+Will: The owner is notified. If it objects, the squatter succeeds only on one of three conditions. One: estoppel. Two: some other right to the land. Three: a reasonable mistaken belief for ten years about a boundary with adjoining land.
+Hannah (summing up): Twelve years' adverse possession extinguishes an unregistered title; ten years on registered land only lets the squatter apply to be registered.
+Will: Yes: extinguished in unregistered land, but only an application in registered land.
+## Recap
+Hannah: A last question, on adverse possession: after ten years on registered land Jo applies to be registered, the owner objects, and none of the three conditions applies; does Jo get the title?
+Will (scenario pause): <think>
+Will: Jo doesn't. The tempting answer is that time alone extinguishes the owner's title, but that is the unregistered rule; here the objection defeats Jo.
+Hannah: Right: on registered land, time alone gave Jo only the chance to apply.
+Hannah: What's the summary for priority?
+Will (quick-fire pause): <think>
+Will: A registrable disposition for value, once registered, beats every interest neither protected on the register nor overriding, whatever the buyer knew.
+Hannah: What's the summary for registrable dispositions?
+Will (quick-fire pause): <think>
+Will: In registered land, an express easement or legal charge operates at law only once registered; until then it is at best equitable.
+Hannah: What's the summary for notices and restrictions?
+Will (quick-fire pause): <think>
+Will: A notice can't protect a beneficial interest under a trust of land: that needs a restriction ensuring overreaching, or actual occupation.
+Hannah: What's the summary for overreaching?
+Will (quick-fire pause): <think>
+Will: Pay at least two trustees or a trust corporation and beneficial interests are overreached, occupation or not; pay a single trustee and they aren't.
+Hannah: What's the summary for overriding interests?
+Will (quick-fire pause): <think>
+Will: A proprietary interest overrides, for the part occupied only, if its holder is in actual occupation at the disposition, unless it is overreached or one of four exceptions applies.
+Hannah: What's the summary for rights in unregistered land?
+Will (quick-fire pause): <think>
+Will: Legal interests bind everyone, except a puisne mortgage, which binds a purchaser only if registered; registrable equitable interests bind a buyer only if registered as land charges; residual ones depend on the doctrine of notice.
+Hannah: What's the summary for land charges?
+Will (quick-fire pause): <think>
+Will: An unregistered land charge is void against the purchaser its class protects, whatever that purchaser knew, but it still binds a donee.
+Hannah: What's the summary for the doctrine of notice?
+Will (quick-fire pause): <think>
+Will: A bona fide purchaser for value of a legal estate without actual, constructive or imputed notice takes free of an equitable interest; anyone else is bound.
+Hannah: What's the summary for adverse possession?
+Will (quick-fire pause): <think>
+Will: Twelve years' adverse possession extinguishes an unregistered title; ten years on registered land only lets the squatter apply to be registered.
+Hannah: And what is the whole workshop in one sentence?
+Will: First ask whether title is registered: there, a registered buyer for value takes free of anything neither protected on the register nor overriding; in unregistered land, ask whether the right is legal, a registrable land charge or left to the doctrine of notice.

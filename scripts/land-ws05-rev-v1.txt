@@ -1,0 +1,172 @@
+---
+id: land-ws05-rev-v1
+unit: u-bpp-Land-05
+guide_hash: f61e440583
+made: 2026-11-28T21:44:14+00:00
+kind: revision
+title: Land WS05 · Revision · 18 min
+map:
+- Registered land: the three categories of interest
+- Priority: the basic rule (s28) and dispositions for valuable consideration (s29)
+- Registrable dispositions
+- Interests protected by an entry: notices and restrictions
+- Overreaching
+- Overriding interests
+recap:
+- First ask whether title is registered: if so, register entries and overriding interests decide whether a buyer is bound.
+- A donee, or one paying only a nominal sum, is bound by all earlier interests; a registered disposition for value beats any not then protected or overriding, even if known.
+- Out of a registered title, a lease over seven years takes effect only in equity until registered; a legal lease granted for seven years or less overrides, save special cases.
+- A beneficial interest under a trust of land can't be protected by a notice: if protected at all, it's by a restriction ensuring overreaching, or it overrides through actual occupation.
+- Capital money paid to at least two trustees or a trust corporation overreaches beneficial interests under a trust of land, even if the beneficiaries are in occupation.
+- A proprietary interest that isn't overreached overrides if its holder is in actual occupation at the disposition, only for the part occupied, and unless an exception applies.
+summary: A registered disposition for value beats any interest not then protected on the register and not overriding, even one the buyer knew of; a donee is bound by all earlier interests; and an overreached trust interest can't override through occupation.
+invented:
+- Dev
+- Mara
+- Omar
+- Priya
+- Lena
+- Ravi
+guide_only:
+- P:LL-2.1.1-04 (the register's three parts, taught in the first land workshop)
+- P:LL-4.3-04 (the four conditions for a covenant's burden to run in equity, taught with freehold covenants)
+- add:6 (the post-1925 land charge figure, which belongs to that covenant rule)
+- P:LL-2.1.2-06 (what registration of an express legal easement or legal charge involves, taught with easements; the rule that each must be registered is said)
+- P:LL-2.1.1-01 (the estates that can be registered with their own title, taught in the first land workshop)
+- P:LL-2.1.3-07 (an equitable easement binds a buyer only by notice, taught with easements)
+---
+## Map
+Will: Today's big question: when is a new owner of registered land bound by an earlier interest? Six areas: registered title, priority and registrable dispositions; then notices and restrictions, overreaching and overriding interests.
+Hannah: So which of those six areas do we start with?
+## Block 1: Registered land: the three categories of interest
+Will: Now, registered land and what binds a buyer. First ask whether title is registered or unregistered. Registered land uses its own statutory scheme: register entries and overriding interests. Unregistered land uses legal or equitable status, the Land Charges Act and the doctrine of notice.
+Hannah: Which interests need protection on the register to bind a buyer?
+Will: Three need registration itself: legal leases over seven years, legal charges and express easements.
+Hannah: And what are the others?
+Will: Restrictive covenants, estate contracts and options, equitable easements and home rights. Equitable leases too, unless the holder is an occupier.
+Hannah (summing up): First ask whether title is registered: if so, register entries and overriding interests decide whether a buyer is bound.
+Will: Yes: registered title means the register and overriding interests decide.
+## Block 2: Priority: the basic rule (s28) and dispositions for valuable consideration (s29)
+Hannah: Before priority, a question on registered title: Dev is buying a registered house. Does the doctrine of notice decide whether an earlier interest binds him?
+Will (scenario pause): <think>
+Will: No. Title is registered, so register entries and overriding interests decide. The tempting answer is notice, but that belongs to unregistered land.
+Hannah: Right: for Dev it's the register and overriding interests.
+Will: Now, priority: when does a new owner take free of an earlier interest? The basic rule is that interests rank in order of creation. So a volunteer who takes by gift or inheritance is bound by all existing interests, protected or not.
+Hannah: And what if the new owner paid just a pound?
+Will: Then they're treated like a donee. Valuable consideration doesn't include marriage consideration or a nominal sum in money, so the basic rule applies.
+Hannah: So who gets the special priority instead?
+Will: Only a registrable disposition for valuable consideration, completed by registration. It takes subject only to four things. One, registered charges and interests protected by a notice on the burdened title. Two, overriding interests.
+Hannah: And what are the third and fourth?
+Will: Three, interests that appear from the register to be excepted from the effect of registration. Four, on a lease, interests incident to the lease. Everything else loses priority to it.
+Hannah: Does it matter that the buyer knew of the interest?
+Will: No: once registered, a transfer for valuable consideration takes priority over any interest not protected on the register at the time and not overriding. So does a lease over seven years or a legal charge. The buyer's actual knowledge of an unprotected interest is irrelevant. Say a buyer pays the price and is registered: an earlier restrictive covenant with no notice doesn't bind that buyer, who knew of it.
+Hannah: What about a short lease, which isn't a registrable disposition?
+Will: The grant for value of a legal lease of seven years or less is treated as if registered. So the tenant takes free of earlier interests that are neither protected nor overriding.
+Hannah (summing up): A donee, or one paying only a nominal sum, is bound by all earlier interests; a registered disposition for value beats any not then protected or overriding, even if known.
+Will: Yes: no value, bound by everything; value plus registration beats an interest neither protected nor overriding.
+## Block 3: Registrable dispositions
+Hannah: Before registrable dispositions, a question on priority: Mara is given a registered house. An earlier option to buy it was never protected on the register. Is she bound?
+Will (scenario pause): <think>
+Will: Yes. A donee is bound by all existing interests, protected or not. The tempting answer is that an unprotected interest loses priority, but that's only against a registered disposition for valuable consideration.
+Hannah: Right: a gift leaves Mara bound, protected or not.
+Will: Now, registrable dispositions: which dealings must be registered? A registrable disposition doesn't operate at law until it meets the registration requirements. That covers a transfer, a lease over seven years, an express legal easement and a legal charge.
+Hannah: Is anything else a registrable disposition?
+Will: Yes: the express grant or reservation of a legal rentcharge or a legal right of entry out of a registered estate. That doesn't operate at law until completed by registration either.
+Hannah: So where's the line for leases?
+Will: The grant of a lease of more than seven years out of a registered title must be completed by registration: the lease gets its own title and a notice on the landlord's title. Until registered, it takes effect in equity only.
+Hannah: And what about a lease at or under that line?
+Will: A legal lease of seven years or less is an overriding interest and needn't be registered. That means one granted, not assigned. In fact it can't be substantively registered, except in special cases such as a right-to-buy lease, or a reversionary lease taking effect more than three months after grant.
+Hannah: And is the line under seven years, or seven and under?
+Will: Seven years or less, not less than seven: that's the trap. So a legal lease granted for exactly seven years isn't a registrable disposition, and it overrides, save those special cases.
+Hannah: Can a short lease be noted on the register?
+Will: A lease of over three years can be protected by a notice. And the grant of a lease over seven years out of unregistered land triggers first registration.
+Hannah (summing up): Out of a registered title, a lease over seven years takes effect only in equity until registered; a legal lease granted for seven years or less overrides, save special cases.
+Will: Yes: over seven, register or stay equitable; seven or less, if legal and granted, overrides, save special cases.
+## Block 4: Interests protected by an entry: notices and restrictions
+Hannah: Before notices and restrictions, a question on leases: Omar is granted a legal lease of a registered shop for exactly seven years, and nothing is registered. Does it bind a buyer of the freehold?
+Will (scenario pause): <think>
+Will: Yes. A legal lease granted for seven years or less is an overriding interest. The tempting answer is that a seven-year lease needs registration, but that's only a lease of more than seven.
+Hannah: Right: exactly seven is seven or less, so Omar's lease overrides.
+Will: Now, entries on the register: notices and restrictions. A notice, agreed or unilateral, protects a third-party interest that burdens the title. Examples include restrictive covenants, equitable easements, and estate contracts and options.
+Hannah: And which other interests can be noted?
+Will: Equitable leases, rights of pre-emption and home rights. But a notice protects priority only if the interest is valid: it doesn't make an invalid interest valid.
+Hannah: Now, what can't be protected by a notice?
+Will: Here's the deciding rule: beneficial interests under a trust of land can't be. They're protected, if at all, by a restriction ensuring overreaching. Or they bind as overriding interests through actual occupation.
+Hannah: Is anything else excluded from notices?
+Will: Yes: a lease of three years or less that isn't required to be registered, restrictive covenants between landlord and tenant relating to the demised premises, and certain other interests.
+Hannah: And what does a restriction do?
+Will: It regulates dealings with the registered estate, and it's the method for protecting beneficial interests under a trust of land.
+Hannah: Can a restriction stop a disposition altogether, or only set conditions?
+Will: Altogether: a restriction may prohibit the entry of any disposition, or of a specified kind. It may do so indefinitely, for a specified period or until a specified event.
+Hannah (summing up): A beneficial interest under a trust of land can't be protected by a notice: if protected at all, it's by a restriction ensuring overreaching, or it overrides through actual occupation.
+Will: Yes: a trust interest can't be noted, so it's a restriction or occupation.
+## Block 5: Overreaching
+Hannah: Before overreaching, a question on notices: Priya has a beneficial interest under a trust of a registered house in her partner's sole name. Can a notice protect it?
+Will (scenario pause): <think>
+Will: No. A beneficial interest under a trust of land can't be protected by a notice. The tempting answer is yes, because a notice protects interests burdening the title. But hers needs a restriction ensuring overreaching, or actual occupation.
+Hannah: Right: no notice for a trust interest, only a restriction or occupation.
+Will: Now, overreaching: when does paying the purchase money free the land from a beneficiary's interest? When the capital money is paid to at least two trustees, or to a trust corporation, beneficial interests under a trust of land are detached from the land and attach to the proceeds. So the buyer or lender takes free, whether or not the beneficiaries are in occupation.
+Hannah: Is paying one person ever enough?
+Will: Yes, in one case: a sole personal representative, acting as such, can give a valid receipt. So a buyer who pays one selling in the course of administering the estate overreaches the beneficial interests.
+Hannah: And what if the money goes to a single trustee?
+Will: Then overreaching doesn't occur. The beneficiary's interest binds the buyer or lender if it's overriding through actual occupation or, in unregistered land, under the doctrine of notice.
+Hannah: Does overreaching work on a mortgage too?
+Will: Yes, and it doesn't need new money to be paid at the time: a mortgage securing existing debts still overreaches if it's granted by two trustees.
+Hannah: Which interests can be overreached?
+Will: Only beneficial interests under a trust of land. Never legal interests, and never commercial equitable interests. Those are equitable easements and restrictive covenants, plus estate contracts and options, and equitable leases.
+Hannah: So how do those interests bind a buyer?
+Will: Under the ordinary rules. In registered land, by registration, notice or overriding status. In unregistered land, by legal status, land charge registration or notice.
+Hannah (summing up): Capital money paid to at least two trustees or a trust corporation overreaches beneficial interests under a trust of land, even if the beneficiaries are in occupation.
+Will: Yes: who received the money decides it, and occupation doesn't save an overreached beneficiary.
+## Block 6: Overriding interests
+Hannah: Before overriding interests, a question mixing overreaching and occupation: two trustees mortgage a registered house to secure existing debts, with no new money. Lena, a beneficiary, lives there. Is the lender bound?
+Will (scenario pause): <think>
+Will: No. A mortgage granted by two trustees overreaches even without new money, so the lender takes free. The tempting answer is that her occupation makes her interest override, but occupation doesn't protect an overreached interest.
+Hannah: Right: two trustees, so Lena is overreached, new money or not.
+Will: Now, overriding interests: what binds a buyer or lender without being on the register? There are four kinds. One, legal leases of seven years or less. Two, the interests of persons in actual occupation. Three, legal easements and profits that qualify. Four, some others: customary and public rights, local land charges, and mines and minerals.
+Hannah: What does the occupation rule give an occupier?
+Will: A person with a proprietary interest, in actual occupation of the land at the time of the disposition, has an overriding interest in so far as they occupy the land: only the part occupied.
+Hannah: Will any right do for an occupier?
+Will: No: the rule protects only a proprietary interest held by the occupier. A licensee, bare or contractual, has nothing to override even if in actual occupation. That's so unless an estoppel or constructive trust gives them a proprietary interest. And home rights are excluded by statute.
+Hannah: Must it be a beneficial interest under a trust?
+Will: No. An occupier with an unprotected interest that isn't a beneficial trust interest, such as an option or an equitable lease, can still rely on the rule to bind the buyer.
+Hannah: And what counts as actual occupation?
+Will: It's a question of fact: physical presence with some degree of permanence and continuity, judged by what's visible on the ground. A temporary absence in hospital or a care home can still count, with an intention to return and continuing signs of occupation. Occupation through an agent or employee can count too.
+Hannah: What doesn't count as occupation?
+Will: Acts preparatory to occupation before completion, like moving furniture in or laying carpets, and a mere right to occupy.
+Hannah: And at what moment is it tested?
+Will: At the date of the disposition, meaning completion of the transfer or mortgage. The occupation must exist then, and so must the interest. And a beneficiary whose interest is overreached isn't protected, even if in occupation.
+Hannah: Now the exceptions: when does an occupier's interest not override?
+Will: There are four exceptions. One, Settled Land Act interests. Two, an occupier who was asked before the disposition and failed to disclose the right when reasonably expected to.
+Hannah: And which are the last two exceptions?
+Will: Three, occupation that wasn't obvious on a reasonably careful inspection at the time, unless the buyer actually knew of the interest. Four, a lease granted to take effect in possession over three months after grant, and not yet in possession.
+Hannah: And when does a legal easement override?
+Will: Only if the buyer actually knew of it, it would have been obvious on a reasonably careful inspection, or it was exercised in the year before the disposition. And an express legal easement granted out of registered land must be completed by registration, so in practice only implied or prescriptive ones override this way.
+Hannah (summing up): A proprietary interest that isn't overreached overrides if its holder is in actual occupation at the disposition, only for the part occupied, and unless an exception applies.
+Will: Yes: a proprietary interest, not overreached, with occupation at the disposition and no exception.
+## Recap
+Hannah: One last question, on occupiers: Ravi has an unprotected equitable lease of a registered flat and lives there. Before buying for value, the buyer asks what rights he has, and he says none. Is the buyer bound?
+Will (scenario pause): <think>
+Will: No. An occupier who is asked before the disposition, and fails to disclose the right when reasonably expected to, is within an exception. The tempting answer is yes, because he has a proprietary interest and is in actual occupation, but the exception applies.
+Hannah: Right: Ravi was asked and didn't disclose, so his lease doesn't override.
+Will: Now the quick-fire round.
+Hannah: What's the summary for registered title?
+Will (quick-fire pause): <think>
+Will: First ask whether title is registered: if so, register entries and overriding interests decide whether a buyer is bound.
+Hannah: What's the summary for priority?
+Will (quick-fire pause): <think>
+Will: A donee, or one paying only a nominal sum, is bound by all earlier interests; a registered disposition for value beats any not then protected or overriding, even if known.
+Hannah: What's the summary for registrable dispositions?
+Will (quick-fire pause): <think>
+Will: Out of a registered title, a lease over seven years takes effect only in equity until registered; a legal lease granted for seven years or less overrides, save special cases.
+Hannah: What's the summary for notices and restrictions?
+Will (quick-fire pause): <think>
+Will: A beneficial interest under a trust of land can't be protected by a notice: if protected at all, it's by a restriction ensuring overreaching, or it overrides through actual occupation.
+Hannah: What's the summary for overreaching?
+Will (quick-fire pause): <think>
+Will: Capital money paid to at least two trustees or a trust corporation overreaches beneficial interests under a trust of land, even if the beneficiaries are in occupation.
+Hannah: What's the summary for overriding interests?
+Will (quick-fire pause): <think>
+Will: A proprietary interest that isn't overreached overrides if its holder is in actual occupation at the disposition, only for the part occupied, and unless an exception applies.
+Hannah: And in one sentence, what decides most of this workshop's questions?
+Will: A registered disposition for value beats any interest not then protected on the register and not overriding, even one the buyer knew of; a donee is bound by all earlier interests; and an overreached trust interest can't override through occupation.

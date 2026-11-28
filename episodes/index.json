@@ -6925,6 +6925,82 @@
       "audioUrl": "https://github.com/zacharyselby12-oss/sqe1-listen/releases/download/audio/clp-ws01-rev-v1-b8e660f5.mp3",
       "siteAudio": "audio/clp-ws01-rev-v1-b8e660f5.mp3",
       "pubDate": "2026-11-23T08:45:03+00:00"
+    },
+    {
+      "id": "land-ws05-rev-v1",
+      "unitId": "u-bpp-Land-05",
+      "title": "Land WS05 · Revision · 18 min",
+      "guideHash": "f61e440583",
+      "script": "scripts/land-ws05-rev-v1.txt",
+      "scriptHash": "fe1355a03263",
+      "audio": "audio/land-ws05-rev-v1.mp3",
+      "recap": [
+        "First ask whether title is registered: if so, register entries and overriding interests decide whether a buyer is bound.",
+        "A donee, or one paying only a nominal sum, is bound by all earlier interests; a registered disposition for value beats any not then protected or overriding, even if known.",
+        "Out of a registered title, a lease over seven years takes effect only in equity until registered; a legal lease granted for seven years or less overrides, save special cases.",
+        "A beneficial interest under a trust of land can't be protected by a notice: if protected at all, it's by a restriction ensuring overreaching, or it overrides through actual occupation.",
+        "Capital money paid to at least two trustees or a trust corporation overreaches beneficial interests under a trust of land, even if the beneficiaries are in occupation.",
+        "A proprietary interest that isn't overreached overrides if its holder is in actual occupation at the disposition, only for the part occupied, and unless an exception applies."
+      ],
+      "map": [
+        "Registered land: the three categories of interest",
+        "Priority: the basic rule (s28) and dispositions for valuable consideration (s29)",
+        "Registrable dispositions",
+        "Interests protected by an entry: notices and restrictions",
+        "Overreaching",
+        "Overriding interests"
+      ],
+      "summary": "A registered disposition for value beats any interest not then protected on the register and not overriding, even one the buyer knew of; a donee is bound by all earlier interests; and an overreached trust interest can't override through occupation.",
+      "madeAt": "2026-11-28T21:44:14+00:00",
+      "status": "queued",
+      "pilot": false,
+      "approved": false,
+      "checks": "Revision episode written from the applied v4.3 guide (spec 2.7). Code ok (check_script_v23 0 errors; revcheck covers 59/59, about 17 min). Known-error scan: 5 hits of ke-actual-occupation-overrides-unqualified-option judged right statements by the Opus triage, cleared (the same lines re-cleared by identical text after a line shift); final scan 0 hits. Opus episode-check (4 distortions) and line-by-line check (4 findings): fixflow applied the merged fixes; one script-revise for 2 code errors; the changed-lines check failed only the warm-up (its date is not in this guide), so one targeted round removed the warm-up (optional under the spec); a fresh Opus check of those lines passed. Run r202611260020.",
+      "part": 1,
+      "of": 1,
+      "blocks": [],
+      "spec": "2.2"
+    },
+    {
+      "id": "land-ws06-rev-v1",
+      "unitId": "u-bpp-Land-06",
+      "title": "Land WS06 · Revision · 22 min",
+      "guideHash": "e77848b6cf",
+      "script": "scripts/land-ws06-rev-v1.txt",
+      "scriptHash": "4dd52e8c6840",
+      "audio": "audio/land-ws06-rev-v1.mp3",
+      "recap": [
+        "A registrable disposition for value, once registered, beats every interest neither protected on the register nor overriding, whatever the buyer knew.",
+        "In registered land, an express easement or legal charge operates at law only once registered; until then it is at best equitable.",
+        "A notice can't protect a beneficial interest under a trust of land: that needs a restriction ensuring overreaching, or actual occupation.",
+        "Pay at least two trustees or a trust corporation and beneficial interests are overreached, occupation or not; pay a single trustee and they aren't.",
+        "A proprietary interest overrides, for the part occupied only, if its holder is in actual occupation at the disposition, unless it is overreached or one of four exceptions applies.",
+        "Legal interests bind everyone, except a puisne mortgage, which binds a purchaser only if registered; registrable equitable interests bind a buyer only if registered as land charges; residual ones depend on the doctrine of notice.",
+        "An unregistered land charge is void against the purchaser its class protects, whatever that purchaser knew, but it still binds a donee.",
+        "A bona fide purchaser for value of a legal estate without actual, constructive or imputed notice takes free of an equitable interest; anyone else is bound.",
+        "Twelve years' adverse possession extinguishes an unregistered title; ten years on registered land only lets the squatter apply to be registered."
+      ],
+      "map": [
+        "Registered land: the first question and priority",
+        "Registrable dispositions: legal interests",
+        "Equitable interests protected by entry: notices and restrictions",
+        "Overreaching",
+        "Overriding interests",
+        "Unregistered land: first registration and the pre- and post-1926 rules",
+        "Land charges",
+        "The doctrine of notice",
+        "Outside the sessions: adverse possession, equities, rectification and notices"
+      ],
+      "summary": "First ask whether title is registered: there, a registered buyer for value takes free of anything neither protected on the register nor overriding; in unregistered land, ask whether the right is legal, a registrable land charge or left to the doctrine of notice.",
+      "madeAt": "2026-11-28T21:44:14+00:00",
+      "status": "queued",
+      "pilot": false,
+      "approved": false,
+      "checks": "Revision episode written from the applied v4.3 guide (spec 2.7). Code ok (check_script_v23 0 errors; revcheck covers 70/70, about 22 min). Known-error scan: 5 hits (ke-actual-occupation-overrides-unqualified-option x2, ke-ke-equitys-darling-no-trustee-exception, ke-ke-land-charge-binds-whatever-searched, ke-puisne-mortgage-covers-equitable-charges) judged right statements by the Opus triage, cleared (re-cleared by identical text after a line shift); final scan 0 hits. Opus episode-check (4 distortions, 1 omission) and line-by-line check (5 findings): fixflow applied the line-by-line fixes; one script-revise met the accuracy check findings fixflow could not place, added the omission and fixed a repeated 8-word run; a fresh Opus check of the 7 changed places passed. Run r202611260020.",
+      "part": 1,
+      "of": 1,
+      "blocks": [],
+      "spec": "2.2"
     }
   ],
   "replays": [
