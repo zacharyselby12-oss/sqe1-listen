@@ -7066,14 +7066,23 @@
       ],
       "summary": "Most questions turn on whether a statement not made in oral evidence in these proceedings is relied on for its truth and meant to be believed or acted on, making it hearsay that needs one of four routes.",
       "madeAt": "2026-11-30T21:44:20+00:00",
-      "status": "queued",
+      "status": "published",
       "pilot": false,
       "approved": false,
       "checks": "run r202611301450, new script against the guide as it now stands (old entry stamped de7f9b91cf): code ok (check_script_v23 0 errors; revcheck covers 42/42, 24.4 min); known-error scan 0 hits after Opus triage cleared 1 false match (ke-gateway-f-no-exclusion-at-all); Opus accuracy and line-by-line checks, fixflow fixes, one script-revise (code), Opus check of the changed lines, one targeted round (1 turn) and its Opus check: pass",
       "part": 1,
       "of": 1,
       "blocks": [],
-      "spec": "2.2"
+      "spec": "2.2",
+      "bytes": 12986361,
+      "seconds": 1623,
+      "words": 3242,
+      "renderedHash": "e7ccaa10e62e",
+      "renderedAt": "2026-11-30T21:45:33+00:00",
+      "voices": "pair:voice_7636x92kz2nd+voice_7hvws5hbx3yt",
+      "audioUrl": "https://github.com/zacharyselby12-oss/sqe1-listen/releases/download/audio/clp-ws07-rev-v1-c7388a0d.mp3",
+      "siteAudio": "audio/clp-ws07-rev-v1-c7388a0d.mp3",
+      "pubDate": "2026-11-30T21:45:33+00:00"
     }
   ],
   "replays": [
