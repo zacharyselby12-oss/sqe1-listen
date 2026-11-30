@@ -1,3 +1,7 @@
+> **Retired (29 Oct 2026): no run follows this file now.** Episodes are published by the "SQE1 publisher" task, which follows
+> the pipeline kit's PUBLISHER.md (its step 2a, from 30 Nov, b395, catches a stuck render with tools/render_health.py); the pipeline
+> follows the kit's RUNBOOK.md. Kept for the record.
+
 # Runbook: the producer run (08:05 London Sunday to Friday, just after Google's daily speech reset; 20:05 Saturday)
 
 For Claude. Since 21 Oct 2026 the run happens in the set-up chat: a one-off scheduled wake-up delivers it there each
