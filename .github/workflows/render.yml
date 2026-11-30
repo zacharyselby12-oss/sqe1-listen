@@ -34,6 +34,7 @@ jobs:
   check:
     # a scheduled run with nothing waiting stops here: no runner set-up, no deployment
     runs-on: ubuntu-24.04   # pinned: ubuntu-latest moved to Ubuntu 26 and the Pages upload fails there (Zac, 27 Oct 01:03)
+    timeout-minutes: 10     # b395 (r76 S3): a hung GitHub call must not hold the queue
     outputs:
       go: ${{ steps.todo.outputs.go }}
     steps:
@@ -48,13 +49,18 @@ jobs:
             echo "go=false" >> "$GITHUB_OUTPUT"; echo "nothing is waiting"
           else
             # b395: after 3 failed runs on the same commit (nothing new saved, so the same failure each time), the
-            # half-hourly retries stop: each failure emailed Zac (Sat 28-Mon 30 Nov). The 08:20 run still tries once a day,
-            # and a new commit (the publisher's next push, a fix) or Run workflow tries at once. The publisher reports it.
-            fails=$(gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/render.yml/runs?head_sha=${GITHUB_SHA}&status=failure&per_page=1" --jq .total_count 2>/dev/null || echo 0)
+            # scheduled retries stop: each failure emailed Zac (Sat 28-Mon 30 Nov). One scheduled try goes once the newest
+            # failure is 20 hours old (r76 S1: GitHub's own schedule times are unreliable), and a new commit (the publisher's
+            # next push, a fix) or Run workflow tries at once. The publisher reports a stuck render (PUBLISHER.md step 2a).
+            # Anything unreadable counts as no failures, so the run goes ahead as before.
+            info=$(timeout 30 gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/render.yml/runs?head_sha=${GITHUB_SHA}&status=failure&per_page=1" --jq '"\(.total_count) \(.workflow_runs[0].created_at // "")"' 2>/dev/null || echo "0 ")
+            fails=${info%% *}; last=${info#* }
             case "$fails" in ''|*[!0-9]*) fails=0 ;; esac
-            if [ "${{ github.event_name }}" = "schedule" ] && [ "${{ github.event.schedule }}" != "20 8 * * *" ] && [ "$fails" -ge 3 ]; then
+            lastsec=$(date -u -d "${last:-1970-01-01T00:00:00Z}" +%s 2>/dev/null || echo 0)
+            age=$(( $(date -u +%s) - lastsec ))
+            if [ "${{ github.event_name }}" = "schedule" ] && [ "$fails" -ge 3 ] && [ "$age" -lt 72000 ]; then
               echo "go=false" >> "$GITHUB_OUTPUT"
-              echo "::warning title=Render stuck::${fails} runs have failed on this commit (${GITHUB_SHA:0:7}), so the half-hourly retries stop; the 08:20 run tries once a day, and a new commit or Run workflow tries at once"
+              echo "::warning title=Render stuck::${fails} runs have failed on this commit (${GITHUB_SHA:0:7}), the last at ${last}: scheduled retries wait until 20 hours after it; a new commit or Run workflow tries at once"
             else
               echo "go=true" >> "$GITHUB_OUTPUT"
             fi

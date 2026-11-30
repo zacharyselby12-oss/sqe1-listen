@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Is the podcast render stuck? For the publisher (the kit's PUBLISHER.md step 4a; b395, Mon 30 Nov 2026).
+"""Is the podcast render stuck? For the publisher (the kit's PUBLISHER.md step 2a; b395, Mon 30 Nov 2026).
 
     python3 tools/render_health.py --tasks <dir> [--out <dir>] [--now ISO] [--failed-runs <file>]
 
@@ -7,8 +7,8 @@ Run it from the clone's root, after `git pull`. <dir>: the tracker's `tasks` rea
 as the kit's `progress.py halt-task` reads them.
 
 Stuck = episodes wait (queued, or rendered and due) AND 3 or more "Render and publish" runs have failed on the newest
-commit. render.yml's check job then stops the half-hourly retries (one try a day, at 08:20 UTC), so nothing changes
-until someone fixes it, and only a chat Zac starts can be given this repository (a scheduled session can't).
+commit. render.yml's check job then stops the scheduled retries (one try once the newest failure is 20 hours old), so
+nothing changes until someone fixes it, and only a chat Zac starts can be given this repository (a scheduled session can't).
 
 Prints one line of JSON:
   {"stuck": bool, "head": sha7, "fails": n, "since": ISO|null, "latestRun": url|null, "waiting": [ids],
@@ -16,8 +16,9 @@ Prints one line of JSON:
   open   the tracker's stuck-render items (`stuckRender` set) that aren't done;
   item   a new z item for Zac, only when stuck and none is open; also written to <out>/tasks/<id>.json (set it in the
          tracker inline, without if_version, as RUNBOOK's halt-task item); "message": the one line to send Zac with it;
-  close  open stuck-render items to mark done: nothing waits any more, so every episode was made.
-If GitHub can't be asked, it says so in "error" and reports not stuck (it never raises a false alarm).
+  close  open stuck-render items to mark done: nothing waits any more (made, or held after 3 failed renders).
+If GitHub can't be asked, it says so in "error" and reports not stuck (it never raises a false alarm). If no z item was
+read (an empty or failed tracker read), it says so in "error" and makes no item (it would reuse an id).
 --failed-runs: a JSON list of the failed runs on the newest commit ({"created_at", "html_url"}), for tests.
 """
 import argparse
@@ -113,9 +114,9 @@ def make_item(zid, head7, fails, since, latest, wait, now):
             "mark tracker item %s done, tell me in a few plain lines what was wrong and what you changed, log your tokens and stop."
             ) % (day, zid)
     note = ("Publisher, %s (b395's check): the podcast's 'Render and publish' runs have failed %d times on the newest commit "
-            "(%s) since %s, so %d episode%s (%s) %s made. After 3 failures on one commit GitHub's half-hourly retries stop "
-            "(one try a day at 08:20 UTC), so this won't clear by itself. Latest failed run: %s. A chat you start can be given "
-            "the repository; a self-started one can't. The publisher marks this done once every waiting episode is made.") % (
+            "(%s) since %s, so %d episode%s (%s) %s made. After 3 failures on one commit the scheduled retries stop (one more "
+            "try about a day after the last failure), so this won't clear by itself. Latest failed run: %s. A chat you start can "
+            "be given the repository; a self-started one can't. The publisher marks this done once nothing waits any more.") % (
         london(now), fails, head7, london(since) if since else "?", len(wait), "" if len(wait) == 1 else "s", shown,
         "isn't" if len(wait) == 1 else "aren't", latest or "?")
     return {"id": zid, "title": "Paste one line into a new chat so the stuck podcast renders get fixed (they've failed since %s)"
@@ -136,7 +137,10 @@ def check(index, head, runs, tasks, now, error=None):
     latest = max(runs, key=lambda r: r.get("created_at") or "").get("html_url") if runs else None
     stuck = bool(wait) and fails >= STUCK_AFTER and not error
     open_items = [t["id"] for t in tasks if t.get("stuckRender") and t.get("status") != "done"]
-    item = make_item(next_z(tasks), head7, fails, since, latest, wait, now) if stuck and not open_items else None
+    have_z = any(re.match(r"^z\d+$", str(t.get("id"))) for t in tasks)
+    if stuck and not open_items and not have_z:
+        error = "no z item was read from the tracker (an empty or failed read), so no item was made"
+    item = make_item(next_z(tasks), head7, fails, since, latest, wait, now) if stuck and not open_items and have_z else None
     close = open_items if not wait else []
     message = ("Podcast audio is stuck: %d renders have failed since %s. Your tracker has the line to paste into a new chat (%s)."
                % (fails, london(since) if since else "?", item["id"])) if item else None

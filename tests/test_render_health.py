@@ -47,6 +47,9 @@ r5 = rh.check({"episodes": [{"id": "land-ws05-rev-v1", "status": "published"}]},
 ok(r5["close"] == ["z218"] and not r5["stuck"], "once nothing waits, the open item is to be closed")
 r6 = rh.check(idx, HEAD, runs, tasks, NOW, error="gh api: HTTP 403")
 ok(not r6["stuck"] and r6["item"] is None and r6["error"], "GitHub can't be asked: no alarm, the error said")
+r7 = rh.check(idx, HEAD, runs, [], NOW)
+ok(r7["stuck"] and r7["item"] is None and r7["message"] is None and "no z item" in (r7["error"] or ""), "no z item read: no item (it would reuse an id), the error said")
+ok("one more try about a day after the last failure" in it["note"] and "once nothing waits any more" in it["note"], "the note's wording (r76 S1, S4)")
 due = {"episodes": [{"id": "d", "status": "rendered", "notBefore": "2026-11-30T08:00:00Z"}]}
 ok(rh.check(due, HEAD, runs, tasks, NOW)["waiting"] == ["d"], "a rendered one now due waits, as in render.yml's check job")
 
