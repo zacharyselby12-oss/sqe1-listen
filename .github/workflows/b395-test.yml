@@ -2,55 +2,24 @@ name: b395 test of the ffmpeg install (no audio, no deploy, test branch only)
 
 # Runs only on the throwaway branch b395-test. It renders nothing, pushes nothing and deploys nothing.
 # Each check prints PASS or FAIL; the steps don't fail the run, so no failure email is sent.
-# Round 3 (apt without --no-download): the kept set from round 2 (b395t2), and the stale main cache. Round 2: the order main will see from tonight: a new image's first run (cache miss, from Ubuntu, kept),
-# then the next run (from that cache); plus today's stale main cache through the changed fallback.
+# Rounds 1-3 (30 Nov): the ffmpeg install (all passed in round 3). Round 4: render.yml's new failure count, as the check job runs it.
 on:
   push:
     branches: [b395-test]
 
 permissions:
   contents: read
+  actions: read
 
 jobs:
-  next-run-on-image:
+  check-count:
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
-      - id: img
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          SHA: c0ac8d1dd366338ddbebf339428273b6e1522cf8
         run: |
-          echo "ImageOS='${ImageOS:-}' ImageVersion='${ImageVersion:-}'"
-          echo "key=b395t2-apt-ffmpeg-${ImageOS:-ubuntu24}-${ImageVersion:-week-$(date -u +%G-%V)}" >> "$GITHUB_OUTPUT"
-      - id: ffc
-        uses: actions/cache/restore@v4
-        with:
-          path: ~/apt-ffmpeg
-          key: ${{ steps.img.outputs.key }}
-      - id: ffi
-        continue-on-error: true
-        run: |
-          echo "cache-hit='${{ steps.ffc.outputs.cache-hit }}' (expected true)"
-          start=$(date +%s)
-          bash tools/install_ffmpeg.sh "${{ steps.ffc.outputs.cache-hit }}" | tee /tmp/c.out
-          echo "took $(( $(date +%s) - start )) s"
-      - run: |
-          if [ "${{ steps.ffi.outcome }}" = "success" ] && grep -q "ffmpeg from the cache" /tmp/c.out; then echo "PASS 2: from the cache"; else echo "FAIL 2 (cache-hit '${{ steps.ffc.outputs.cache-hit }}')"; tail -n 30 /tmp/ffmpeg-cache.log 2>/dev/null || true; fi
-          aud=$(sudo dpkg --audit 2>&1 || true); if [ -z "$aud" ]; then echo "PASS 2: nothing half-installed"; else echo "FAIL 2: dpkg --audit:"; echo "$aud" | head -n 10; fi
-          ffmpeg -hide_banner -f lavfi -i "sine=frequency=440:duration=1" -c:a libmp3lame -q:a 4 /tmp/t.mp3 -y -loglevel error && echo "PASS 2: made an mp3 with libmp3lame" || echo "FAIL 2: mp3"
-
-  stale-main-cache:
-    runs-on: ubuntu-24.04
-    steps:
-      - uses: actions/checkout@v4
-      - id: ffc
-        uses: actions/cache/restore@v4
-        with:
-          path: ~/apt-ffmpeg
-          key: apt-ffmpeg-ubuntu-24.04-v1
-      - id: ffi
-        continue-on-error: true
-        run: |
-          echo "cache-hit='${{ steps.ffc.outputs.cache-hit }}' (expected true: the old cache)"
-          bash tools/install_ffmpeg.sh "${{ steps.ffc.outputs.cache-hit }}" | tee /tmp/s.out
-      - run: |
-          if [ "${{ steps.ffi.outcome }}" = "success" ] && grep -q "from Ubuntu" /tmp/s.out; then echo "PASS 3: refused cleanly, then from Ubuntu"; else echo "FAIL 3"; fi
-          aud=$(sudo dpkg --audit 2>&1 || true); if [ -z "$aud" ]; then echo "PASS 3: nothing half-installed"; else echo "FAIL 3: dpkg --audit:"; echo "$aud" | head -n 10; fi
+          fails=$(gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/render.yml/runs?head_sha=${SHA}&status=failure&per_page=1" --jq .total_count 2>/dev/null || echo 0)
+          case "$fails" in ''|*[!0-9]*) fails=0 ;; esac
+          echo "fails=$fails"
+          if [ "$fails" -ge 3 ]; then echo "PASS 4: counted $fails failures on c0ac8d1 with the job's own token"; else echo "FAIL 4"; fi
