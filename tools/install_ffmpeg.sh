@@ -11,8 +11,9 @@
 # GitHub's image 20261122 arrived they no longer fitted: `dpkg -i` failed (silently) and left half-installed packages,
 # so the fallback `apt-get install -f ffmpeg` stopped with "Unmet dependencies" (exit 100) on every run from Sat 28 Nov.
 # Now the cache is kept per runner image (render.yml), the cached packages go in through apt, which checks the whole set
-# before it changes anything and refuses to download, remove or downgrade, and the fallback mends anything half-installed
-# before it fetches from Ubuntu.
+# before it changes anything and refuses to remove or downgrade (a set that doesn't fit stops cleanly: tested on
+# GitHub's runner, 30 Nov), and the fallback mends anything half-installed before it fetches from Ubuntu.
+# (Not --no-download: with it apt refused even a complete set kept on the same image, "Unable to fetch some archives".)
 #
 # No pipefail on purpose: `ffmpeg ... | grep` must not fail when ffmpeg is cut off after grep has its answer.
 set -eu
@@ -30,7 +31,7 @@ has_ffmpeg() {
 if has_ffmpeg; then
   echo "ffmpeg already on the runner"
 elif [ "$cache_hit" = "true" ] && [ -e "${debs[0]}" ] \
-     && sudo apt-get install -y -qq --no-download --no-remove "${debs[@]}" >"$log" 2>&1 \
+     && sudo apt-get install -y -qq --no-remove "${debs[@]}" >"$log" 2>&1 \
      && has_ffmpeg; then
   echo "ffmpeg from the cache (${#debs[@]} packages)"
 else
