@@ -1,0 +1,306 @@
+---
+id: clp-ws07-rev-v1
+unit: u-bpp-CLP-07
+guide_hash: d4652290ec
+made: 2026-11-30T21:44:20+00:00
+kind: revision
+title: CLP WS07 · Revision · 24 min
+map:
+- Competence of witnesses
+- Compellability: the defendant, spouses and civil partners
+- Opinion and expert evidence
+- Privilege: self-incrimination and legal professional privilege
+- Oaths and affirmations
+- Examination in chief: leading questions and hostile witnesses
+- Cross-examination and re-examination
+- Memory refreshing and previous consistent statements
+- Hearsay: definition, approach and fair trial
+- Admitting hearsay: s114 and the interests of justice
+- Unavailable witness (s116)
+- Business documents (s117)
+- Preserved common law exceptions (s118)
+- Previous statements (ss119-120) and multiple hearsay (s121)
+- Safeguards: credibility, stopping the case, exclusion and the jury direction
+- Hearsay procedure: notices and objections
+recap:
+- Anyone who can understand questions and be understood is competent; a hearsay maker's capability is judged when the statement was made.
+- Competent witnesses are generally compellable; the defendant's spouse, for the prosecution or a co-accused, only for a specified offence.
+- Expert opinion is admissible only beyond the jury's common experience and understanding, from someone competent to give it.
+- Two privileges let a witness refuse to answer, and the privilege against self-incrimination is the witness's own.
+- Sworn evidence needs age 14 or over plus appreciating the oath's solemnity and responsibility; otherwise a competent witness is unsworn.
+- An unfavourable witness can only be contradicted by other evidence; only one the judge rules hostile can be cross-examined by the party calling her.
+- Cross-examiners may lead, and must put their case on matters the witness can speak to, or the court may assume the evidence is accepted.
+- Refreshing memory in the box needs conditions; a mixed statement goes in whole, though its excuses may weigh less.
+- A person's out-of-court words are hearsay only if relied on for their truth and meant to be believed or acted on.
+- Hearsay needs one of four routes: statute, preserved common law, agreement, or the interests of justice.
+- Where oral evidence would be admissible, an identified maker's first-hand statement needs one of five reasons, fear also needing leave.
+- Business records need no unavailability; investigation documents also need an unavailability reason or a supplier who can't reasonably be expected to recall.
+- Res gestae admits words from someone so emotionally overpowered that concoction or distortion can be disregarded.
+- Multiple hearsay needs a business-document or previous-statement link, agreement, or value so high, given apparent reliability, that justice requires it.
+- Either side's hearsay may be refused where excluding it substantially outweighs admitting it; after the prosecution case closes, hearsay so unconvincing that, given its importance, conviction would be unsafe stops a jury trial.
+- Interests-of-justice, unavailable-witness, multiple and investigation-document hearsay need notice, but the court may admit it despite late notice.
+summary: Most questions turn on whether a statement not made in oral evidence in these proceedings is relied on for its truth and meant to be believed or acted on, making it hearsay that needs one of four routes.
+invented:
+- a girl of nine
+- a girl of ten
+- an adult neighbour
+- a shove
+- a witness's theft conviction
+- a nurse's hospital record
+- Lee (a stabbing suspect)
+- a dead witness repeating a bystander
+- a knife (D's excuse)
+guide_only:
+- P:CP-13.6-02 (the list of special measures: look-up detail, homed in another workshop)
+- P:CP-13.1-05 (standards of proof for admissibility facts: homed in another workshop)
+- P:CP-11.1-04 (statements read as evidence: homed in another workshop)
+- P:CP-12.4.2-01 (confessions as evidence against their maker: homed in another workshop)
+- P:CP-12.3.2-10 (previous inconsistent and consistent statements: too long to say whole here)
+- P:CP-12.3.3-04 (the absent maker's credibility: left to the guide for time)
+---
+
+## Map
+Will: The big question: who gives evidence and how, and when can an out-of-court statement stand in? Two parts, witnesses then hearsay.
+Hannah: What does each part cover?
+Will: Eight areas each. Witnesses runs from competence and compellability to memory refreshing. Hearsay runs from what it is, through four routes in, to safeguards and notices.
+Hannah: A warm-up from bad character: can the defence cross-examine a prosecution witness on her theft conviction without leave, when the prosecution objects?
+Will (scenario pause): <think>
+Will: No: except where all parties agree, a non-defendant's bad character needs leave, even for cross-examination. The tempting 'leave is only for calling evidence' fails.
+Hannah: Right: without agreement, even questions need leave.
+
+## Block 1: Competence of witnesses
+Will: Competence first. Everyone is competent whatever their age, unless they can't understand questions put to them as a witness and give answers that can be understood.
+Hannah: And who proves competence if it's challenged?
+Will: The party calling the witness, on the balance of probabilities. The judge decides it without the jury, with expert evidence if needed.
+Hannah: Does capability matter for hearsay too?
+Will: Yes. An unavailable witness's statement or a previous statement is inadmissible if, when it was made, its maker couldn't understand questions about the matters stated and give understandable answers. For a business document, that applies to each person who supplied, received or created the information.
+Hannah (summing up): Anyone who can understand questions and be understood is competent; a hearsay maker's capability is judged when the statement was made.
+Will: Yes: capability is judged at the moment of making.
+
+## Block 2: Compellability: the defendant, spouses and civil partners
+Hannah: Before compellability, a question on competence: is a girl of nine competent?
+Will (scenario pause): <think>
+Will: Yes, if she understands questions and gives understandable answers. The tempting 'too young' fails: age matters only for swearing.
+Hannah: Right: understanding decides competence, not age.
+Will: Now compellability. A competent witness is generally compellable, for example by witness summons, and is in contempt for refusing. One exception is the defendant's spouse or civil partner.
+Hannah: When can the spouse be compelled?
+Will: She's competent for the prosecution, but compellable for the prosecution or a co-accused only for a specified offence: an assault on, or injury or threat of injury to, the spouse or a person under 16.
+Hannah: Which other offences are specified?
+Will: A sexual offence against a person under 16, and any secondary or inchoate form of these.
+Hannah: What if she's charged too, or they've divorced?
+Will: A spouse also charged is neither competent nor compellable for the prosecution unless no longer liable to be convicted, say after pleading guilty. A former spouse counts as never married, and cohabitees aren't covered, so both are compellable.
+Hannah (summing up): Competent witnesses are generally compellable; the defendant's spouse, for the prosecution or a co-accused, only for a specified offence.
+Will: Right: the offence decides it.
+
+## Block 3: Opinion and expert evidence
+Hannah: Before expert evidence, a question on compellability: D assaults an adult neighbour. Can the prosecution compel his wife?
+Will (scenario pause): <think>
+Will: No: an adult victim who isn't the spouse makes the offence unspecified. The tempting 'every witness is compellable' fails for a spouse.
+Hannah: Correct: an adult neighbour leaves her free to refuse.
+Will: Now opinion and expert evidence. An expert's opinion is allowed only on what lies outside the jury's own knowledge, and only from a competent witness.
+Hannah (summing up): Expert opinion is admissible only beyond the jury's common experience and understanding, from someone competent to give it.
+Will: Yes: beyond the jury's experience, from someone competent.
+
+## Block 4: Privilege: self-incrimination and legal professional privilege
+Hannah: Before privilege, a question on experts: can an expert tell the jury how an ordinary person reacts to a shove?
+Will (scenario pause): <think>
+Will: No: that's within the jury's common experience. The tempting 'experts always help' fails: the jury needs no help there.
+Hannah: Right: ordinary reactions are for the jury itself.
+Will: Now privilege. A witness may refuse to answer or disclose on two grounds: self-incrimination, a privilege personal to her, and legal professional privilege.
+Hannah (summing up): Two privileges let a witness refuse to answer, and the privilege against self-incrimination is the witness's own.
+Will: Right: self-incrimination belongs to the witness alone.
+
+## Block 5: Oaths and affirmations
+Hannah: Before oaths, a question on privilege: can a witness refuse to answer because it might incriminate her friend, the defendant?
+Will (scenario pause): <think>
+Will: No: the privilege against self-incrimination is the witness's own. The tempting 'it covers the defendant too' fails for that reason.
+Hannah: Yes: it covers only her own exposure.
+Will: Now oaths and affirmations. A witness may be sworn only if aged 14 or over. She must also sufficiently appreciate the solemnity of the occasion and the particular responsibility to tell the truth involved in taking an oath.
+Hannah: And a competent witness who can't be sworn?
+Will: She gives unsworn evidence. The trap: understanding the oath tests sworn evidence, not competence.
+Hannah (summing up): Sworn evidence needs age 14 or over plus appreciating the oath's solemnity and responsibility; otherwise a competent witness is unsworn.
+Will: Yes: oath tests swearing, not competence.
+
+## Block 6: Examination in chief: leading questions and hostile witnesses
+Hannah: Before examination in chief, a question on oaths: can a girl of ten who fully understands the oath be sworn?
+Will (scenario pause): <think>
+Will: No: she's under 14, so she's unsworn. The tempting 'she understands, so yes' ignores the age limit.
+Hannah: Right: under 14 means unsworn, whatever she understands.
+Will: Now examination in chief. A leading question suggests the answer wanted or assumes a disputed fact, and it's generally not allowed in chief or re-examination. But you may lead on matters not in dispute, like name and address, or agreed facts.
+Hannah: What if your own witness turns against you?
+Will: If she just fails to come up to proof, she's unfavourable: you can't cross-examine or discredit her, only call other evidence to contradict her. If the judge rules her hostile, not desirous of telling the truth for you, you may cross-examine her, including with leading questions.
+Hannah: Can you then use her earlier statement?
+Will: With the judge's leave, you may prove her previous inconsistent statement, after putting its circumstances to her and asking whether she made it. It's then evidence of any matter stated that her oral evidence could prove, once she admits making it or it's proved.
+Hannah (summing up): An unfavourable witness can only be contradicted by other evidence; only one the judge rules hostile can be cross-examined by the party calling her.
+Will: Right: only a hostile ruling lets you cross-examine your own witness.
+
+## Block 7: Cross-examination and re-examination
+Hannah: Before cross-examination, a question on hostile witnesses: your witness honestly says she's forgotten her statement. Can you cross-examine her?
+Will (scenario pause): <think>
+Will: No: forgetting makes her unfavourable, not hostile. The tempting 'she's departed from her statement, so she's hostile' fails: hostility needs no desire to tell the truth, and the judge's ruling.
+Hannah: Correct: honest forgetfulness is merely unfavourable.
+Will: Now cross-examination and re-examination. Leading questions are allowed, and usually expected, in cross-examination. The cross-examiner must put his client's case to the witness on matters she can give evidence about, otherwise the court may assume her evidence is accepted.
+Hannah (summing up): Cross-examiners may lead, and must put their case on matters the witness can speak to, or the court may assume the evidence is accepted.
+Will: Yes: lead freely, and put your case to any witness who can speak to it.
+
+## Block 8: Memory refreshing and previous consistent statements
+Hannah: Before memory refreshing, a question on cross-examination: the defence never challenges a witness's account, then disputes it in closing. What's the risk?
+Will (scenario pause): <think>
+Will: The court may assume her evidence was accepted. The tempting 'say it in closing' fails, because the case wasn't put to her.
+Hannah: Right: put your case to the witness herself.
+Will: Now memory refreshing and mixed statements. Refreshing memory is allowed, in the witness box only on conditions. A suspect's mixed statement, partly adverse and partly self-serving, is a confession: the whole is admissible, and the jury considers both parts, though the excuses may carry less weight.
+Hannah (summing up): Refreshing memory in the box needs conditions; a mixed statement goes in whole, though its excuses may weigh less.
+Will: Right: the jury hears both halves.
+
+## Block 9: Hearsay: definition, approach and fair trial
+Hannah: Before hearsay, a question on mixed statements: D says, 'I hit him, but he pulled a knife first.' Can the prosecution use only the admission?
+Will (scenario pause): <think>
+Will: No: the whole statement goes in, though the excuse may weigh less. The tempting 'just the admission' fails: both parts go in.
+Hannah: Yes: both parts go to the jury.
+Will: Now hearsay: a statement not made in oral evidence in the proceedings, relied on as evidence of any matter stated in it. It's a matter stated only if one purpose of its maker appears to have been that someone believe it or act on it as stated.
+Hannah: What about implied assertions?
+Will: Those not intended to be believed aren't hearsay. And the deciding question: words relied on only to prove they were said, not that they're true, aren't hearsay. They're admissible where relevant. So 'he stabbed her', used only to explain why a witness fled, is original evidence.
+Hannah: And records that machines produce?
+Will: A hearsay statement must be made by a person, so a machine record made without human input, like CCTV, isn't hearsay. But where its accuracy depends on information a person supplied, it's evidence of the fact only if that information is proved accurate.
+Hannah (summing up): A person's out-of-court words are hearsay only if relied on for their truth and meant to be believed or acted on.
+Will: Yes: truth is what makes it hearsay.
+
+## Block 10: Admitting hearsay: s114 and the interests of justice
+Hannah: Before the routes for admitting hearsay, a question on machines: which is hearsay, a number-plate camera's automatic record or a passer-by's note of the plate?
+Will (scenario pause): <think>
+Will: Only the note: no person made the camera record. The tempting 'both are records of the plate' fails: only the note is a person's statement.
+Hannah: Right: a person's statement makes it hearsay.
+Will: Now admitting hearsay. There are four routes, and only these: a statute makes it admissible, or a preserved common law rule applies.
+Hannah: What are the other two routes?
+Will: All parties agree, or the court is satisfied it's in the interests of justice. Otherwise, it's inadmissible.
+Hannah: What must the court weigh on that last route?
+Will: Nine factors, including probative value and the matter's importance. Others include the maker's reliability and whether oral evidence can be given.
+Hannah (summing up): Hearsay needs one of four routes: statute, preserved common law, agreement, or the interests of justice.
+Will: Right: justice is the safety valve.
+
+## Block 11: Unavailable witness (s116)
+Hannah: Before unavailable witnesses, a question on the routes: hearsay fits no gateway, and the defence won't agree. Is it automatically out?
+Will (scenario pause): <think>
+Will: No: the court can still admit it in the interests of justice. The tempting 'no gateway, so out' forgets that route.
+Hannah: Right: the interests of justice remain open.
+Will: Now the unavailable witness. A first-hand statement is admissible if oral evidence of the matter would be admissible, the maker is identified to the court's satisfaction, and one of five reasons applies.
+Hannah: What are the five reasons?
+Will: The maker is dead, or unfit through bodily or mental condition. Or outside the UK, where attendance isn't reasonably practicable. Or can't be found despite reasonably practicable steps. Or through fear doesn't give or continue giving evidence, and the court gives leave.
+Hannah: When does the outside-the-UK reason fail?
+Will: When she could reasonably attend. The court weighs the steps taken against the cost and importance of the evidence, and a live link may make attendance practicable.
+Hannah: How does leave work for fear?
+Will: Only if admission is in the interests of justice, considering the statement's contents, the risk of unfairness and special measures. Fear is widely construed, including fear of another's death or injury, or of financial loss. The trap: these aren't the nine interests-of-justice factors.
+Hannah: What if the party relying on it caused the absence?
+Will: Then the route is barred, where that party, or someone acting for it, caused the unavailability to stop the witness giving evidence.
+Hannah (summing up): Where oral evidence would be admissible, an identified maker's first-hand statement needs one of five reasons, fear also needing leave.
+Will: Yes: five reasons, and fear needs leave.
+
+## Block 12: Business documents (s117)
+Hannah: Before business documents, a question on unavailable witnesses: the maker lives abroad but could easily use a live link. Is she unavailable?
+Will (scenario pause): <think>
+Will: No: the reason fails where she could reasonably attend, and an easy live link makes attendance practicable. The tempting 'she's abroad, so yes' fails.
+Hannah: Right: abroad isn't unavailable when she could reasonably attend by live link.
+Will: Now business documents. A document is admissible if created or received in the course of a trade, business, profession or other occupation, or as holder of a paid or unpaid office. The supplier must have had, or may reasonably be supposed to have had, personal knowledge. Any intermediaries must also have received it in the course of business.
+Hannah: What more does a police witness statement need?
+Will: A document prepared for pending or contemplated criminal proceedings or a criminal investigation is admissible this way only if an unavailable-witness reason applies or the supplier can't reasonably be expected to have any recollection of the matters. That's judged given the time passed and all other circumstances.
+Hannah (summing up): Business records need no unavailability; investigation documents also need an unavailability reason or a supplier who can't reasonably be expected to recall.
+Will: Right: investigation documents need that extra.
+
+## Block 13: Preserved common law exceptions (s118)
+Hannah: Before the common law exceptions, a question on business documents: must a nurse who wrote a routine hospital record be unavailable?
+Will (scenario pause): <think>
+Will: No: an ordinary business record needs no unavailability. The tempting 'yes' borrows a rule for investigation documents only.
+Hannah: Correct: a routine record needs no unavailability reason.
+Will: Now the preserved common law exceptions. They include res gestae: a statement by someone so emotionally overpowered by an event that the possibility of concoction or distortion can be disregarded.
+Hannah: What else does the common law preserve?
+Will: Confessions and mixed statements, public information, and statements in furtherance of a common enterprise.
+Hannah (summing up): Res gestae admits words from someone so emotionally overpowered that concoction or distortion can be disregarded.
+Will: Yes: overpowering emotion is the res gestae test.
+
+## Block 14: Previous statements (ss119-120) and multiple hearsay (s121)
+Hannah: Before multiple hearsay, a question on res gestae: moments after being stabbed, a distressed victim cries that Lee did it. Can her words go in?
+Will (scenario pause): <think>
+Will: Yes, provided she was so emotionally overpowered that concoction or distortion can be disregarded. The tempting 'only if she's unavailable' fails: res gestae stands on its own.
+Hannah: Right: emotion at the moment lets them in.
+Will: Now multiple hearsay: a hearsay statement proving that an earlier one was made. It's admissible only if either statement is admissible as a business document or a previous statement, or all parties agree.
+Hannah: Is there a fallback if neither applies?
+Will: Yes: where the court is satisfied that its value, taking into account how reliable the statements appear, is so high that the interests of justice require it.
+Hannah (summing up): Multiple hearsay needs a business-document or previous-statement link, agreement, or value so high, given apparent reliability, that justice requires it.
+Will: Right: the unavailable-witness route can't carry the chain alone.
+
+## Block 15: Safeguards: credibility, stopping the case, exclusion and the jury direction
+Hannah: Before the safeguards, a question on multiple hearsay: a dead witness's statement repeats a bystander's words, relied on to prove they're true. Is the unavailable-witness route enough?
+Will (scenario pause): <think>
+Will: No: for multiple hearsay that route alone isn't enough. The tempting 'yes' lets one gateway carry the whole chain.
+Hannah: Right: hearsay of hearsay needs more.
+Will: Now the safeguards. Before admission, the court may refuse either party's hearsay where the case for excluding it, including the danger of undue waste of time, substantially outweighs the case for admitting it, given its value. That's a discretion, not automatic exclusion; and the section 78 discretion to exclude prosecution evidence survives.
+Hannah: Can the judge stop a case built on hearsay?
+Will: In a jury trial, yes. If at any time after the prosecution case closes the case rests wholly or partly on hearsay so unconvincing that a conviction would be unsafe given its importance to the case, the court must direct an acquittal or discharge the jury for a retrial. The trap: it asks whether the hearsay is unconvincing, not contaminated.
+Hannah (summing up): Either side's hearsay may be refused where excluding it substantially outweighs admitting it; after the prosecution case closes, hearsay so unconvincing that, given its importance, conviction would be unsafe stops a jury trial.
+Will: Yes: refusal is discretionary; stopping, once the prosecution case closes, is mandatory.
+
+## Block 16: Hearsay procedure: notices and objections
+Hannah: Before notices, a question on the safeguards: can the court refuse the defence's hearsay as a waste of time?
+Will (scenario pause): <think>
+Will: Yes, where the case for excluding it substantially outweighs the case for admitting it. The tempting 'only prosecution evidence' fails: it covers either party.
+Hannah: Right: refusal works against either side.
+Will: Now hearsay notices. Relying on hearsay through the interests of justice, an unavailable witness, multiple hearsay or an investigation document needs notice under the Criminal Procedure Rules. The other side may object in the time the rules set, and the court may extend time and admit it despite late notice.
+Hannah (summing up): Interests-of-justice, unavailable-witness, multiple and investigation-document hearsay need notice, but the court may admit it despite late notice.
+Will: Right: lateness needn't be fatal.
+
+## Recap
+Hannah: Last question, on notices: the defence relies on a dead witness's statement. Must it serve notice?
+Will (scenario pause): <think>
+Will: Yes: the unavailable-witness route needs notice. The tempting 'only the prosecution serves notice' fails.
+Hannah: Right: any party using that route serves notice.
+Will: Now the quick-fire round, area by area.
+Hannah: What's the summary for competence of witnesses?
+Will (quick-fire pause): <think>
+Will: Anyone who can understand questions and be understood is competent; a hearsay maker's capability is judged when the statement was made.
+Hannah: What's the summary for compellability and spouses?
+Will (quick-fire pause): <think>
+Will: Competent witnesses are generally compellable; the defendant's spouse, for the prosecution or a co-accused, only for a specified offence.
+Hannah: What's the summary for expert opinion?
+Will (quick-fire pause): <think>
+Will: Expert opinion is admissible only beyond the jury's common experience and understanding, from someone competent to give it.
+Hannah: What's the summary for privilege?
+Will (quick-fire pause): <think>
+Will: Two privileges let a witness refuse to answer, and the privilege against self-incrimination is the witness's own.
+Hannah: What's the summary for oaths and affirmations?
+Will (quick-fire pause): <think>
+Will: Sworn evidence needs age 14 or over plus appreciating the oath's solemnity and responsibility; otherwise a competent witness is unsworn.
+Hannah: What's the summary for examination in chief?
+Will (quick-fire pause): <think>
+Will: An unfavourable witness can only be contradicted by other evidence; only one the judge rules hostile can be cross-examined by the party calling her.
+Hannah: What's the summary for cross-examination?
+Will (quick-fire pause): <think>
+Will: Cross-examiners may lead, and must put their case on matters the witness can speak to, or the court may assume the evidence is accepted.
+Hannah: What's the summary for memory refreshing and mixed statements?
+Will (quick-fire pause): <think>
+Will: Refreshing memory in the box needs conditions; a mixed statement goes in whole, though its excuses may weigh less.
+Hannah: What's the summary for what hearsay is?
+Will (quick-fire pause): <think>
+Will: A person's out-of-court words are hearsay only if relied on for their truth and meant to be believed or acted on.
+Hannah: What's the summary for the routes for admitting hearsay?
+Will (quick-fire pause): <think>
+Will: Hearsay needs one of four routes: statute, preserved common law, agreement, or the interests of justice.
+Hannah: What's the summary for the unavailable witness?
+Will (quick-fire pause): <think>
+Will: Where oral evidence would be admissible, an identified maker's first-hand statement needs one of five reasons, fear also needing leave.
+Hannah: What's the summary for business documents?
+Will (quick-fire pause): <think>
+Will: Business records need no unavailability; investigation documents also need an unavailability reason or a supplier who can't reasonably be expected to recall.
+Hannah: What's the summary for the common law exceptions?
+Will (quick-fire pause): <think>
+Will: Res gestae admits words from someone so emotionally overpowered that concoction or distortion can be disregarded.
+Hannah: What's the summary for multiple hearsay?
+Will (quick-fire pause): <think>
+Will: Multiple hearsay needs a business-document or previous-statement link, agreement, or value so high, given apparent reliability, that justice requires it.
+Hannah: What's the summary for the hearsay safeguards?
+Will (quick-fire pause): <think>
+Will: Either side's hearsay may be refused where excluding it substantially outweighs admitting it; after the prosecution case closes, hearsay so unconvincing that, given its importance, conviction would be unsafe stops a jury trial.
+Hannah: What's the summary for hearsay notices?
+Will (quick-fire pause): <think>
+Will: Interests-of-justice, unavailable-witness, multiple and investigation-document hearsay need notice, but the court may admit it despite late notice.
+Hannah: And what decides most of the workshop, in one sentence?
+Will: Most questions turn on whether a statement not made in oral evidence in these proceedings is relied on for its truth and meant to be believed or acted on, making it hearsay that needs one of four routes.
