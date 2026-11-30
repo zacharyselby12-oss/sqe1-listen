@@ -24,6 +24,7 @@ permissions:
   contents: write
   pages: write
   id-token: write
+  actions: read      # b395: the check job counts this workflow's failed runs
 
 concurrency:
   group: sqe1-listen
@@ -38,13 +39,25 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - id: todo
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           if python3 -c "from datetime import datetime; from zoneinfo import ZoneInfo; import sys; t=datetime.now(ZoneInfo('Europe/London')); m=t.hour*60+t.minute; sys.exit(0 if (t.weekday()==4 and m>=14*60) or (t.weekday()==5 and m<20*60) else 1)"; then
             echo "go=false" >> "$GITHUB_OUTPUT"; echo "Shabbat: nothing runs until Saturday 20:00"
           elif [ "${{ github.event_name }}" = "schedule" ] && ! python3 -c "import json,sys; d=json.load(open('episodes/index.json')); from datetime import datetime, timezone; n=datetime.now(timezone.utc); due=lambda e: not e.get('notBefore') or n >= datetime.fromisoformat(e['notBefore'].replace('Z','+00:00')); sys.exit(0 if any(e.get('status') == 'queued' or (e.get('status') == 'rendered' and due(e)) for e in d.get('episodes', [])) else 1)"; then
             echo "go=false" >> "$GITHUB_OUTPUT"; echo "nothing is waiting"
           else
-            echo "go=true" >> "$GITHUB_OUTPUT"
+            # b395: after 3 failed runs on the same commit (nothing new saved, so the same failure each time), the
+            # half-hourly retries stop: each failure emailed Zac (Sat 28-Mon 30 Nov). The 08:20 run still tries once a day,
+            # and a new commit (the publisher's next push, a fix) or Run workflow tries at once. The publisher reports it.
+            fails=$(gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/render.yml/runs?head_sha=${GITHUB_SHA}&status=failure&per_page=1" --jq .total_count 2>/dev/null || echo 0)
+            case "$fails" in ''|*[!0-9]*) fails=0 ;; esac
+            if [ "${{ github.event_name }}" = "schedule" ] && [ "${{ github.event.schedule }}" != "20 8 * * *" ] && [ "$fails" -ge 3 ]; then
+              echo "go=false" >> "$GITHUB_OUTPUT"
+              echo "::warning title=Render stuck::${fails} runs have failed on this commit (${GITHUB_SHA:0:7}), so the half-hourly retries stop; the 08:20 run tries once a day, and a new commit or Run workflow tries at once"
+            else
+              echo "go=true" >> "$GITHUB_OUTPUT"
+            fi
           fi
 
   render:
@@ -54,7 +67,7 @@ jobs:
     timeout-minutes: 150
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment2.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
 
@@ -64,29 +77,24 @@ jobs:
           cache: pip
 
       # ffmpeg: from this repo's cache when it can be (a few seconds), not from Ubuntu's servers, which once took 35 minutes
-      # (27 Oct, Tort WS04). On a cache miss, or if the cached packages don't fit the runner any more, it falls back to apt.
+      # (27 Oct, Tort WS04). b395: one cache per runner image, because packages kept on one image stopped fitting the next
+      # (image 20261122: every run from Sat 28 Nov failed here). The first run on a new image fetches them from Ubuntu once
+      # and keeps them for that image. tools/install_ffmpeg.sh says how each case is handled.
+      - name: Which runner image is this?
+        id: img
+        run: echo "key=apt-ffmpeg-${ImageOS:-ubuntu24}-${ImageVersion:-week-$(date -u +%G-%V)}" >> "$GITHUB_OUTPUT"
+
       - name: Bring back the ffmpeg packages
         id: ffc
         uses: actions/cache/restore@v4
         with:
           path: ~/apt-ffmpeg
-          key: apt-ffmpeg-ubuntu-24.04-v1
+          key: ${{ steps.img.outputs.key }}
 
       - name: Install ffmpeg and Python packages
         id: ffi
         run: |
-          if command -v ffmpeg >/dev/null && ffmpeg -hide_banner -encoders 2>/dev/null | grep -q libmp3lame && command -v ffprobe >/dev/null; then
-            echo "ffmpeg already on the runner"
-          elif [ "${{ steps.ffc.outputs.cache-hit }}" = "true" ] && ls ~/apt-ffmpeg/*.deb >/dev/null 2>&1 \
-               && sudo dpkg -i ~/apt-ffmpeg/*.deb >/dev/null 2>&1 && ffmpeg -version >/dev/null 2>&1; then
-            echo "ffmpeg from the cache"
-          else
-            sudo apt-get update -qq
-            sudo apt-get install -y -qq -f ffmpeg
-            mkdir -p ~/apt-ffmpeg && cp /var/cache/apt/archives/*.deb ~/apt-ffmpeg/ 2>/dev/null || true
-            if ls ~/apt-ffmpeg/*.deb >/dev/null 2>&1; then echo "save=true" >> "$GITHUB_OUTPUT"; fi
-          fi
-          ffmpeg -hide_banner -encoders 2>/dev/null | grep -q libmp3lame   # the encoder the episodes need
+          bash tools/install_ffmpeg.sh "${{ steps.ffc.outputs.cache-hit }}"
           pip install -r requirements.txt
 
       - name: Keep the ffmpeg packages for the next run
@@ -94,7 +102,7 @@ jobs:
         uses: actions/cache/save@v4
         with:
           path: ~/apt-ffmpeg
-          key: apt-ffmpeg-ubuntu-24.04-v1
+          key: ${{ steps.img.outputs.key }}
 
       - name: Bring back chunks made by earlier runs
         uses: actions/cache/restore@v4
@@ -158,14 +166,26 @@ jobs:
         with:
           path: _site
 
+      # b395: on 19, 21 and 22 Nov the deploy asked for the site a fraction of a second after it was uploaded, GitHub
+      # answered "Found 0 artifact(s)", and the run failed (an email to Zac) with the feed left as it was. One more try
+      # a minute later; a second failure still fails the run.
       - id: deployment
         if: steps.run.outputs.skipped != 'true' && steps.quiet.outputs.shabbat != 'true' && hashFiles('_site/feed.xml') != ''
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+
+      - name: Wait a minute before the deploy's second try
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 60
+
+      - id: deployment2
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4
 
       # b199: each episode address on the site must answer a range request with 206, audio/mpeg or audio/mp3 (Pages sends audio/mp3) and no redirect, and the file must
       # be the size the feed gives. A failure shows as a warning on the run; it never stops the run.
       - name: Check the website's episode addresses
-        if: steps.deployment.outcome == 'success'
+        if: steps.deployment.outcome == 'success' || steps.deployment2.outcome == 'success'
         continue-on-error: true
         timeout-minutes: 5
         run: python3 tools/check_site_audio.py _site/feed.xml
