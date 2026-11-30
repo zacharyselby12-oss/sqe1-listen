@@ -39,9 +39,12 @@ else
     tail -n 8 "$log"
   fi
   sudo dpkg --configure -a || true        # mends anything left half-installed (as dpkg -i used to leave)
+  sudo apt-get clean                      # so that only what this install downloads is kept below
   sudo apt-get update -qq
   sudo apt-get install -y -qq -f          # the same, for packages whose dependencies are missing
   sudo apt-get install -y -qq ffmpeg
+  # keep exactly this runner's set: a set mixed with packages that didn't fit can't be put in again (test, 30 Nov)
+  rm -rf "$HOME/apt-ffmpeg"
   mkdir -p "$HOME/apt-ffmpeg"
   cp /var/cache/apt/archives/*.deb "$HOME/apt-ffmpeg/" 2>/dev/null || true
   if ls "$HOME"/apt-ffmpeg/*.deb >/dev/null 2>&1; then

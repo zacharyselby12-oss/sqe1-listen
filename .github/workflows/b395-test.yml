@@ -2,6 +2,8 @@ name: b395 test of the ffmpeg install (no audio, no deploy, test branch only)
 
 # Runs only on the throwaway branch b395-test. It renders nothing, pushes nothing and deploys nothing.
 # Each check prints PASS or FAIL; the steps don't fail the run, so no failure email is sent.
+# Round 2: the order main will see from tonight: a new image's first run (cache miss, from Ubuntu, kept),
+# then the next run (from that cache); plus today's stale main cache through the changed fallback.
 on:
   push:
     branches: [b395-test]
@@ -10,72 +12,45 @@ permissions:
   contents: read
 
 jobs:
-  stale-cache:
-    # A: today's main cache (apt-ffmpeg-ubuntu-24.04-v1) through the new script: apt must refuse it cleanly,
-    # then the script fetches from Ubuntu and offers the packages for this image's own cache.
+  first-run-on-image:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - id: img
         run: |
           echo "ImageOS='${ImageOS:-}' ImageVersion='${ImageVersion:-}'"
-          echo "key=b395test-apt-ffmpeg-${ImageOS:-ubuntu24}-${ImageVersion:-week-$(date -u +%G-%V)}" >> "$GITHUB_OUTPUT"
+          echo "key=b395t2-apt-ffmpeg-${ImageOS:-ubuntu24}-${ImageVersion:-week-$(date -u +%G-%V)}" >> "$GITHUB_OUTPUT"
       - id: ffc
         uses: actions/cache/restore@v4
         with:
           path: ~/apt-ffmpeg
-          key: apt-ffmpeg-ubuntu-24.04-v1
+          key: ${{ steps.img.outputs.key }}
       - id: ffi
         continue-on-error: true
         run: |
-          echo "cache-hit=${{ steps.ffc.outputs.cache-hit }}; $(ls ~/apt-ffmpeg/*.deb 2>/dev/null | wc -l) cached packages"
+          echo "cache-hit='${{ steps.ffc.outputs.cache-hit }}' (expected empty: a miss)"
           start=$(date +%s)
-          bash tools/install_ffmpeg.sh "${{ steps.ffc.outputs.cache-hit }}"
-          echo "took $(( $(date +%s) - start )) s"
+          bash tools/install_ffmpeg.sh "${{ steps.ffc.outputs.cache-hit }}" | tee /tmp/a.out
+          echo "took $(( $(date +%s) - start )) s; $(find ~/apt-ffmpeg -name '*.deb' | wc -l) packages kept"
       - run: |
-          if [ "${{ steps.ffi.outcome }}" = "success" ] && ffmpeg -hide_banner -encoders 2>/dev/null | grep libmp3lame >/dev/null; then echo "PASS A: installed with libmp3lame"; else echo "FAIL A"; fi
-          aud=$(sudo dpkg --audit 2>&1 || true); if [ -z "$aud" ]; then echo "PASS A: nothing half-installed"; else echo "FAIL A: dpkg --audit:"; echo "$aud" | head -n 10; fi
+          if [ "${{ steps.ffi.outcome }}" = "success" ] && grep -q "from Ubuntu" /tmp/a.out; then echo "PASS 1: from Ubuntu on a miss"; else echo "FAIL 1"; fi
+          aud=$(sudo dpkg --audit 2>&1 || true); if [ -z "$aud" ]; then echo "PASS 1: nothing half-installed"; else echo "FAIL 1: dpkg --audit:"; echo "$aud" | head -n 10; fi
           echo "save=${{ steps.ffi.outputs.save }} (expected true)"
-      - if: steps.ffi.outputs.save == 'true'
+      - if: steps.ffi.outputs.save == 'true' && steps.ffc.outputs.cache-hit != 'true'
         uses: actions/cache/save@v4
         with:
           path: ~/apt-ffmpeg
           key: ${{ steps.img.outputs.key }}
 
-  old-dpkg-then-script:
-    # B: what broke on main (dpkg -i of the v1 cache, output kept for the record), then the new script on that broken system.
-    runs-on: ubuntu-24.04
-    steps:
-      - uses: actions/checkout@v4
-      - id: ffc
-        uses: actions/cache/restore@v4
-        with:
-          path: ~/apt-ffmpeg
-          key: apt-ffmpeg-ubuntu-24.04-v1
-      - name: The old way (for the record)
-        continue-on-error: true
-        run: |
-          sudo dpkg -i ~/apt-ffmpeg/*.deb > /tmp/dpkg.log 2>&1 && echo "dpkg -i: ok" || echo "dpkg -i: exit $?"
-          grep -E "dpkg: (error|warning|dependency problems)|depends on|breaks|downgrad|Errors were encountered" /tmp/dpkg.log | sort | uniq -c | sort -rn | head -n 25
-          echo "--- dpkg --audit after the old way ---"; sudo dpkg --audit | head -n 15 || true
-          sudo apt-get update -qq && sudo apt-get install -y -qq -f ffmpeg > /tmp/oldfallback.log 2>&1 && echo "old fallback: ok" || { echo "old fallback: exit $?"; tail -n 5 /tmp/oldfallback.log; }
-      - id: ffi
-        continue-on-error: true
-        run: bash tools/install_ffmpeg.sh false
-      - run: |
-          if [ "${{ steps.ffi.outcome }}" = "success" ] && ffmpeg -hide_banner -encoders 2>/dev/null | grep libmp3lame >/dev/null; then echo "PASS B: mended and installed"; else echo "FAIL B"; fi
-          aud=$(sudo dpkg --audit 2>&1 || true); if [ -z "$aud" ]; then echo "PASS B: nothing half-installed"; else echo "FAIL B: dpkg --audit:"; echo "$aud" | head -n 10; fi
-
-  same-image-cache:
-    # C: a fresh runner with A's packages (kept for this image): the script must take them from the cache, quickly.
-    needs: stale-cache
+  next-run-on-image:
+    needs: first-run-on-image
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - id: img
         run: |
           echo "ImageOS='${ImageOS:-}' ImageVersion='${ImageVersion:-}'"
-          echo "key=b395test-apt-ffmpeg-${ImageOS:-ubuntu24}-${ImageVersion:-week-$(date -u +%G-%V)}" >> "$GITHUB_OUTPUT"
+          echo "key=b395t2-apt-ffmpeg-${ImageOS:-ubuntu24}-${ImageVersion:-week-$(date -u +%G-%V)}" >> "$GITHUB_OUTPUT"
       - id: ffc
         uses: actions/cache/restore@v4
         with:
@@ -84,11 +59,29 @@ jobs:
       - id: ffi
         continue-on-error: true
         run: |
-          echo "cache-hit=${{ steps.ffc.outputs.cache-hit }}"
+          echo "cache-hit='${{ steps.ffc.outputs.cache-hit }}' (expected true)"
           start=$(date +%s)
           bash tools/install_ffmpeg.sh "${{ steps.ffc.outputs.cache-hit }}" | tee /tmp/c.out
           echo "took $(( $(date +%s) - start )) s"
       - run: |
-          if [ "${{ steps.ffi.outcome }}" = "success" ] && grep -q "ffmpeg from the cache" /tmp/c.out; then echo "PASS C: from the cache"; else echo "FAIL C (cache-hit ${{ steps.ffc.outputs.cache-hit }}; a different image from A's would explain a miss)"; fi
-          aud=$(sudo dpkg --audit 2>&1 || true); if [ -z "$aud" ]; then echo "PASS C: nothing half-installed"; else echo "FAIL C: dpkg --audit:"; echo "$aud" | head -n 10; fi
-          ffmpeg -hide_banner -f lavfi -i "sine=frequency=440:duration=1" -c:a libmp3lame -q:a 4 /tmp/t.mp3 -y -loglevel error && echo "PASS C: made an mp3 with libmp3lame" || echo "FAIL C: mp3"
+          if [ "${{ steps.ffi.outcome }}" = "success" ] && grep -q "ffmpeg from the cache" /tmp/c.out; then echo "PASS 2: from the cache"; else echo "FAIL 2 (cache-hit '${{ steps.ffc.outputs.cache-hit }}')"; tail -n 12 /tmp/ffmpeg-cache.log 2>/dev/null || true; fi
+          aud=$(sudo dpkg --audit 2>&1 || true); if [ -z "$aud" ]; then echo "PASS 2: nothing half-installed"; else echo "FAIL 2: dpkg --audit:"; echo "$aud" | head -n 10; fi
+          ffmpeg -hide_banner -f lavfi -i "sine=frequency=440:duration=1" -c:a libmp3lame -q:a 4 /tmp/t.mp3 -y -loglevel error && echo "PASS 2: made an mp3 with libmp3lame" || echo "FAIL 2: mp3"
+
+  stale-main-cache:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - id: ffc
+        uses: actions/cache/restore@v4
+        with:
+          path: ~/apt-ffmpeg
+          key: apt-ffmpeg-ubuntu-24.04-v1
+      - id: ffi
+        continue-on-error: true
+        run: |
+          echo "cache-hit='${{ steps.ffc.outputs.cache-hit }}' (expected true: the old cache)"
+          bash tools/install_ffmpeg.sh "${{ steps.ffc.outputs.cache-hit }}" | tee /tmp/s.out
+      - run: |
+          if [ "${{ steps.ffi.outcome }}" = "success" ] && grep -q "from Ubuntu" /tmp/s.out; then echo "PASS 3: refused cleanly, then from Ubuntu"; else echo "FAIL 3"; fi
+          aud=$(sudo dpkg --audit 2>&1 || true); if [ -z "$aud" ]; then echo "PASS 3: nothing half-installed"; else echo "FAIL 3: dpkg --audit:"; echo "$aud" | head -n 10; fi
