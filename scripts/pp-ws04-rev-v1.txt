@@ -1,0 +1,201 @@
+---
+id: pp-ws04-rev-v1
+unit: u-bpp-PP-04
+guide_hash: 3ae429aaeb
+made: 2026-12-01T08:45:28+00:00
+kind: revision
+title: PP WS04 · Revision · 18 min
+map:
+- Acting for the lender: lending documents and the certificate of title
+- The property contract: formalities, front page and standard conditions
+- Contract conditions: incumbrances, title guarantee, completion, contract rate, deposit, VAT, risk, indemnity covenants
+- Special conditions (SCS and SCPC)
+- VAT and the property contract
+- Exchange of contracts: preparing, the Law Society formulae, after exchange
+recap:
+- Act for both only with no conflict or significant risk of one, and certify nothing untrue or unchecked, or the firm is liable to the lender.
+- Outside the exceptions, a land contract needs signed writing with every expressly agreed term, or there's no contract; standard conditions apply only once incorporated.
+- Unless a special condition says otherwise, risk passes on exchange, a 10% deposit is held as stakeholder, and completion is 20 working days later.
+- A special condition beats a conflicting standard one, and a named occupier who signs releases their rights, so vacant possession can be given.
+- Exempt and zero-rated both carry no VAT, but only the zero-rated supplier recovers input VAT; outside a going concern, new commercial freeholds and opted sales are standard-rated.
+- Exchange binds both sides, by telephone at the time agreed in the call; one solicitor holding both signed parts means Formula A, and each holding its own means B.
+summary: Most questions turn on timing: outside the exceptions, there's no contract without writing containing every expressly agreed term, signed by or on behalf of each party; and risk passes on exchange unless a special condition says otherwise.
+invented:
+- Priya
+- Sam
+- Vera
+- Pat
+- Amir
+- two days
+guide_only:
+- P:PP-6.1-04 (the lender's requirement of a good and marketable title)
+- P:PP-5.2-03 (the six interest-rate structures: a look-up list)
+- P:PP-6.2-01 (what the certificate of title confirms)
+- P:PP-6.2-06 (the commercial standard-form certificate of title: look-up detail)
+- P:PP-7.2-01 (the lender's deadline for sending the certificate)
+- P:PP-7.2-03 (when to request the advance, as interest runs from release)
+- P:PP-7.1.2-02 (the front-page particulars: a document's contents, never read out)
+- P:PP-7.1.1.a-09 (when time is of the essence; the 20 working days is said with the defaults)
+- P:PP-7.1.4-05 (the buyer's insurance and the flat's block policy)
+- P:PP-7.1.1.b-02 (the commercial conditions' differences on the deposit and late completion)
+- P:PP-7.1.3.b-04 (the VAT tax point on an agent or stakeholder deposit)
+- P:PP-7.1.1.b-04 (the seller's duties on let property between exchange and completion)
+- P:PP-2.4-02 (indemnity covenants: taught in their own workshop)
+- P:BLP-13.2-04 (voluntary VAT registration: taught in its own workshop)
+- P:BLP-13.1-05 (output tax: taught in its own workshop)
+- P:BLP-13.1-06 (input tax and blocked input tax: taught in its own workshop)
+- P:PP-7.1.5-01 (a contract silent on VAT: the price includes it)
+- P:PP-7.3-02 (the client's express authority to exchange)
+- P:PP-7.3-10 (the deposit as cleared funds before exchange)
+- P:PP-5.2-04 (early repayment charges and the redemption statement)
+- P:PP-7.4-02 (the buyer's equitable interest and the seller as qualified trustee)
+- P:PP-7.1.1.b-01 (the commercial conditions' two parts)
+- P:PP-7.1.3.a-07 (stakeholder money as client money, and the fair sum of interest)
+- P:NEW-PP-A-SA-06 (the interest duty on stakeholder money)
+- P:PP-7.3-06 (Formula C in chains)
+---
+## Map
+Will: This workshop runs from the agreed contract to exchange. Six areas, in three pairs: the lender and the contract; what the contract says; and VAT, then exchange.
+Hannah: First, a warm-up from enquiries. The seller truly replies that there are no neighbour disputes; one starts before exchange, and the seller stays silent. Is that a misrepresentation?
+Will (scenario pause): <think>
+Will: Yes: a reply that becomes untrue before exchange and is left uncorrected is a misrepresentation. The tempting answer, that silence is never one, misses this exception.
+Hannah: Right: a reply that turns untrue must be corrected.
+
+## Block 1: Acting for the lender: lending documents and the certificate of title
+Will: First, acting for the lender. One firm may act for buyer and lender only if there's no conflict or significant risk of one. A standard residential mortgage on standard terms usually qualifies; individually negotiated terms, typical in commercial lending, or an actual conflict, mean it can't act for both.
+Hannah: Can the firm advise the buyer on the mortgage?
+Will: Advising on the merits of, or arranging, a particular regulated mortgage contract is FCA-regulated, so an unauthorised firm gives only generic advice and refers the client to an independent FCA-authorised mortgage adviser.
+Hannah: And when is a mortgage regulated?
+Will: The test is 40%. At least that share of the land is used, or intended to be used, as a dwelling by the borrower or a related person.
+Hannah: Where does the certificate of title go, and when?
+Will: To the lender, after exchange and before completion; the report on title goes to the buyer before exchange. It certifies nothing untrue or unchecked: anything not complying with the lender's instructions is reported and resolved before signing. It isn't sent until title, searches and enquiries are satisfactory and every lender requirement and offer condition is met, or any problem resolved.
+Hannah: And what if the certificate is wrong?
+Will: The firm is liable to the lender in contract and negligence where it's inaccurate or given without proper investigation, and for breach of trust where the advance is used improperly, since it's held on trust for the lender until completion.
+Hannah: And what if completion is delayed?
+Will: The solicitor tells the lender, and returns the advance where completion doesn't happen within the period the lender specifies. And an adverse entry on a pre-completion search after the certificate goes to the lender before completion.
+Hannah (summing up): Act for both only with no conflict or significant risk of one, and certify nothing untrue or unchecked, or the firm is liable to the lender.
+Will: Yes: no conflict, and a true, checked certificate.
+
+## Block 2: The property contract: formalities, front page and standard conditions
+Hannah: Before the property contract, a lender question. After a survey the seller cuts the price, and the buyer, Priya, asks her solicitor to keep it out of the certificate. Can the solicitor sign without mentioning it?
+Will (scenario pause): <think>
+Will: No: the lender's instructions require a price change to be reported, and nothing untrue may be certified. If Priya refuses, the solicitor stops acting for the lender. The tempting answer, that her instructions decide, fails: refusal creates a conflict.
+Hannah: Right: report the cut, or stop acting for the lender.
+Will: Now the property contract. The seller's solicitor drafts it and the buyer's solicitor approves or amends it. A land contract must be in writing, incorporating every expressly agreed term, in one document or each exchanged part, and signed by or for each party; otherwise there's no contract.
+Hannah: Which contracts escape that rule?
+Will: Three kinds. One, short leases within section 54(2). Two, contracts made in the course of a public auction. Three, regulated financial services contracts; but regulated mortgage contracts, home reversion and home purchase plans, and sale and rent back agreements stay caught. Resulting, implied and constructive trusts are unaffected.
+Hannah: What are the two traps here?
+Will: The contract needn't be a deed: signed writing is enough, and the deed formalities govern the transfer. And the parties needn't sign one document: identical parts, each signed by one party and exchanged, will do.
+Hannah: Which standard conditions apply?
+Will: For residential sales, the Standard Conditions of Sale, which apply only if the contract incorporates them; for commercial sales, the Standard Commercial Property Conditions.
+Hannah (summing up): Outside the exceptions, a land contract needs signed writing with every expressly agreed term, or there's no contract; standard conditions apply only once incorporated.
+Will: Right: every agreed term, signed, and conditions only once brought in.
+
+## Block 3: Contract conditions: incumbrances, title guarantee, completion, contract rate, deposit, VAT, risk, indemnity covenants
+Hannah: Before the contract conditions, a formalities question. Sam orally agrees to leave the shed, but the identical contracts, signed one by each party and exchanged, don't mention it. Is there a binding contract?
+Will (scenario pause): <think>
+Will: No, where the shed was a term of the sale: an expressly agreed term is missing, so there's no contract unless the court rectifies the writing. The tempting answer blames the separate signatures, but exchanged identical parts are valid.
+Hannah: Yes: the missing term sinks it, not the signatures.
+Will: Now the contract conditions. The seller must disclose fully and frankly the latent incumbrances and defects in title it knows of, those not discoverable on inspection, and a general condition won't protect a seller who knew. Non-disclosure gives damages for a material difference, but rescission only for fraud or recklessness, or where the property differs substantially from what the buyer was led to expect.
+Hannah: What does the buyer take subject to?
+Will: The property is sold free from incumbrances except six groups. The first three: those specified in the contract; those discoverable on inspection before it; and those the seller doesn't and couldn't reasonably know about.
+Hannah: And what are the other three?
+Will: Those the buyer knows about, other than mortgages; entries before the contract in public registers other than the Land Registry, the Land Charges Department and Companies House; and public requirements. After the contract the seller must report any new public requirement, and the buyer bears the cost of complying with any outstanding one and indemnifies the seller.
+Hannah: What are the defaults when the contract is silent?
+Will: They're the same under both sets of conditions. The deposit is 10%. Completion is 20 working days after the contract.
+Hannah: And what about late money and the contract rate?
+Will: Money received after 2pm counts as received the next working day. Unless the contract sets a rate, it's the Law Society's interest rate from time to time. That's 4% above Barclays Bank base rate.
+Hannah: How long does a notice to complete give?
+Will: It gives 10 working days. Time is then of the essence. Don't confuse that with the default completion date, which is the longer period.
+Hannah: What are the rules on paying the deposit?
+Will: It's 10% of the purchase price, excluding a separate contents price, payable by exchange. Where the deposit cheque is dishonoured when first presented, the seller may give notice that the contract is discharged by the buyer's breach. The seller has 7 working days from being notified.
+Hannah: Who holds the deposit, and on what terms?
+Will: The seller's conveyancer, as a neutral stakeholder, releasing it only once entitlement is settled: to the seller on completion with accrued interest, or to whoever is entitled where the contract ends. That protects the buyer against the seller's default.
+Hannah: Is there an exception under the residential conditions?
+Will: Yes: a seller who, before completion, agrees to buy another property in England and Wales for its residence may use all or part of the deposit as its deposit on that purchase, held on terms to the same effect, so the money ends up with a stakeholder at the top of the chain. The commercial conditions don't allow that.
+Hannah: Why not hold it as agent?
+Will: Held as agent, it belongs to the seller once paid and can be handed over at once. If the seller defaults or becomes insolvent, the buyer must recover it from the seller and may lose it.
+Hannah: Is the price inclusive of VAT?
+Will: Under the residential conditions, yes: the purchase and contents prices include any VAT, and other sums exclude it. Under the commercial conditions, the seller warrants a standard-rated supply and the buyer pays VAT on completion against an invoice, unless the not-a-taxable-supply or going-concern condition is incorporated.
+Hannah: Who bears the risk before completion?
+Will: The buyer, from exchange, so it insures from then.
+Hannah: What if the buyer moves in early?
+Will: It's a licensee, not a tenant: it pays the outgoings and a fee at the contract rate on the price less the deposit, keeps the property in repair and mustn't alter it. The licence ends on completion, rescission, or 5 working days' notice.
+Hannah (summing up): Unless a special condition says otherwise, risk passes on exchange, a 10% deposit is held as stakeholder, and completion is 20 working days later.
+Will: That's it: risk, deposit and completion date all have defaults.
+
+## Block 4: Special conditions (SCS and SCPC)
+Hannah: Before special conditions, an incumbrance question. After exchange, the buyer objects to a footpath plainly visible when it viewed, and to a second mortgage the seller mentioned but the contract doesn't. Which must it accept?
+Will (scenario pause): <think>
+Will: Only the footpath, discoverable on inspection; the seller must discharge the mortgage. The tempting answer, that the buyer knew of it, fails: the known-incumbrance exception excludes mortgages.
+Hannah: Right: visible burdens bind; known mortgages still get cleared.
+Will: Now special conditions. They vary, exclude or add to the standard conditions for the transaction, and where one conflicts with a standard condition, the special condition prevails.
+Hannah: What does the occupier's consent condition achieve?
+Will: A named occupier signs the contract, concurs in the sale, undertakes to vacate by completion and releases any right or interest in the property. So their interest can't bind the buyer as an overriding interest, and vacant possession can be given.
+Hannah (summing up): A special condition beats a conflicting standard one, and a named occupier who signs releases their rights, so vacant possession can be given.
+Will: Spot on: special beats standard, and the signature clears the occupier out.
+
+## Block 5: VAT and the property contract
+Hannah: Before VAT, a question mixing two areas. Executors sell a house on the residential conditions, and the contract is silent on title guarantee. What do they give, and what should their solicitor do?
+Will (scenario pause): <think>
+Will: Full title guarantee, the default when the contract is silent, so the solicitor adds a special condition giving limited, which prevails. Executors don't give limited automatically.
+Hannah: Yes: silence means full, unless a special condition says limited.
+Will: Now VAT and the property contract, starting with the kinds of supply. Standard-rated carries VAT, and the supplier recovers its related input VAT. Zero-rated is taxable at a zero rate: no VAT is charged, but the supplier still recovers its related input VAT.
+Hannah: And how do exempt supplies differ?
+Will: No VAT is charged, and the supplier can't recover the input VAT attributable to them. Input tax recovery is the key difference.
+Hannah: Which property sales carry VAT?
+Will: Residential sales are exempt, though a developer's first sale of a new dwelling is zero-rated. A freehold sale of a new commercial building is compulsorily standard-rated, opted or not. New means completed within the last 3 years. Completion is the earlier of practical completion and first full occupation.
+Hannah: And what about older commercial buildings and leases?
+Will: Their sales, and grants and assignments of commercial leases, even of new buildings, are exempt unless the seller or landlord has opted to tax. Opting makes those otherwise exempt supplies standard-rated; the reason to opt is that the owner can then recover input VAT on buying, building or refurbishing.
+Hannah: How is the option made?
+Will: By notifying HMRC in writing. The deadline is 30 days from the decision.
+Hannah: And when can it be revoked?
+Will: The cooling-off period is 6 months. Within it, the option can be revoked where no VAT consequences have arisen. Otherwise it's revocable only after 20 years.
+Hannah: Can the option ever lapse?
+Will: Yes. It lapses after 6 years in which the opter holds no interest in the property. And HMRC permission may be needed where exempt supplies of it were already made.
+Hannah: When is a let building sold outside VAT?
+Will: When it's a transfer of a going concern. There are four conditions: it's transferred as a business, with its tenancies; the buyer continues the same kind of business; there's no significant break in trading; and the buyer is or immediately becomes a taxable person where the seller is one.
+Hannah: And what extra applies when the sale would otherwise be standard-rated?
+Will: By the relevant date, the buyer must have opted to tax, notified HMRC in writing, and told the seller its option won't be disapplied. That date is the time of supply: completion, or earlier where a deposit is paid other than to an independent stakeholder.
+Hannah (summing up): Exempt and zero-rated both carry no VAT, but only the zero-rated supplier recovers input VAT; outside a going concern, new commercial freeholds and opted sales are standard-rated.
+Will: Correct: input tax recovery splits zero-rated from exempt.
+
+## Block 6: Exchange of contracts: preparing, the Law Society formulae, after exchange
+Hannah: Before exchange of contracts, a going-concern question. Vera, who has opted to tax, sells a let parade with its tenancies to Pat, a registered buyer keeping the lettings. Pat opts before completion but notifies HMRC two days after it. Is it a going concern?
+Will (scenario pause): <think>
+Will: No: HMRC was notified after the tax point, completion, so VAT is payable. Keeping the lettings isn't enough when the seller has opted.
+Hannah: Right: late notice to HMRC means VAT is due.
+Will: Now exchange of contracts. Before exchange, either party may withdraw without liability; after it, neither can withdraw without breach. By telephone, the contract is made at the time agreed in the call. Formula A is used where one solicitor, usually the seller's, already holds both signed parts, the buyer's part and deposit sent in advance: the holder confirms this, the completion date is inserted, and it undertakes to send its client's part that day.
+Hannah: And when is Formula B used instead?
+Will: Where each solicitor holds its own client's part: they confirm the parts are identical, agree the completion date, and each undertakes to send its part that day, the buyer's solicitor sending the deposit too.
+Hannah: What are the formula undertakings worth?
+Will: The undertakings to send the signed part and any deposit that day are professional undertakings, and must be performed. The court may enforce one given by a solicitor in that capacity under its supervisory jurisdiction, but not one given by an incorporated firm, which isn't an officer of the court.
+Hannah (summing up): Exchange binds both sides, by telephone at the time agreed in the call; one solicitor holding both signed parts means Formula A, and each holding its own means B.
+Will: Yes: the formula follows who holds the signed parts.
+
+## Recap
+Hannah: One last question. Amir's solicitor already holds both signed parts and the deposit. Which formula is used, and what must that solicitor do that day?
+Will (scenario pause): <think>
+Will: Formula A: the solicitor undertakes to send its client's part that day, and that undertaking must be performed. Formula B is for when each holds its own part.
+Hannah: Yes: both parts in one hand means Formula A.
+Will: Now the quick-fire round.
+Hannah: What's the summary for acting for the lender?
+Will (quick-fire pause): <think>
+Will: Act for both only with no conflict or significant risk of one, and certify nothing untrue or unchecked, or the firm is liable to the lender.
+Hannah: What's the summary for the property contract?
+Will (quick-fire pause): <think>
+Will: Outside the exceptions, a land contract needs signed writing with every expressly agreed term, or there's no contract; standard conditions apply only once incorporated.
+Hannah: What's the summary for the contract conditions?
+Will (quick-fire pause): <think>
+Will: Unless a special condition says otherwise, risk passes on exchange, a 10% deposit is held as stakeholder, and completion is 20 working days later.
+Hannah: What's the summary for special conditions?
+Will (quick-fire pause): <think>
+Will: A special condition beats a conflicting standard one, and a named occupier who signs releases their rights, so vacant possession can be given.
+Hannah: What's the summary for VAT?
+Will (quick-fire pause): <think>
+Will: Exempt and zero-rated both carry no VAT, but only the zero-rated supplier recovers input VAT; outside a going concern, new commercial freeholds and opted sales are standard-rated.
+Hannah: What's the summary for exchange of contracts?
+Will (quick-fire pause): <think>
+Will: Exchange binds both sides, by telephone at the time agreed in the call; one solicitor holding both signed parts means Formula A, and each holding its own means B.
+Hannah: And in one sentence, what decides most of this workshop's questions?
+Will: Most questions turn on timing: outside the exceptions, there's no contract without writing containing every expressly agreed term, signed by or on behalf of each party; and risk passes on exchange unless a special condition says otherwise.

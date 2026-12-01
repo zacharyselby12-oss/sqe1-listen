@@ -1,0 +1,223 @@
+---
+id: clp-ws05-rev-v2
+unit: u-bpp-CLP-05
+guide_hash: a83edc4224
+made: 2026-12-01T08:45:27+00:00
+kind: revision
+title: CLP WS05 · Revision · 23 min
+map:
+- Trial in the Crown Court: when it happens; roles of the clerk, judge and jury
+- Crown Court judges and modes of address
+- Stages of a Crown Court trial: legal argument to the jury's retirement
+- Verdicts: majority verdicts, alternative offences, and after the verdict
+- Professional conduct: the client who admits guilt
+- Disclosure: prosecution, defence and further issues
+- Burden and standard of proof
+- Visual identification at trial: Turnbull warnings, withdrawal, several witnesses, dock identification
+- Applications to exclude confessions: notice, timing, voir dire and effect
+- Breach of PACE Code D at trial
+recap:
+- The judge rules on law and may direct an acquittal, never a conviction; the jury decide the facts on court evidence alone.
+- Circuit judges and recorders are Your Honour; High Court judges in the Crown Court, Old Bailey judges and an honorary Recorder are My Lord or My Lady.
+- The defence opens only with a witness of fact other than D, and it always closes last.
+- Unanimity first; after at least two hours ten minutes, and longer if the case's complexity needs it, ten of eleven or twelve, or nine of ten, must agree; nine jurors must be unanimous.
+- Put the prosecution to proof but never mislead the court; if the client insists on a false case, withdraw without saying why.
+- A defence statement is compulsory in the Crown Court and voluntary in the magistrates', due within 28 and 14 days respectively of initial disclosure; without one, no specific disclosure.
+- The prosecution must make the jury sure of guilt; D proves insanity, diminished responsibility or a statutory reverse burden on the balance of probabilities.
+- Warn where the case depends wholly or substantially on a disputed identification; withdraw a poor one with no support; poor but supported may go to the jury with the warning.
+- Under section 76, oppression or unreliability means the court must exclude unless the prosecution disproves it beyond reasonable doubt; under section 78, unfairness means it may.
+- A Code D breach never excludes identification automatically; the defence applies under section 78, and if it's admitted the judge should tell the jury of the breach.
+summary: Most questions here turn on who decides and who proves: the judge rules on law and the jury on facts, and the prosecution must make the jury sure, except where D bears a legal burden on the balance of probabilities.
+invented:
+guide_only:
+- P:CP-11.3-07 (the defence statement's contents: a document's contents, look-up detail kept in the guide)
+- P:CP-11.1-03 (standard directions' timetable: minor procedure kept in the guide)
+- P:CP-13.3-03 (Court of Appeal judges; 'my friend' and 'my learned friend': not in the checked guide's text)
+- P:CP-13.3-04 (etiquette: the guide's etiquette section has no checked line yet)
+---
+## Map
+Will: Today: how a Crown Court trial runs, what each side must disclose, and who proves what. Ten areas: five on trial in the Crown Court, one on disclosure, and four on proof and evidence at trial.
+Hannah: First, a warm-up from the plea hearing: can a judge give an advance indication of sentence that the defendant hasn't asked for?
+Will (scenario pause): <think>
+Will: No. The judge must not give one unless the defendant has sought it, and even then may refuse or defer it. The trap is the judge offering one to encourage a plea.
+Hannah: Yes: the defendant must ask, and the judge can still refuse.
+## Block 1: Trial in the Crown Court: when it happens; roles of the clerk, judge and jury
+Will: First, trial in the Crown Court: which cases go there, and who does what? A summary-only offence carries at most six months' imprisonment. Many carry less or none. Summary-only stays in the magistrates'; either-way goes to plea before venue and allocation; indictable-only is sent straight to the Crown Court.
+Hannah: How do the judge and jury split the work?
+Will: The judge decides law, including admissibility, and directs the jury on it, which they must accept. A mid-trial application for a ruling is heard without the jury unless the court directs otherwise. The jury decide the facts, and so guilt, on the court evidence alone. The judge may direct an acquittal, never a conviction, and the clerk arraigns D and takes the verdict.
+Hannah (summing up): The judge rules on law and may direct an acquittal, never a conviction; the jury decide the facts on court evidence alone.
+Will: Yes: law for the judge, facts for the jury.
+## Block 2: Crown Court judges and modes of address
+Hannah: Before addressing the judges, a roles question: mid-trial, the prosecution seeks a ruling that some evidence is admissible. Who decides, and is the jury there?
+Will (scenario pause): <think>
+Will: The judge, since admissibility is law, normally with the jury out. The trap is the jury deciding because it's evidence: they only weigh what's admitted.
+Hannah: Right: admissibility is the judge's, usually with the jury out.
+Will: Now addressing the judges. In the Crown Court, a circuit judge or recorder is Your Honour. A High Court judge sitting there, any Old Bailey judge, and an honorary Recorder of a city are My Lord or My Lady.
+Hannah: And how do you address magistrates?
+Will: A lay bench is Your Worships, or Sir or Madam, and one magistrate is Your Worship. A district judge is Judge.
+Hannah (summing up): Circuit judges and recorders are Your Honour; High Court judges in the Crown Court, Old Bailey judges and an honorary Recorder are My Lord or My Lady.
+Will: Yes: Your Honour by default, and My Lord or My Lady for those three.
+## Block 3: Stages of a Crown Court trial: legal argument to the jury's retirement
+Hannah: Before the stages of a Crown Court trial, an address question: a circuit judge is sitting at the Old Bailey. Is she Your Honour, or My Lady?
+Will (scenario pause): <think>
+Will: My Lady: any judge at the Old Bailey is My Lord or My Lady. The trap is Your Honour, because she's a circuit judge.
+Hannah: Right: at the Old Bailey, the court sets it, not the rank.
+Will: Now the stages of a trial. Twelve jurors are chosen at random from a panel. D is told of the right to object before each is sworn.
+Hannah: How can each side challenge a juror?
+Will: The defence only for cause. The prosecution for cause, or by standing a juror by, sparingly, under the Attorney General's guidelines.
+Hannah: And what's the order of the trial?
+Will: Four phases. First the prosecution case: the jury is sworn and told the charges, and the prosecution opens and calls its evidence. Each witness is examined in chief, cross-examined and re-examined. Then may come a submission of no case to answer.
+Hannah: What happens in the defence phase and after it?
+Will: The court asks whether D will give evidence. The defence may open, then calls its evidence, D first where other witnesses of fact are called, unless the court directs otherwise. Third, closing speeches, summing up and retirement. Fourth, verdict and sentence.
+Hannah: When may the defence make an opening speech?
+Will: Only if it calls a witness of fact other than D. D's own evidence doesn't count, and nor does a character witness.
+Hannah: And when may the prosecution make a closing speech?
+Will: Only where D is represented, has called a witness of fact other than himself, or the court permits. The defence may always close, and speaks last.
+Hannah: How are agreed or read statements used?
+Will: A section 9 statement is read as evidence unless another party objects in time, so the defence must say which prosecution witnesses it needs to attend.
+Hannah: What's the test on a submission of no case to answer?
+Will: It's made after the prosecution case, without the jury. Under Galbraith, the judge must stop the case if there's no evidence D did it, or if the prosecution evidence, taken at its highest, is such that a properly directed jury could not properly convict on it.
+Hannah: And what follows the submission's success or failure?
+Will: Success means the jury is directed to acquit, or magistrates dismiss the charge. Failure means the defence case follows, and the jury isn't told. Don't confuse this with proof beyond reasonable doubt: that's for the verdict.
+Hannah: What must the court check about D giving evidence?
+Will: That D knows he may, and that proper inferences may be drawn if he doesn't, or if he refuses without good cause to answer a question once sworn. In the Crown Court the judge asks D's advocate, before the jury, whether D has been so advised.
+Hannah: When needn't the court check that?
+Will: Where D's guilt isn't in issue, or his physical or mental condition makes giving evidence undesirable. Nor where D's lawyer, or an unrepresented D, says D will give evidence. An unadvised D gets an adjournment for advice.
+Hannah: Can the prosecution call evidence after the defence case?
+Will: Only with leave, in rebuttal, where something arises that it couldn't reasonably have foreseen.
+Hannah (summing up): The defence opens only with a witness of fact other than D, and it always closes last.
+Will: Yes: only a witness of fact other than D earns an opening.
+## Block 4: Verdicts: majority verdicts, alternative offences, and after the verdict
+Hannah: Before verdicts, a speeches question: a represented D gives evidence and calls only a character witness. Which speeches may be made?
+Will (scenario pause): <think>
+Will: No defence opening, since a character witness isn't a witness of fact. Both sides close, defence last, since representation allows a prosecution closing. The trap is letting any witness open the defence case.
+Hannah: Right: no opening, two closings, defence last.
+Will: Now verdicts. The jury must first try for unanimity. A majority direction comes only after at least two hours ten minutes. The statute says two hours, and the time must be reasonable for the case's complexity.
+Hannah: How many jurors must agree for a majority?
+Will: With twelve or eleven, ten. With ten, nine. With nine, it must be unanimous, and a jury can't fall below nine.
+Hannah: And what if they acquit of the offence charged?
+Will: They may convict of a lesser offence whose elements are included in it, such as manslaughter on a murder count, or theft on robbery.
+Hannah (summing up): Unanimity first; after at least two hours ten minutes, and longer if the case's complexity needs it, ten of eleven or twelve, or nine of ten, must agree; nine jurors must be unanimous.
+Will: Yes: unanimity first, then a reasonable time, then the numbers.
+## Block 5: Professional conduct: the client who admits guilt
+Hannah: Before the client who admits guilt, a verdicts question: a juror is discharged, and after three hours and a majority direction, the jury convict by nine to two. Can the judge accept it?
+Will (calculation pause): <think>
+Will: No: that's eleven jurors, so ten must agree. The trap is thinking nine is enough, but only with ten jurors.
+Hannah: Yes: count the jurors left, and eleven needs ten.
+Will: Now professional conduct: the client admits guilt to you but pleads not guilty. You may keep acting and put the prosecution to proof, testing its evidence and submitting no case. But you mustn't mislead the court, run a positive defence inconsistent with the admission, or call evidence you know is false.
+Hannah: And if he insists on giving false evidence, like an alibi he's admitted is untrue?
+Will: If he persists despite your advice, you must decline to act further and withdraw, without telling the court why: confidentiality continues.
+Hannah (summing up): Put the prosecution to proof but never mislead the court; if the client insists on a false case, withdraw without saying why.
+Will: Yes: testing is fine, and a false case means withdrawal.
+## Block 6: Disclosure: prosecution, defence and further issues
+Hannah: Before disclosure, a conduct question: your client admits the offence to you, pleads not guilty, and wants you to attack the identification. Can you?
+Will (scenario pause): <think>
+Will: Yes: testing the evidence isn't misleading the court. The trap is thinking the admission forces you out, but only a false case does.
+Hannah: Right: challenge the evidence, but never run a false case.
+Will: Now disclosure. The investigator records and retains relevant material. Non-sensitive unused material is scheduled for the defence; sensitive material goes on a separate schedule it doesn't get. Withholding on public interest immunity needs the court's approval, and if fairness requires disclosure, the prosecution discloses or abandons the case.
+Hannah: What's the test for initial disclosure?
+Will: Disclose anything not previously disclosed that might reasonably be considered capable of undermining the prosecution case, or assisting the accused's, or state in writing that there's none. The duty continues until the case ends, especially after a defence statement.
+Hannah: When is a defence statement due in the Crown Court?
+Will: It's compulsory there, within 28 days of the prosecution's initial disclosure.
+Hannah: And what about the magistrates' court?
+Will: It's voluntary, within 14 days. Either period can be extended, but only on an application made before it expires. In both courts, a defence witness notice giving each witness's name, address and date of birth, other than D's, has the same limits.
+Hannah: What happens if the defence gets it wrong?
+Will: Two groups. Statement failures: none where compulsory, a late one, or inconsistent defences. Trial failures: a defence or fact not mentioned, or a witness not notified. Others may comment, sometimes only with leave, and proper inferences may be drawn, but D can't be convicted on them alone.
+Hannah: When can the defence seek specific disclosure?
+Will: Only after serving a defence statement, under section 8, with reasonable cause to believe prosecution material should have been disclosed but hasn't. That's the trap: in the Crown Court, no statement brings inferences; in the magistrates', no inference, but no section 8 application.
+Hannah: And what if the prosecution fails to disclose?
+Will: There's no automatic sanction. The defence can apply under section 8, or seek an adjournment, or exclusion under section 78. A serious case may be stayed as an abuse, and a conviction may be quashed as unsafe.
+Hannah (summing up): A defence statement is compulsory in the Crown Court and voluntary in the magistrates', due within 28 and 14 days respectively of initial disclosure; without one, no specific disclosure.
+Will: Yes: the court sets duty and deadline, both running from initial disclosure, and no statement means no section 8 application.
+## Block 7: Burden and standard of proof
+Hannah: Before the burden and standard of proof, a disclosure question: in the magistrates' court, D serves no defence statement, then suspects material is held back. Can D apply for specific disclosure, and is there an inference?
+Will (scenario pause): <think>
+Will: Neither: no statement means no section 8 application, and as it's voluntary there, no inference. The trap is borrowing the Crown Court's inference.
+Hannah: Right: silence there costs the application, not an inference.
+Will: Now the burden and standard of proof. The prosecution must prove guilt beyond reasonable doubt, so the jury are sure, subject to insanity and statutory exceptions. Where D bears a legal burden, for insanity, diminished responsibility, or good reason or lawful authority for a bladed article in public, it's the balance of probabilities. That's good reason, not reasonable excuse, which is the offensive weapon defence.
+Hannah: Can a reverse burden ever be read down?
+Will: Yes: where it would breach the presumption of innocence, human rights law can read it down to an evidential burden only.
+Hannah: And what about self-defence or duress?
+Will: D bears no legal burden. With sufficient evidence from any source, not just an advocate's assertion, it goes to the jury, and the prosecution must disprove it beyond reasonable doubt.
+Hannah (summing up): The prosecution must make the jury sure of guilt; D proves insanity, diminished responsibility or a statutory reverse burden on the balance of probabilities.
+Will: Yes: sure for the prosecution, and the lower standard only where D carries a legal burden.
+## Block 8: Visual identification at trial: Turnbull warnings, withdrawal, several witnesses, dock identification
+Hannah: Before visual identification, a burden question: on a murder charge, the jury think it equally likely as not that D lost control. What's the verdict, and would diminished responsibility differ?
+Will (scenario pause): <think>
+Will: Manslaughter, as loss of control isn't disproved. Diminished responsibility would fail, since D must prove it on the balance of probabilities. The trap is treating both alike.
+Hannah: Yes: the same doubt helps D on one and sinks the other.
+Will: Now visual identification. A Turnbull warning is needed where the case depends wholly or substantially on identifications the defence says are mistaken, even in a recognition case.
+Hannah: What if D admits he was there?
+Will: If he gives a different account, like self-defence, identity isn't in issue: no warning. But if he says he may have been confused with someone else, still warn, raising it with the judge without the jury.
+Hannah: What does the warning tell the jury?
+Will: There's a special need for caution: a mistaken witness can be convincing, and several can all be mistaken. The jury examine the circumstances, including time, distance, visibility and obstruction.
+Hannah: When must the judge stop the case?
+Will: Where the identification is poor, like a fleeting glance in difficult conditions, and nothing supports it: withdraw and direct an acquittal, usually on a submission of no case. A good one goes to the jury with the warning.
+Hannah: And what about a poor one with some support?
+Will: It may be left to the jury, still with the warning, and the judge should identify the support. A lie supports it only if the jury are sure D lied deliberately, not for an innocent reason like panic.
+Hannah: Can two witnesses support each other?
+Will: Only if each identification is good enough alone, and the jury are sure each witness is honest and independent. Conceded-poor ones never do.
+Hannah (summing up): Warn where the case depends wholly or substantially on a disputed identification; withdraw a poor one with no support; poor but supported may go to the jury with the warning.
+Will: Yes: dispute triggers the warning, and support can save a poor identification.
+## Block 9: Applications to exclude confessions: notice, timing, voir dire and effect
+Hannah: Before excluding confessions, a mixed question: D admits being in a crowded bar during a stabbing but says the witness, after a three-second glimpse through the crowd, confused him with his brother. Nothing else links D. What should the judge do?
+Will (scenario pause): <think>
+Will: Withdraw the case and direct an acquittal: it's poor and unsupported. The trap is leaving it to the jury because D admits presence, but identity is still disputed.
+Hannah: Yes: presence admitted, identity disputed, and no support means acquittal.
+Will: Now excluding confessions. Under section 76, D may represent that a confession was or may have been obtained by oppression, or by anything said or done likely to make it unreliable; the court can also raise it itself. The court must then exclude it, unless the prosecution proves beyond reasonable doubt that it wasn't so obtained.
+Hannah: Does the judge have any discretion there?
+Will: No, it's mandatory. A confession that survives may still be excluded under section 78 for unfairness, and its weight challenged before the jury.
+Hannah: To what standard does a defendant prove a fact for admissibility?
+Will: The balance of probabilities, for a defendant or co-defendant; the prosecution proves such facts beyond reasonable doubt.
+Hannah: When and how is the challenge argued?
+Will: Normally before the evidence is given, without the jury in the Crown Court; magistrates often decide it during the trial. A voir dire, with evidence heard, is generally needed only where facts are disputed, or there's also a section 76 challenge. The common law discretion to exclude evidence more prejudicial than probative survives.
+Hannah (summing up): Under section 76, oppression or unreliability means the court must exclude unless the prosecution disproves it beyond reasonable doubt; under section 78, unfairness means it may.
+Will: Yes: one is mandatory once raised, the other a discretion.
+## Block 10: Breach of PACE Code D at trial
+Hannah: Before breaches of Code D, a confessions question: D says his confession was obtained by oppression, and the prosecution can't disprove it. Can the judge admit it as fair?
+Will (scenario pause): <think>
+Will: No: exclusion is mandatory. The trap is the fairness discretion, which only applies to a confession that survives.
+Hannah: Right: oppression not disproved means exclusion.
+Will: Finally, breach of PACE Code D at trial. A breach, such as no identification procedure when identity is disputed and one is practicable and useful, doesn't automatically exclude the identification: the defence applies under section 78. A significant breach, like the investigating officer running the procedure, a biased line-up, or the suspect's photo shown first, may lead to exclusion.
+Hannah: And what if the identification is admitted anyway?
+Will: The judge should tell the jury about the breach.
+Hannah (summing up): A Code D breach never excludes identification automatically; the defence applies under section 78, and if it's admitted the judge should tell the jury of the breach.
+Will: Yes: no automatic exclusion, and the jury told of any breach.
+## Recap
+Hannah: Last, a Code D question: a witness picks D out at a parade run by the investigating officer. Is that identification automatically excluded?
+Will (scenario pause): <think>
+Will: No: no Code D breach excludes automatically, so the defence applies under section 78, and a significant breach like this one may lead to exclusion. The trap is automatic exclusion, which never happens.
+Hannah: Yes: even a significant breach needs the application.
+Will: Now the quick-fire round.
+Hannah: What's the summary for who does what in the Crown Court?
+Will (quick-fire pause): <think>
+Will: The judge rules on law and may direct an acquittal, never a conviction; the jury decide the facts on court evidence alone.
+Hannah: What's the summary for addressing the judges?
+Will (quick-fire pause): <think>
+Will: Circuit judges and recorders are Your Honour; High Court judges in the Crown Court, Old Bailey judges and an honorary Recorder are My Lord or My Lady.
+Hannah: What's the summary for the trial's speeches?
+Will (quick-fire pause): <think>
+Will: The defence opens only with a witness of fact other than D, and it always closes last.
+Hannah: What's the summary for majority verdicts?
+Will (quick-fire pause): <think>
+Will: Unanimity first; after at least two hours ten minutes, and longer if the case's complexity needs it, ten of eleven or twelve, or nine of ten, must agree; nine jurors must be unanimous.
+Hannah: What's the summary for the client who admits guilt?
+Will (quick-fire pause): <think>
+Will: Put the prosecution to proof but never mislead the court; if the client insists on a false case, withdraw without saying why.
+Hannah: What's the summary for disclosure?
+Will (quick-fire pause): <think>
+Will: A defence statement is compulsory in the Crown Court and voluntary in the magistrates', due within 28 and 14 days respectively of initial disclosure; without one, no specific disclosure.
+Hannah: What's the summary for the burden and standard of proof?
+Will (quick-fire pause): <think>
+Will: The prosecution must make the jury sure of guilt; D proves insanity, diminished responsibility or a statutory reverse burden on the balance of probabilities.
+Hannah: What's the summary for visual identification?
+Will (quick-fire pause): <think>
+Will: Warn where the case depends wholly or substantially on a disputed identification; withdraw a poor one with no support; poor but supported may go to the jury with the warning.
+Hannah: What's the summary for excluding confessions?
+Will (quick-fire pause): <think>
+Will: Under section 76, oppression or unreliability means the court must exclude unless the prosecution disproves it beyond reasonable doubt; under section 78, unfairness means it may.
+Hannah: What's the summary for breaches of Code D?
+Will (quick-fire pause): <think>
+Will: A Code D breach never excludes identification automatically; the defence applies under section 78, and if it's admitted the judge should tell the jury of the breach.
+Hannah: And what decides most of this workshop's questions, in one sentence?
+Will: Most questions here turn on who decides and who proves: the judge rules on law and the jury on facts, and the prosecution must make the jury sure, except where D bears a legal burden on the balance of probabilities.

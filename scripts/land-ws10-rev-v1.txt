@@ -1,0 +1,174 @@
+---
+id: land-ws10-rev-v1
+unit: u-bpp-Land-10
+guide_hash: e2f411c80c
+made: 2026-12-01T08:45:27+00:00
+kind: revision
+title: Land WS10 · Revision · 18 min
+map:
+- The landlord's remedies
+- Ending a lease
+- Forfeiture: the right to forfeit, waiver and how it is exercised
+- Forfeiture for unpaid rent
+- Forfeiture for other breaches
+- Further rules: other remedies and other ways a lease ends
+recap:
+- Unpaid rent is a debt, sued for within 6 years of each due date; a former tenant or its guarantor is liable only if notified of the sum within 6 months of that date.
+- A fixed term ends automatically at expiry unless a statute continues it; a periodic tenancy ends by either party's notice to quit.
+- Accepting rent due after a known breach waives forfeiture: for good if once-and-for-all, but a continuing breach recurs daily, so the right revives.
+- For unpaid rent, no section 146 notice, just a formal demand unless excused; relief is normally granted once all arrears and costs are paid.
+- For other breaches, serve a section 146 notice and allow a reasonable time; remediable means the harm can be removed in a reasonable time, with compensation.
+- A long residential lease can't be forfeited for arrears unless over £350 or over 3 years old, and other breaches must first be admitted or determined.
+summary: Most questions turn on whether the breach is unpaid rent, needing a formal demand unless excused, or another breach, needing a section 146 notice and a reasonable time, and on whether the landlord, knowing of the breach, has waived the right to forfeit.
+invented:
+- a shop whose access is blocked by the landlord's builders
+- rent that fell due eight months ago
+- a week before the hearing
+- £200 of service charge that fell due a few months ago
+guide_only:
+- P:LL-5.2-01
+- P:LL-5.7-03
+- add:6
+- add:7
+- P:LL-5.6-09
+- P:LL-5.6-16
+- add:2
+- add:3
+- P:LL-5.6-11
+- add:13
+- add:14
+- P:LL-5.6-18
+- P:LL-5.7-04
+- P:LL-5.7-10
+- P:LL-5.7-12
+---
+## Map
+Will: Today's question: when a tenant breaks the lease, what can the landlord do, and how does a lease end? Six areas, in three parts: remedies and how a lease ends; forfeiture, step by step; and further rules.
+Hannah: First, a warm-up from last time. The landlord's builders block access to a tenant's shop for weeks, and the shop was damp from the start. Which breaches quiet enjoyment?
+Will (scenario pause): <think>
+Will: Only the blocked access: the landlord mustn't substantially interfere with the tenant's possession and use. The tempting answer is both, but the covenant doesn't cover the physical condition at the start.
+Hannah: Right: interfering with use counts, and the starting condition doesn't.
+## Block 1: The landlord's remedies
+Will: Yes. Now the landlord's remedies, starting with unpaid rent, which the landlord can sue for as a debt. The limit is 6 years from each payment falling due.
+Hannah: And whom can the landlord sue for them?
+Will: The current tenant and any guarantor; under an old lease the original tenant; under a new lease a former tenant bound by an AGA. But a former tenant, or a former tenant's guarantor, can be sued for a sum only if a section 17 notice was served. The deadline is 6 months from the sum falling due. The current tenant needs no notice. The landlord may also use any rent deposit.
+Hannah: And for other breaches, what will a court give the landlord?
+Will: An injunction is the usual remedy to stop a breach of a negative covenant. Specific performance of a tenant's repairing covenant is only for exceptional cases, such as no forfeiture clause or self-help right and the premises deteriorating. Damages for breach of a repairing covenant, express or implied, can't exceed the amount, if any, by which the breach diminishes the value of the reversion. And on a covenant to leave or put the premises in repair at the end, there are no damages if, at or shortly after the end, they'd be pulled down or so structurally altered that the repairs would be valueless.
+Hannah: What if the tenant assigns or sublets in breach of covenant?
+Will: The dealing still takes effect. But the landlord may forfeit if there's a forfeiture clause, and may claim damages or an injunction against a threatened dealing. It's a once-and-for-all breach usually treated as incapable of remedy, and under a new lease an excluded assignment, so the outgoing tenant isn't released.
+Hannah (summing up): Unpaid rent is a debt, sued for within 6 years of each due date; a former tenant or its guarantor is liable only if notified of the sum within 6 months of that date.
+Will: Yes: six years to sue for each payment, and for a former tenant or its guarantor, notice of the sum within six months of it.
+## Block 2: Ending a lease
+Hannah: Before endings, a question on arrears. A former tenant under a new lease gave an AGA, its assignee missed rent eight months ago, and no notice was served. Can the landlord sue the former tenant?
+Will (scenario pause): <think>
+Will: Not for that rent: it needed a section 17 notice within 6 months of the sum falling due. The tempting answer is yes because of the AGA, but the AGA still needs that notice.
+Hannah: Right: the AGA keeps it liable, but only with notice in time.
+Will: Yes. Now, ending a lease: first ask whether it's a fixed term or periodic. A fixed term ends automatically on expiry, with no notice needed at common law, unless a statute continues it, as for a protected business tenancy. Without a break clause, forfeiture or agreed surrender, neither party can end it early.
+Hannah: And how does a periodic tenancy end?
+Will: By either party's notice to quit. At common law that's at least one full period, expiring at the end of a completed period; a yearly tenancy needs at least half a year, expiring at the end of a year of the tenancy. The parties may agree different terms.
+Hannah: How must a break clause be used?
+Will: Strictly by its terms: the right notice period, form and service, with any conditions, like vacant possession, strictly met. A minor error isn't fatal if a reasonable recipient would understand the notice. Rent paid in advance for after the break date isn't refundable unless the lease says so.
+Hannah: And what does a surrender need?
+Will: The tenant gives up the lease to its immediate landlord, who accepts it, and it merges in the reversion and ends. Both must agree, and an express surrender must be by deed. Surrender by operation of law needs no deed, but arises only where the parties' conduct unequivocally shows the lease has ended. That's when the tenant returns the keys and leaves, and the landlord re-lets or moves in itself; or the landlord grants the tenant a new lease, or a variation extending the term or premises. Merely taking the keys, changing the locks for security or marketing isn't enough.
+Hannah: And how is a merger different from a surrender?
+Will: In a merger, the tenant acquires the landlord's reversion, or both come to the same person in the same capacity, and the lease ends, unless the owner intends to keep them separate. And forfeiture is the landlord's remedy only: a tenant can't forfeit.
+Hannah (summing up): A fixed term ends automatically at expiry unless a statute continues it; a periodic tenancy ends by either party's notice to quit.
+Will: Yes: expiry for a fixed term, notice for a periodic one.
+## Block 3: Forfeiture: the right to forfeit, waiver and how it is exercised
+Hannah: Before forfeiture, a question on surrender. A tenant posts back the keys and leaves; the landlord changes the locks for security and markets the shop. Is the lease surrendered?
+Will (scenario pause): <think>
+Will: Not yet: that conduct doesn't unequivocally show the lease has ended. The tempting answer is yes, since the tenant has gone, but it takes the landlord re-letting or moving in.
+Hannah: Right: the landlord's own conduct must show the end, and re-letting would.
+Will: Yes. Now forfeiture, step by step: the right to forfeit, waiver and how it is exercised. Forfeiture needs an express right of re-entry, a forfeiture clause. Without one, the landlord can't end the lease for breach and is limited to other remedies: debt, damages and an injunction.
+Hannah: When does the landlord waive the right to forfeit?
+Will: When, knowing of the breach, it does an unequivocal act recognising the lease as continuing; its agents' knowledge counts. The classic act is demanding or accepting rent due after the breach, even if marked "without prejudice".
+Hannah: Does it matter what kind of breach it was?
+Will: That's what decides it. A once-and-for-all breach, like unlawful subletting, is waived for good. A continuing breach, like disrepair or a wrong use, recurs daily, so the right revives.
+Hannah: Does waiver also stop the landlord claiming damages?
+Will: It doesn't: waiver affects only forfeiture, so the landlord can still claim damages or an injunction for that breach.
+Hannah: How does a landlord actually forfeit?
+Will: By issuing and serving court proceedings for possession, where service is the unequivocal election that ends the lease, or by peaceable re-entry, such as changing the locks on empty premises. Peaceable re-entry doesn't stop the tenant applying for relief.
+Hannah: When is peaceable re-entry ruled out?
+Will: For premises let as a dwelling, mixed business use included, while anyone is lawfully living there: those need a court order. And using or threatening violence to enter against someone present who objects is a crime.
+Hannah (summing up): Accepting rent due after a known breach waives forfeiture: for good if once-and-for-all, but a continuing breach recurs daily, so the right revives.
+Will: Yes: the kind of breach decides whether waiver lasts.
+## Block 4: Forfeiture for unpaid rent
+Hannah: Before unpaid rent, a question mixing two areas. The managing agent knows the tenant has sublet in breach, and the landlord then accepts the next quarter's rent. Can it still forfeit, or claim damages?
+Will (scenario pause): <think>
+Will: It can't forfeit, but it can claim damages. Subletting is once-and-for-all, the agent's knowledge counts, and the rent waived forfeiture for good. The tempting answer is that the right revives, but only a continuing breach revives it.
+Hannah: Right: forfeiture is gone for good, but the damages claim survives.
+Will: Yes. Now forfeiture for unpaid rent. It needs no section 146 notice, but at common law it needs a formal demand, with two exceptions.
+Hannah: What are those two exceptions?
+Will: One, the lease dispenses with it, as leases usually do. Two, at least 6 months' rent is in arrears and there are insufficient goods on the premises to recover it by CRAR.
+Hannah: How can a county court tenant stop the claim?
+Will: It's stayed automatically if the tenant pays all arrears and costs into court in time. That's at least 5 clear days before the hearing.
+Hannah: And if the tenant hasn't paid by then?
+Will: The court orders possession in not less than 4 weeks. That's unless the tenant pays the arrears and costs within that time, which can be extended.
+Hannah: What if the landlord already has possession back?
+Will: After the landlord recovers possession, or peaceably re-enters, the tenant may apply for relief within 6 months. Relief is normally granted if all arrears and costs are paid, save in exceptional circumstances, because forfeiture is treated as security for rent.
+Hannah: And when can that relief be refused?
+Will: Where the tenant didn't apply with reasonable promptness, or the landlord has meanwhile changed its position, say by re-letting to a third party, or where relief would help the tenant continue another breach.
+Hannah: And what happens to subtenants and mortgagees?
+Will: Forfeiting the head lease ends any sublease and mortgage of it. But a subtenant or mortgagee can apply for relief, for rent or other breaches. The court may then vest the premises in it under a new lease from the landlord, for no longer than its own sublease, on terms such as paying arrears and remedying breaches.
+Hannah (summing up): For unpaid rent, no section 146 notice, just a formal demand unless excused; relief is normally granted once all arrears and costs are paid.
+Will: Yes: a demand, not a section 146 notice, and paying everything normally earns relief.
+## Block 5: Forfeiture for other breaches
+Hannah: Before other breaches, a question on rent relief. A county court tenant pays all the arrears and costs into court a week before the possession hearing. What happens to the claim?
+Will (calculation pause): <think>
+Will: It's stayed automatically: that's at least 5 clear days before the hearing. The tempting answer is a possession order in 4 weeks, but that's for a tenant who hasn't paid by the hearing.
+Hannah: Right: paying everything in that early stays the claim.
+Will: Yes. Now forfeiture for other breaches. For any breach other than non-payment of rent, the landlord must first serve a section 146 notice. It specifies the breach, requires it to be remedied if it's capable of remedy, and requires compensation if the landlord wants it.
+Hannah: Can the landlord forfeit as soon as that notice is served?
+Will: No, it must first allow a reasonable time for compliance. For a remediable breach, that's enough time to do the remedy, depending on the work needed; for an irremediable one, a short period to let the tenant consider its position and apply for relief.
+Hannah: What makes a breach capable of remedy?
+Will: Whether its harm can be removed within a reasonable time, with compensation. Breaches of positive covenants, like repair, usually can be remedied; so can many breaches of negative covenants, like a prohibited use, by stopping it.
+Hannah: And which breaches can't be remedied?
+Will: Those that attach a stigma to the premises, such as illegal or immoral use where the tenant knew or should have known; and an unlawful assignment or subletting. So a tenant who hasn't repainted can do the work and pay compensation, but a brothel's stigma can't be removed.
+Hannah (summing up): For other breaches, serve a section 146 notice and allow a reasonable time; remediable means the harm can be removed in a reasonable time, with compensation.
+Will: Yes: notice, a reasonable wait, and can the harm be undone.
+## Block 6: Further rules: other remedies and other ways a lease ends
+Hannah: Before the further rules, a question on other breaches. A tenant knowingly let its premises be used as a brothel. Must the landlord's section 146 notice require a remedy, and how long must it wait?
+Will (scenario pause): <think>
+Will: The stigma makes the breach incapable of remedy, so the notice needn't require one, and the landlord need wait only a short period. The tempting answer is time to stop the use, but stopping can't remove the stigma.
+Hannah: Right: no remedy to demand, and only a short wait.
+Will: Yes. Now further rules: other remedies and other ways a lease ends, starting with long residential leases. Those are leases over 21 years, and forfeiting them is restricted.
+Hannah: What's the restriction for small sums?
+Will: No forfeiture for unpaid rent, service charges or administration charges unless the amount exceeds £350 or has been due for more than 3 years.
+Hannah: And what are the other restrictions?
+Will: Ground rent isn't due unless demanded by prescribed notice. A section 146 notice for other breaches can't be served until the breach is admitted or determined by a tribunal or court. And service charge forfeiture needs the sum agreed or determined.
+Hannah: What must the landlord's solicitor avoid here?
+Will: When pressing arrears or threatening forfeiture against an unrepresented tenant, the solicitor mustn't take unfair advantage or mislead the tenant about the landlord's rights, say by claiming relief isn't available.
+Hannah: And what can a tenant do when the landlord breaks the lease?
+Will: Breach of quiet enjoyment or of non-derogation from grant gives damages and an injunction. Unlawfully evicting or harassing a residential occupier is also a crime and can lead to statutory damages.
+Hannah: What happens to a sublease when the head lease is surrendered?
+Will: It survives: the subtenant becomes the head landlord's direct tenant on the same terms. Forfeiture of the head lease, by contrast, ends the sublease, subject to relief.
+Hannah: And can a lease ever be frustrated?
+Will: In principle, but almost never: a temporary loss of use for part of a long term isn't enough, and Brexit didn't frustrate a lease.
+Hannah (summing up): A long residential lease can't be forfeited for arrears unless over £350 or over 3 years old, and other breaches must first be admitted or determined.
+Will: Yes: money limits, and the breach decided first.
+## Recap
+Hannah: One last question. A flat on a long residential lease has £200 of service charge unpaid, which fell due a few months ago. Can the landlord forfeit?
+Will (scenario pause): <think>
+Will: Not yet: it's under £350 and not due for more than 3 years, and service charge forfeiture needs the sum agreed or determined. The tempting answer is yes after the usual steps, but the long-lease limits come first.
+Hannah: Right: small, recent arrears can't found a forfeiture on a long lease.
+Will: Yes. Now the quick-fire round.
+Hannah: What's the summary for the landlord's remedies?
+Will (quick-fire pause): <think>
+Will: Unpaid rent is a debt, sued for within 6 years of each due date; a former tenant or its guarantor is liable only if notified of the sum within 6 months of that date.
+Hannah: What's the summary for ending a lease?
+Will (quick-fire pause): <think>
+Will: A fixed term ends automatically at expiry unless a statute continues it; a periodic tenancy ends by either party's notice to quit.
+Hannah: What's the summary for the right to forfeit and waiver?
+Will (quick-fire pause): <think>
+Will: Accepting rent due after a known breach waives forfeiture: for good if once-and-for-all, but a continuing breach recurs daily, so the right revives.
+Hannah: What's the summary for forfeiting for unpaid rent?
+Will (quick-fire pause): <think>
+Will: For unpaid rent, no section 146 notice, just a formal demand unless excused; relief is normally granted once all arrears and costs are paid.
+Hannah: What's the summary for forfeiting for other breaches?
+Will (quick-fire pause): <think>
+Will: For other breaches, serve a section 146 notice and allow a reasonable time; remediable means the harm can be removed in a reasonable time, with compensation.
+Hannah: What's the summary for long leases and the further rules?
+Will (quick-fire pause): <think>
+Will: A long residential lease can't be forfeited for arrears unless over £350 or over 3 years old, and other breaches must first be admitted or determined.
+Hannah: And if you put the whole workshop in one sentence, what would it be?
+Will: Most questions turn on whether the breach is unpaid rent, needing a formal demand unless excused, or another breach, needing a section 146 notice and a reasonable time, and on whether the landlord, knowing of the breach, has waived the right to forfeit.

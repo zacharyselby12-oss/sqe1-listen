@@ -1,0 +1,156 @@
+---
+id: land-ws09-rev-v1
+unit: u-bpp-Land-09
+guide_hash: aefef69ad6
+made: 2026-12-01T08:45:27+00:00
+kind: revision
+title: Land WS09 · Revision · 18 min
+map:
+- Lease anatomy: landlord and guarantor covenants, rights and execution
+- Covenants in leases: repair, the types of covenant, alterations and user
+- Alienation covenants: assignment, subletting, consent and AGAs
+- Enforceability of leasehold covenants: old and new leases, former tenants and subleases
+- LTCA 1995 retrospective provisions: default notices, variations and overriding leases
+- Outside the sessions: non-derogation and anti-avoidance
+recap:
+- Quiet enjoyment covers substantial interference, not the starting condition; a legal lease needs a deed, save the short-lease exception, and registration over 7 years.
+- Absolute covenants allow refusal for any reason; qualified ones against assigning, underletting, charging or parting with possession bar unreasonable refusal.
+- A legal assignment needs a deed; on a written application under a qualified covenant, the landlord must consent within a reasonable time unless it proves refusal reasonable.
+- Old leases keep the original tenant liable all term, subject to former-tenant protections; on new leases, a lawful assignment releases it for the future.
+- No notice within 6 months of a fixed charge falling due, no liability for it on a former tenant or guarantor; nor for amounts referable to a later variation the landlord had an absolute right to refuse.
+- The landlord mustn't use retained land to frustrate the lease's purpose; agreements frustrating the 1995 Act, like an outgoing tenant's liability beyond an AGA, are void.
+summary: An old lease keeps the original tenant liable, subject to former-tenant protections, but a lawful assignment of a new lease releases it for the future; and qualified covenants against assigning or subletting bar unreasonable refusal.
+invented:
+- Tom
+- Asha
+- Kemi
+- three years (Kemi's lease)
+- Liam
+- Nina
+- eight months (the late notice)
+- Sara
+guide_only:
+- P:LL-4.2-01 (express grant and reservation: taught in depth in Land WS03; left out for length)
+- P:LL-5.2-03 (exclusive possession and reserved rights of entry: taught in depth in Land WS08; left out for length)
+- P:LL-1.6-09 (exceptions to the deed requirement: taught in depth in Land WS08; left out for length)
+- P:LL-5.1-13 (a sublease for any shorter term; one for the whole term is an assignment: taught in depth in Land WS08; left out for length)
+- P:LL-5.4-05 (a former tenant's indemnities: left out for length)
+- P:LL-5.3-05 (the head landlord's routes against a subtenant: left out for length)
+- P:LL-5.1-12 (the tenant's implied obligations: left out for length)
+- P:LL-5.5-09 (strict construction of alienation covenants: left out for length)
+- P:LL-5.4-03 (an old lease's reversion sold: left out for length)
+- P:LL-5.5-10 (no fine for consent, expenses and reasonable conditions: left out for length)
+- add:11 (the overriding lease's term, the remainder plus three days: left out for length)
+- P:LL-5.4-02 (the touch and concern test and its examples: left out for length)
+- P:LL-5.5-11 (transfers by operation of law: the point is not yet checked, so the checked guide does not state it)
+---
+## Map
+Will: Today, leases: what a lease promises, and who can enforce its covenants once the lease or reversion changes hands. Six areas, in three groups: the lease and its covenants, meaning anatomy, covenants and alienation; enforcing leasehold covenants, including the 1995 Act's protections; and two points from outside the sessions.
+Hannah: First, a warm-up from last time. Tom occupies with consent, negotiations over, paying a yearly rent monthly, which the owner accepts. What periodic tenancy may be implied?
+Will (scenario pause): <think>
+Will: A yearly one: the period follows how the rent is calculated, not the tempting monthly instalments.
+Hannah: Yes: a rent calculated yearly makes Tom's tenancy yearly.
+## Block 1: Lease anatomy: landlord and guarantor covenants, rights and execution
+Will: First, lease anatomy: what does the landlord promise, and how is a lease made legal? Every lease implies the landlord's covenant for quiet enjoyment: neither the landlord nor anyone lawfully claiming under it may substantially interfere with the tenant's possession and use, as by harassment or cutting off utilities. But it doesn't cover the physical condition of the premises at the start of the lease.
+Hannah: And when is the tenant's guarantor released?
+Will: Under a new lease, to the same extent as the tenant. And under either regime, by a variation that could prejudice it, unless it consented or the guarantee permits variations. Now execution: a legal lease needs a deed, with one exception. The limit is 3 years. A lease not exceeding that, taking effect in possession at the best rent reasonably obtainable without a premium, can be oral or written. Periodic tenancies normally qualify, and so does an underlease on those terms.
+Hannah: And when must a lease be registered?
+Will: The trigger is more than 7 years. Granted that long out of a registered title, it must be completed by registration, and is equitable only until then; out of unregistered land, it triggers first registration.
+Hannah: And what about a legal lease of 7 years or less?
+Will: Granted, not assigned, it's an overriding interest, so it needn't be registered, with three exceptions. One over 3 years can be protected by notice.
+Hannah: So which leases that short must still be registered?
+Will: Three, whatever their length: one taking effect in possession more than 3 months after grant, one giving a discontinuous right to possession, or a right-to-buy grant.
+Hannah (summing up): Quiet enjoyment covers substantial interference, not the starting condition; a legal lease needs a deed, save the short-lease exception, and registration over 7 years.
+Will: Yes: substantial interference, not condition; then deed and registration.
+## Block 2: Covenants in leases: repair, the types of covenant, alterations and user
+Hannah: Before covenants in leases, a question on lease anatomy. Asha's landlord cuts off her electricity, and her flat was damp from the start. Which breaches quiet enjoyment?
+Will (scenario pause): <think>
+Will: Only the electricity: that substantially interferes with her use. The damp tempts you, but the starting condition isn't covered.
+Hannah: Right: interference breaches it, and damp from day one doesn't.
+Will: Now, covenants in leases: who repairs, and when can consent be refused? No general repairing obligation is implied on a landlord, with exceptions. On a residential lease of less than 7 years, the landlord must repair the structure and exterior and the installations for services such as water, gas and heating. It can't contract out, it's liable only once it has notice, and it must keep the dwelling fit for human habitation. Any landlord must also take reasonable care of retained common parts the tenant needs to use.
+Hannah: And when can a landlord refuse consent to a dealing?
+Will: Four dealings matter: assigning, underletting, charging and parting with possession. Under a qualified covenant, consent to them is not to be unreasonably withheld, though the landlord may require its reasonable legal and other expenses; a fully qualified covenant says so expressly. Under an absolute one, the landlord may refuse for any reason or none, though it may waive it. A qualifying lease is a non-residential one granted on or after 1 January 1996. For such a lease, refusing consent to an assignment in circumstances, or consenting to one on conditions, agreed in advance isn't unreasonable; that's for assignment only.
+Hannah: So when is a refusal reasonable?
+Will: Only for reasons connected with the landlord-tenant relationship and the lease's subject matter, and never to gain a collateral advantage. It's a question of fact: the intended use can justify refusal even where the lease permits it, as can harm to the landlord's trading interests in neighbouring property. The landlord need only show a reasonable landlord could have reached its conclusion; but refusing because of a protected characteristic is unlawful discrimination.
+Hannah (summing up): Absolute covenants allow refusal for any reason; qualified ones against assigning, underletting, charging or parting with possession bar unreasonable refusal.
+Will: Yes: any reason when absolute, reasonableness when qualified.
+## Block 3: Alienation covenants: assignment, subletting, consent and AGAs
+Hannah: Before alienation covenants, a question on repair. Kemi's three-year residential lease is silent on repairs, and her boiler breaks. Must the landlord fix it?
+Will (scenario pause): <think>
+Will: Yes, once it has notice: on a residential lease under 7 years, it must repair the installations. No tempts you, as no general duty is implied, but this is the exception.
+Hannah: Right: residential and under 7 years makes Kemi's boiler the landlord's job.
+Will: Now, alienation covenants: can the tenant assign or sublet, and when must the landlord consent? An alienation covenant restricts assigning or subletting, charging, or parting with possession; without one, the tenant may freely assign or sublet. An assignee takes the whole remaining term and privity of estate with the landlord. A subtenant takes a new lease from the tenant, with privity of contract and estate between them but none with the head landlord, so the head landlord can't sue the subtenant on the head lease covenants unless the subtenant gave it a direct covenant; but a new lease's restrictive covenants bind any occupier, subtenants included.
+Hannah: What form must an assignment take?
+Will: A legal assignment needs a deed, even of an oral lease, and a registered lease must be registered; otherwise it's only equitable. That matters because, under an old lease, there's no privity of estate with an equitable assignee or under an equitable lease, so the covenants aren't enforceable against it at law; the 1995 Act does cover equitable leases and equitable assignments of new leases.
+Hannah: Under a qualified covenant, what must the landlord do on a written application?
+Will: Under the Landlord and Tenant Act 1988, it must consent within a reasonable time, weeks rather than months, unless it's reasonable not to; consent on an unreasonable condition doesn't count. It must serve written notice of its decision, with any conditions or reasons for refusal, and take reasonable steps to get a copy to anyone else whose consent is needed. It must prove that its timing, any refusal and any condition were reasonable, and can rely only on reasons in its notice; refusals or conditions pre-agreed for a qualifying lease are reasonable. Breach is a tort, giving the tenant damages.
+Hannah: And what can the tenant do about an unreasonable refusal?
+Will: Three things: go ahead without consent, with no breach and so no forfeiture, though it's risky if a court later finds the refusal reasonable; seek a declaration that the refusal was unreasonable; or claim damages under the 1988 Act for delay or unreasonable refusal.
+Hannah: Where do pre-agreed conditions and AGAs fit in?
+Will: For a commercial lease granted on or after that 1996 date, the lease can set out in advance when the landlord may refuse consent to an assignment, or conditions it may impose, such as an authorised guarantee agreement, an AGA; refusing on those grounds isn't unreasonable. That's for assignment only, not underletting, and not residential leases. Under an AGA, the outgoing tenant guarantees its immediate assignee only, until that assignee is released on a lawful assignment. It's a lawful condition of consent whenever it's pre-agreed, reasonable under a qualified covenant, or under an absolute one.
+Hannah (summing up): A legal assignment needs a deed; on a written application under a qualified covenant, the landlord must consent within a reasonable time unless it proves refusal reasonable.
+Will: Yes: a deed for a legal assignment, and the burden of proof on the landlord.
+## Block 4: Enforceability of leasehold covenants: old and new leases, former tenants and subleases
+Hannah: Before enforceability of leasehold covenants, a question on alienation. Under a qualified covenant, Liam's landlord refuses his written application in a notice giving no reasons, then cites poor references. Can it rely on them?
+Will (scenario pause): <think>
+Will: It can't: it may rely only on reasons in its notice. Poor references tempt you, as a good reason in principle, but it never stated them.
+Hannah: Right: unstated reasons can't rescue Liam's refusal.
+Will: Now, enforceability of leasehold covenants: once the lease or reversion changes hands, who can enforce, and against whom? Privity of contract binds the original landlord and tenant, and under an old lease it lasts the whole term, even after either assigns. Privity of estate lets the current holders of the reversion and of the lease, by legal assignment, enforce covenants against each other: under an old lease, only those that touch and concern the land; under a new lease, all those not expressed to be personal.
+Hannah: So what makes a lease old or new?
+Will: Its date of grant, not of any assignment. The date is 1 January 1996. Granted before it, a lease is old; on or after it, new. But one granted later under an agreement, court order or option made before it is old too. So an eighties lease assigned last year is still old.
+Hannah: Under an old lease, what happens to the original tenant after assigning?
+Will: Because privity of contract continues, it stays liable for later assignees' breaches all term, and the original landlord stays liable on its covenants after selling the reversion. But a former tenant or guarantor is liable for a fixed charge only if served notice in time. The limit is 6 months from the charge falling due. Nor is it liable for amounts referable to a later variation the landlord had an absolute right to refuse.
+Hannah: And what passes to an assignee of an old lease?
+Will: Through privity of estate, it takes the benefit and burden of covenants that touch and concern the land, meaning they have reference to the lease's subject matter; personal covenants don't pass.
+Hannah: Now new leases: is the outgoing tenant released?
+Will: On a lawful assignment, automatically, from the tenant covenants for the future, losing the landlord covenants' benefit; it stays liable for its own breaches before the assignment. But an excluded assignment, one in breach of covenant or by operation of law, as on death or bankruptcy, doesn't release it; release waits for the next assignment that isn't excluded.
+Hannah: And is a landlord who sells the reversion of a new lease released?
+Will: Not automatically. To seek release, it serves notice before the assignment or within 4 weeks after. It's released if the tenant doesn't object within 4 weeks, or consents, or the court declares release reasonable; if not, it can try again on a later assignment.
+Hannah: Which covenants pass on assigning a new lease or its reversion?
+Will: All landlord and tenant covenants, automatically, whether or not they touch and concern the land, except personal ones. But the assignee takes no rights or liabilities for the time before the assignment, so the right to sue for earlier arrears stays with the assignor unless expressly assigned, though the right to forfeit for an earlier breach passes. And a new lease's restrictive covenants are directly enforceable against any owner or occupier of any part of the premises, subtenants, licensees and squatters included.
+Hannah (summing up): Old leases keep the original tenant liable all term, subject to former-tenant protections; on new leases, a lawful assignment releases it for the future.
+Will: Yes: the grant date picks the regime, which decides release.
+## Block 5: LTCA 1995 retrospective provisions: default notices, variations and overriding leases
+Hannah: Before the 1995 Act's retrospective provisions, a question on enforceability. Nina's new lease needed consent to assign, but she assigned without it. Is she released?
+Will (scenario pause): <think>
+Will: She isn't: an assignment in breach of covenant is excluded, so release waits for the next one that isn't. Automatic release tempts you, but it follows only a lawful assignment.
+Hannah: Right: assigning without consent leaves Nina bound.
+Will: Now, the 1995 Act's retrospective provisions, for old and new leases alike: what protects a former tenant or guarantor still liable for a later tenant's default? A fixed charge means rent, service charge or another liquidated sum. To recover one from either of them, the landlord must serve notice within 6 months of it falling due, or it can't; and if the amount may later rise, the notice must say so. Nor are they liable for amounts referable to a variation made after the assignment, where the landlord had an absolute right to refuse it.
+Hannah: And what can a former tenant do once it has paid?
+Will: A former tenant or guarantor who has paid in full under that notice, with any interest, can call for an overriding lease: a lease of the reversion, making it the defaulting tenant's landlord, so it can enforce or forfeit. The limit is 12 months: it must ask in writing within 12 months of payment. Being asked to pay isn't enough.
+Hannah: And when is no overriding lease due, even after payment in full?
+Will: In three cases: once the lease has ended, while an overriding lease already granted is still in force, or if someone else has already validly requested one and not withdrawn or abandoned the request.
+Hannah (summing up): No notice within 6 months of a fixed charge falling due, no liability for it on a former tenant or guarantor; nor for amounts referable to a later variation the landlord had an absolute right to refuse.
+Will: Yes: timely notice or no fixed charge, and nothing for a variation the landlord could absolutely refuse.
+## Block 6: Outside the sessions: non-derogation and anti-avoidance
+Hannah: Before non-derogation and anti-avoidance, a question on default notices. An original tenant assigned its lease, and the assignee's rent fell due eight months ago; only now is notice served on the original tenant. Can the landlord recover that rent from it?
+Will (scenario pause): <think>
+Will: It can't: notice had to come within 6 months of the rent falling due. Privity of contract tempts you, but a former tenant's liability for a fixed charge depends on that notice.
+Hannah: Yes: eight months is too late, so that rent can't be recovered from the former tenant.
+Will: Now, two points from outside the sessions: non-derogation and anti-avoidance. The landlord mustn't use land it retains in a way that frustrates the purpose for which the lease was granted. And any agreement that would frustrate the 1995 Act is void, such as a clause keeping the outgoing tenant liable after a lawful assignment beyond an AGA, or one making its guarantor guarantee the assignee directly.
+Hannah (summing up): The landlord mustn't use retained land to frustrate the lease's purpose; agreements frustrating the 1995 Act, like an outgoing tenant's liability beyond an AGA, are void.
+Will: Yes: no frustrating the lease, and no getting round the Act.
+## Recap
+Hannah: Last, a question mixing two areas. Sara's new lease keeps her liable all term after any assignment, beyond any AGA. She assigns lawfully. Is she bound by that clause?
+Will (scenario pause): <think>
+Will: She isn't: the clause frustrates the Act, so it's void, and her lawful assignment releases her. Her agreement tempts you, but an AGA for her immediate assignee is the most she can be held to.
+Hannah: Right: the clause is void, and Sara is released. Now the quick-fire round. What's the summary for lease anatomy?
+Will (quick-fire pause): <think>
+Will: Quiet enjoyment covers substantial interference, not the starting condition; a legal lease needs a deed, save the short-lease exception, and registration over 7 years.
+Hannah: What's the summary for the covenants in a lease?
+Will (quick-fire pause): <think>
+Will: Absolute covenants allow refusal for any reason; qualified ones against assigning, underletting, charging or parting with possession bar unreasonable refusal.
+Hannah: What's the summary for alienation and consent?
+Will (quick-fire pause): <think>
+Will: A legal assignment needs a deed; on a written application under a qualified covenant, the landlord must consent within a reasonable time unless it proves refusal reasonable.
+Hannah: What's the summary for who can enforce leasehold covenants?
+Will (quick-fire pause): <think>
+Will: Old leases keep the original tenant liable all term, subject to former-tenant protections; on new leases, a lawful assignment releases it for the future.
+Hannah: What's the summary for the protections for former tenants?
+Will (quick-fire pause): <think>
+Will: No notice within 6 months of a fixed charge falling due, no liability for it on a former tenant or guarantor; nor for amounts referable to a later variation the landlord had an absolute right to refuse.
+Hannah: What's the summary for non-derogation and anti-avoidance?
+Will (quick-fire pause): <think>
+Will: The landlord mustn't use retained land to frustrate the lease's purpose; agreements frustrating the 1995 Act, like an outgoing tenant's liability beyond an AGA, are void.
+Hannah: And in one sentence, what decides most of this workshop's questions?
+Will: An old lease keeps the original tenant liable, subject to former-tenant protections, but a lawful assignment of a new lease releases it for the future; and qualified covenants against assigning or subletting bar unreasonable refusal.

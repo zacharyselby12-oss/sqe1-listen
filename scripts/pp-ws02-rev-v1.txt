@@ -1,0 +1,261 @@
+---
+id: pp-ws02-rev-v1
+unit: u-bpp-PP-02
+guide_hash: 14b854a00b
+made: 2026-12-01T08:45:28+00:00
+kind: revision
+title: PP WS02 · Revision · 23 min
+map:
+- Deducing and investigating title: timing, aims and title documents
+- Registered title: official copies, title plan and the property register
+- Proprietorship register: class of title, proprietor and restrictions
+- Proprietorship register: co-ownership and overreaching
+- Charges register: mortgages and other entries
+- Charges register: covenants and how to deal with them
+- Unregistered title: first registration and deducing title (epitome, root, chain)
+- Investigating unregistered title: index map search, root, chain, execution and stamping
+- Unregistered title issues: co-ownership
+- Unregistered title issues: land charges and mortgages
+- Unregistered title issues: rights benefiting and burdening the land
+- Conduct: acting for both sides, buyer and lender, and publishing costs
+recap:
+- Under the Standard Conditions, there are no requisitions on title shown before the contract, so resolve title queries before exchange, or cover them by a special condition.
+- Until registered, an express easement over registered land is only equitable, so without a notice a registered buyer for valuable consideration takes free.
+- Below absolute, report the risk and check the lender accepts the title; then consider indemnity insurance or an upgrade.
+- Paying two trustees in good faith overreaches; under Form A, a sole survivor needs a second trustee, unless solely beneficially entitled.
+- Clear third-party entries before completion, or the buyer takes subject to them; the seller's mortgage is usually redeemed on completion.
+- A restrictive covenant's burden can run in equity; a positive one's never passes, so the original covenantor stays liable.
+- If the seller's acquisition missed registration, the seller registers first; otherwise the buyer applies within two months of completion.
+- An individual's deed delivered before 31 July 1990 needed a seal; from then, none is needed.
+- A surviving joint tenant of unregistered land sells alone only if all three 1964 Act conditions are met.
+- An unregistered C four or D charge is void against a purchaser of a legal estate for money or money's worth, but binds a donee.
+- In unregistered land, legal rights bind everyone but a puisne mortgage; registrable equitable interests bind only if registered; the rest depend on notice.
+- Seller and buyer normally can't share a solicitor; buyer and lender usually can, until the buyer forbids disclosure the lender would want.
+summary: Most questions turn on whether the buyer takes free: raise title queries before exchange, check each right is registered or protected as its kind requires, and clear the seller's mortgage and third-party entries, or overreach by paying two trustees, by completion.
+invented:
+- Priya
+- Omar
+- Lena
+- Mark
+- Ruth
+- Sam
+- Tariq
+- Uma
+- Vic
+- Gwen
+- Hal
+- Ivy
+- Kate
+- Leo
+- five years
+guide_only:
+- P:PP-7.1.1.a-05 (the bar on requisitions on matters within SC 3.1.2 is look-up; the after-contract time limits are said)
+- P:PP-2.2-08 (documents referred to on the register: official copies, filed documents and insurance)
+- P:LL-2.1.1-04 (the three parts of the register: taught in its own workshop)
+- P:PP-3.2-02 (an unadopted road: the adoption agreement and bond)
+- P:LL-2.1.2-06 (how an easement or charge over a registered estate is completed by registration: taught in its own workshop)
+- P:LL-2.1.1-05 (the full list of classes of title, and what a first proprietor with absolute title takes subject to)
+- P:PP-2.2-09 (the registrar's indemnity for a mistake in an official copy, and admissibility)
+- P:PP-2.3-07 (attorneys and the two-trustee rule)
+- P:PP-1-03 (the definition of an undertaking, performance and enforcement)
+- P:PP-13.5-02 (executing a lease and counterpart, and a company's methods of execution in full)
+- D1.4 (the supporting evidence the epitome includes)
+- P:LL-2.2.2-01 (the list of land charge classes and what each protects)
+- P:PP-1-09 (the cost information a firm must publish)
+- D5.2 (what each lower class of title excludes)
+- D8.8 (how the benefit of a covenant passes in equity)
+- P:PP-2.3-05 (discharging a mortgage of unregistered land by vacating receipt)
+---
+## Map
+Will: The big question: is the title good, and will the buyer take free? Twelve areas, in three groups.
+Hannah: What's in the first group, on investigating title and the register?
+Will: Six areas, from timing through the three registers. Then five on unregistered title, and one on conduct and cost information.
+## Block 1: Deducing and investigating title: timing, aims and title documents
+Hannah: Let's start with investigating title: when must it happen?
+Will: Before exchange, and that's the deciding rule. Under the Standard Conditions, the buyer can't raise requisitions on the title shown before the contract, so every query is resolved before exchange, or covered by a special condition.
+Hannah: And what about a matter that only comes to light after the contract?
+Will: The buyer has six working days from the matter coming to its attention to raise written requisitions, and the seller four working days to reply.
+Hannah: How long does the buyer then have for observations?
+Will: Three working days. And registered title comes as official copies, not an epitome, which is only for unregistered land.
+Hannah (summing up): Under the Standard Conditions, there are no requisitions on title shown before the contract, so resolve title queries before exchange, or cover them by a special condition.
+Will: Yes: exchange closes the door on queries about the title shown before it.
+## Block 2: Registered title: official copies, title plan and the property register
+Hannah: Before the property register, a question on timing: after exchange, the buyer spots a covenant entry that was on the official copies. Can it requisition it now?
+Will (scenario pause): <think>
+Will: No: that's title shown before the contract. The tempting answer is the six working days, but they're for matters arising after it.
+Hannah: Right: that entry had to be queried before exchange.
+Will: Now the title plan and the property register. The plan shows general boundaries only, unless the boundary has been determined, so the client checks it on the ground. The deciding problem is a missing easement, like no access to the highway.
+Hannah: What can the buyer do about a missing easement?
+Will: Ask the seller to get a deed of grant before exchange. If long use can be proved, a statutory declaration supports a prescriptive easement, which needs twenty years' use as of right. Otherwise, indemnity insurance or a price reduction.
+Hannah: Is an easement granted by deed over registered land legal at once?
+Will: No: until registered, it's only equitable. It can't override and needs a notice, and an unprotected interest loses priority to a registered disposition for valuable consideration.
+Hannah (summing up): Until registered, an express easement over registered land is only equitable, so without a notice a registered buyer for valuable consideration takes free.
+Will: Yes: over registered land, no registration and no notice means no protection.
+## Block 3: Proprietorship register: class of title, proprietor and restrictions
+Hannah: Before class of title, a question on easements: Priya's neighbour granted her a right of way by deed, never registered, then sold his registered land to Omar for full value, and Omar is now registered. Is Omar bound?
+Will (scenario pause): <think>
+Will: No: unregistered, the right was only equitable, and with no notice Omar took free. The tempting answer is that the deed made it legal, but that needs registration.
+Hannah: Yes: the deed alone couldn't protect Priya.
+Will: Now the proprietorship register and class of title, which appears here, not in the property register. There can be at most four registered proprietors. Absolute title is best; with a possessory or qualified title, there's a risk a better title exists.
+Hannah: So what should the buyer's solicitor do with a title below absolute?
+Will: That's the deciding rule: report the risk, check the lender will accept it, and consider indemnity insurance or an upgrade. A possessory freehold can be upgraded after twelve years registered and in possession, or earlier if the registrar is satisfied.
+Hannah: And what do bankruptcy entries mean for a sale?
+Will: A bankruptcy notice, entered while a petition or application is pending, warns that a disposition by the proprietor will be void unless the court consents. A bankruptcy restriction, entered after the order, means the estate has vested in the trustee in bankruptcy, who alone can sell.
+Hannah (summing up): Below absolute, report the risk and check the lender accepts the title; then consider indemnity insurance or an upgrade.
+Will: Yes: report, check the lender, then insure or upgrade.
+## Block 4: Proprietorship register: co-ownership and overreaching
+Hannah: Before co-ownership, a question on class of title: the seller has had possessory freehold title for five years, and the buyer needs a mortgage. What should its solicitor do?
+Will (scenario pause): <think>
+Will: Report the risk, check the lender will accept it, and consider indemnity insurance. The tempting answer is an upgrade, but that needs twelve years, unless the registrar is satisfied earlier.
+Hannah: Right: the twelve years haven't run, so the possessory risk remains for now.
+Will: Now co-ownership and overreaching. A beneficial interest under a trust is protected by a restriction, not a notice; a tenancy in common shows as a Form A restriction. Paying capital money in good faith to at least two trustees or a trust corporation overreaches, so the buyer takes free, even of beneficiaries in occupation.
+Hannah: And what happens when one co-owner has died?
+Will: That's the deciding rule. With a Form A restriction, a sole survivor can't give a valid receipt, so a second trustee joins in and the price goes to two trustees; or, where the survivor has become solely beneficially entitled, the restriction is cancelled on evidence of that. Without Form A, the survivor sells alone with the death certificate.
+Hannah (summing up): Paying two trustees in good faith overreaches; under Form A, a sole survivor needs a second trustee, unless solely beneficially entitled.
+Will: Yes: two trustees overreach; one survivor can't.
+## Block 5: Charges register: mortgages and other entries
+Hannah: Before the charges register, a question on co-ownership: Lena and Mark are registered with a Form A restriction. Mark dies, and Lena offers to sell alone with his death certificate. Can she?
+Will (scenario pause): <think>
+Will: Not alone, unless she's become solely beneficially entitled: a second trustee joins in. The tempting answer is the death certificate, but that works only without Form A.
+Hannah: That's it: under Form A, two trustees, unless she's become solely beneficially entitled.
+Will: Now the charges register. The deciding rule: entries protecting a third party's claim, like an option or a pending land action, must be removed, or the beneficiary's consent obtained, before completion; otherwise the buyer takes subject to them.
+Hannah: Can anything bind the buyer without being on the register?
+Will: Yes, overriding interests. A legal lease of seven years or less overrides, unless it takes effect more than three months after grant.
+Hannah: And how does the buyer take free of the seller's mortgage?
+Will: It's usually redeemed from the sale proceeds on completion, on the seller's solicitor's undertaking to redeem and send evidence of discharge. Registered land is discharged by DS1 or electronic discharge; a vacating receipt is the unregistered method.
+Hannah (summing up): Clear third-party entries before completion, or the buyer takes subject to them; the seller's mortgage is usually redeemed on completion.
+Will: Yes: entries cleared, mortgage redeemed on the undertaking.
+## Block 6: Charges register: covenants and how to deal with them
+Hannah: Before covenants, a question mixing two registers: there's a bank charge and a matching lender's restriction, and the bank is repaid from the proceeds. How does the buyer get free of both?
+Will (scenario pause): <think>
+Will: Through the undertaking to redeem: the discharge removes the charge, and the restriction goes with it. The tempting answer is the lender's separate consent, but that isn't needed.
+Hannah: Spot on: one discharge clears both entries.
+Will: Now covenants. A covenant is restrictive if it can be complied with by doing nothing and spending no money, so one not to let a fence fall into disrepair is positive. At common law the burden never passes; in equity, a restrictive covenant's can.
+Hannah: And what's the deciding rule for a positive covenant?
+Will: Its burden doesn't run with freehold land, so the original covenantor stays liable after selling, for its successors' breaches too, unless the covenant limits liability to its ownership. So where the register records the seller's indemnity covenant, the seller requires one from the buyer. The chain gives only indirect enforcement, through the original covenantor.
+Hannah: Can a positive burden ever bind a successor directly?
+Will: Yes, if the successor takes a related benefit, like use of a road.
+Hannah: What if the client's plans would breach a restrictive covenant?
+Will: Check it binds and someone can enforce it. Then consider insurance first, usually only where the covenant is old with no history of enforcement, because insurers usually refuse once the beneficiary has been approached. Otherwise, a release or consent from the person with the benefit, or the Upper Tribunal, which can discharge or modify restrictive covenants only. For unknown covenants, insure, usually at the seller's expense.
+Hannah (summing up): A restrictive covenant's burden can run in equity; a positive one's never passes, so the original covenantor stays liable.
+Will: Yes: negative can run, positive can't.
+## Block 7: Unregistered title: first registration and deducing title (epitome, root, chain)
+Hannah: Before unregistered title, a question on covenants: Ruth covenanted with Sam to maintain a fence, then sold to Tariq, taking an indemnity. Tariq lets it collapse. Whom does Sam sue?
+Will (scenario pause): <think>
+Will: Ruth, who then claims against Tariq under the indemnity. The tempting answer is Tariq, but a positive burden never passed to him.
+Hannah: Yes: Sam sues Ruth, and she recovers from Tariq.
+Will: Now first registration of unregistered land. Four triggers: a freehold transfer, by sale, gift, assent or court order; the grant or assignment of a lease of over seven years; a first legal mortgage; and a lease starting more than three months after the grant.
+Hannah: How long does the buyer have to apply?
+Will: Two months from completion, or the transfer becomes void as to the legal estate, held on bare trust for the buyer; the registrar may extend.
+Hannah: And when must the seller register first?
+Will: That's the deciding rule: if the seller's own acquisition triggered registration but was never registered, the seller registers before completion, at its expense. Sales were triggers throughout England and Wales from 1 December 1990.
+Hannah: And from when did gifts, assents and first legal mortgages protected by deposit of deeds count?
+Will: For dispositions from 1 April 1998.
+Hannah: How does the seller prove unregistered title?
+Will: By an epitome, beginning with a good root at least fifteen years old. A good root deals with the whole legal and equitable interest, describes the property adequately and casts no doubt on the title; choose the most recent, preferably a conveyance on sale or legal mortgage, and avoid a gift or assent where you can. But a post-1990 conveyance on sale as root signals a missed registration.
+Hannah (summing up): If the seller's acquisition missed registration, the seller registers first; otherwise the buyer applies within two months of completion.
+Will: Yes: the seller fixes its own missed trigger.
+## Block 8: Investigating unregistered title: index map search, root, chain, execution and stamping
+Hannah: Before the chain, a question on first registration: Uma inherited unregistered land by an assent in 1995 and is selling to Vic. Who applies for first registration?
+Will (scenario pause): <think>
+Will: Vic's solicitor, after completion: assents became triggers only from 1 April 1998. The tempting answer is that Uma must register first, but her assent triggered nothing.
+Hannah: Right: the sale itself is the trigger.
+Will: Now investigating the unregistered chain, which starts with an index map search. Each deed must be validly executed for its date. An individual's deed delivered before 31 July 1990 needed a seal.
+Hannah: And how does a company execute a deed validly?
+Will: The deciding point: a single director signing alone, without a witness, is not valid execution; one director needs an attesting witness.
+Hannah: What protects a later buyer when a deed was signed by an attorney?
+Will: A conclusive presumption that whoever dealt with the attorney didn't know the power was revoked, if that transaction was completed within twelve months of the power coming into operation.
+Hannah: And what if it was completed outside those twelve months?
+Will: Then that person makes a statutory declaration of no knowledge, before or within three months after completion of the later purchase.
+Hannah: What does the buyer check on stamping?
+Will: A conveyance on sale before 1 December 2003 needs an ad valorem stamp, or a certificate of value giving nil duty, and, after a cut-off date, a particulars delivered stamp. Assents, and gifts after a cut-off date, carry no ad valorem duty. An improperly stamped deed is inadmissible in evidence and the Land Registry rejects it, so require it to be stamped.
+Hannah (summing up): An individual's deed delivered before 31 July 1990 needed a seal; from then, none is needed.
+Will: Yes: the deed's date decides the formalities.
+## Block 9: Unregistered title issues: co-ownership
+Hannah: Before co-ownership in unregistered land, a question on stamping: the chain holds an assent, and a gift made in 1990, neither stamped. Must they be stamped?
+Will (scenario pause): <think>
+Will: No: assents carry no ad valorem duty, nor do gifts after 1985. The tempting answer is that every deed before 2003 needs an ad valorem stamp, but that rule is for a conveyance on sale, and these two carried no ad valorem duty.
+Hannah: True: no ad valorem duty was due on either deed.
+Will: Now the survivor: can a surviving joint tenant sell alone? Under the 1964 Act, the buyer may assume no severance on three conditions. One, no memorandum of severance is endorsed on or annexed to the conveyance to the joint tenants. Two, no bankruptcy order, application or petition against any of them is registered as a land charge.
+Hannah: And what's the third condition?
+Will: The survivor's conveyance states they're solely and beneficially interested; before 1 July 1995, as beneficial owner also sufficed. The Act doesn't apply to registered land, and the death certificate is still needed; alone, it suffices only for registered land without a restriction.
+Hannah (summing up): A surviving joint tenant of unregistered land sells alone only if all three 1964 Act conditions are met.
+Will: Yes: all three conditions, or a second trustee.
+## Block 10: Unregistered title issues: land charges and mortgages
+Hannah: Before land charges, a question on joint tenants: Gwen is the survivor, but a memorandum of severance is annexed to their conveyance. Can she sell alone?
+Will (scenario pause): <think>
+Will: No: a second trustee must receive the price. The tempting answer is the death certificate, but the memorandum defeats the 1964 Act assumption.
+Hannah: Yes: the memorandum means two trustees.
+Will: Now land charges. Search against every estate owner in the epitome for their period of ownership, from 1926 where that's unknown. An official search gives fifteen working days' priority.
+Hannah: What's the deciding rule when a charge isn't registered?
+Will: An unregistered C four or D charge is void against a purchaser for money or money's worth of a legal estate; any money counts, and the price, motive, knowledge and good faith are irrelevant. An unregistered C one, like other classes, is void against a purchaser for value of any interest.
+Hannah: Does an unregistered C four or D charge bind anyone?
+Will: Yes: a donee, or a buyer of an equitable interest.
+Hannah: And how do mortgages of unregistered land rank?
+Will: Those not protected by deposit of deeds rank by date of registration.
+Hannah (summing up): An unregistered C four or D charge is void against a purchaser of a legal estate for money or money's worth, but binds a donee.
+Will: Yes: any money or money's worth defeats it.
+## Block 11: Unregistered title issues: rights benefiting and burdening the land
+Hannah: Before the rights that bind, a question on land charges: Hal's option over Ivy's unregistered farm is unregistered. To defeat it, Ivy sells to her husband at a fraction of its value. Is he bound?
+Will (scenario pause): <think>
+Will: No: an unregistered C four charge is void against him whatever the price or motive. The tempting answer is that a sale to defeat it doesn't count, but any money does.
+Hannah: Right: any money counts.
+Will: Now the rights burdening unregistered land, in three groups. Legal rights bind everyone except a puisne mortgage, which must be registered as a C one land charge. Registrable equitable interests bind only if registered as land charges. The rest depend on the doctrine of notice.
+Hannah: What does the doctrine of notice still govern?
+Will: Three things: pre-1926 restrictive covenants and easements, beneficial interests not overreached, and estoppel equities. But a legal easement by deed binds every buyer without registration.
+Hannah: And the deciding point: can a spouse's home rights override?
+Will: Never, even with the spouse in actual occupation: in registered land they bind a buyer only if protected by a notice. In unregistered land they're a Class F land charge, void against a purchaser unless registered before completion.
+Hannah (summing up): In unregistered land, legal rights bind everyone but a puisne mortgage; registrable equitable interests bind only if registered; the rest depend on notice.
+Will: Yes: in unregistered land, legal binds; the rest needs registration or notice.
+## Block 12: Conduct: acting for both sides, buyer and lender, and publishing costs
+Hannah: Before conduct, a question on home rights: Kate lives in the registered home her husband owns alone. With no notice entered, he sells to Leo. Is Leo bound?
+Will (scenario pause): <think>
+Will: No: home rights never override, even with Kate in occupation. The tempting answer is that occupation makes them overriding, but home rights are the exception.
+Hannah: Yes: no notice, so Leo takes free.
+Will: Last, conduct: acting for both sides. You mustn't act for seller and buyer where there's a conflict or significant risk of one. The two exceptions, a substantially common interest or competing for the same objective, need informed written consent, effective safeguards and your being satisfied it's reasonable; but seller and buyer negotiating price are opposed, so neither normally applies.
+Hannah: And what's the deciding rule for a buyer and their lender?
+Will: It's usually permitted on a standard residential mortgage. But say the buyer wants a cashback hidden that the lender would want to know about. Without the buyer's consent to disclose, you stop acting for the lender, and usually the buyer too. And you never mislead the lender.
+Hannah (summing up): Seller and buyer normally can't share a solicitor; buyer and lender usually can, until the buyer forbids disclosure the lender would want.
+Will: Yes: opposed interests bar one; blocked disclosure ends the other.
+## Recap
+Hannah: First, a question on conduct: you act for buyer and lender, and the buyer asks you to hide a price reduction from the lender. What must you do?
+Will (scenario pause): <think>
+Will: Without the buyer's consent, stop acting for the lender, and usually the buyer. The tempting answer is that confidentiality wins, but the duty to the lender conflicts.
+Hannah: Yes: no consent means no more acting for the lender. Now the quick-fire round: what's the summary for when title is investigated?
+Will (quick-fire pause): <think>
+Will: Under the Standard Conditions, there are no requisitions on title shown before the contract, so resolve title queries before exchange, or cover them by a special condition.
+Hannah: What's the summary for easements over registered land?
+Will (quick-fire pause): <think>
+Will: Until registered, an express easement over registered land is only equitable, so without a notice a registered buyer for valuable consideration takes free.
+Hannah: What's the summary for class of title?
+Will (quick-fire pause): <think>
+Will: Below absolute, report the risk and check the lender accepts the title; then consider indemnity insurance or an upgrade.
+Hannah: What's the summary for co-owners of registered land?
+Will (quick-fire pause): <think>
+Will: Paying two trustees in good faith overreaches; under Form A, a sole survivor needs a second trustee, unless solely beneficially entitled.
+Hannah: What's the summary for mortgages and other entries?
+Will (quick-fire pause): <think>
+Will: Clear third-party entries before completion, or the buyer takes subject to them; the seller's mortgage is usually redeemed on completion.
+Hannah: What's the summary for freehold covenants?
+Will (quick-fire pause): <think>
+Will: A restrictive covenant's burden can run in equity; a positive one's never passes, so the original covenantor stays liable.
+Hannah: What's the summary for first registration?
+Will (quick-fire pause): <think>
+Will: If the seller's acquisition missed registration, the seller registers first; otherwise the buyer applies within two months of completion.
+Hannah: What's the summary for executing the deeds in the chain?
+Will (quick-fire pause): <think>
+Will: An individual's deed delivered before 31 July 1990 needed a seal; from then, none is needed.
+Hannah: What's the summary for a surviving joint tenant of unregistered land?
+Will (quick-fire pause): <think>
+Will: A surviving joint tenant of unregistered land sells alone only if all three 1964 Act conditions are met.
+Hannah: What's the summary for land charges?
+Will (quick-fire pause): <think>
+Will: An unregistered C four or D charge is void against a purchaser of a legal estate for money or money's worth, but binds a donee.
+Hannah: What's the summary for the rights that bind unregistered land?
+Will (quick-fire pause): <think>
+Will: In unregistered land, legal rights bind everyone but a puisne mortgage; registrable equitable interests bind only if registered; the rest depend on notice.
+Hannah: What's the summary for acting for more than one party?
+Will (quick-fire pause): <think>
+Will: Seller and buyer normally can't share a solicitor; buyer and lender usually can, until the buyer forbids disclosure the lender would want.
+Hannah: And to finish, how would you put the whole workshop in one sentence?
+Will: Most questions turn on whether the buyer takes free: raise title queries before exchange, check each right is registered or protected as its kind requires, and clear the seller's mortgage and third-party entries, or overreach by paying two trustees, by completion.

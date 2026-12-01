@@ -1,0 +1,219 @@
+---
+id: pp-ws03-rev-v1
+unit: u-bpp-PP-03
+guide_hash: ab8322594e
+made: 2026-12-01T08:45:28+00:00
+kind: revision
+title: PP WS03 · Revision · 18 min
+map:
+- Report on title
+- Pre-contract searches and the local search
+- Searches relating to the title and the seller
+- Planning permission, permitted development, listed buildings and building regulations
+- Planning and building regulations breaches: enforcement, time limits and the buyer's options
+- Pre-contract enquiries, the Conveyancing Protocol and the CPSE
+recap:
+- Report every material fact you know of before exchange, unless one of four exceptions applies, such as the client's informed consent, given or evidenced in writing, to not being told.
+- Search before exchange; a local land charge an official search missed still binds, with compensation.
+- In unregistered land, the land charges search is against each estate owner's name for their period of ownership, not the address; an undervalue seller also gets a bankruptcy-only search.
+- Development needs permission unless permitted development applies; basements count, interior works don't; listed building consent and building regulations apply separately.
+- Check the time limit first; if still enforceable: withdraw if it's central, make the seller regularise, insure before any approach to the authority, or cut the price.
+- Raise only specific enquiries; a reply left untrue at exchange can be a misrepresentation.
+summary: Most questions turn on timing: search, enquire and report before exchange, when the buyer becomes bound; check the enforcement time limit first; and keep replies true until exchange.
+invented:
+- the buyer who doesn't want to hear about minor search results, and her tree
+- the unregistered industrial site in Cheshire sold by a limited company
+- the owner of the Grade II listed house and its partition walls
+- the English extension completed in June 2022, and the exchange in September 2026
+- the March reply, the May boundary claim and the June exchange
+guide_only:
+- P:PP-2.5-02 (the report's contents: a look-up list)
+- P:PP-2.5-05 (the client signs and authorises exchange after the report; deposit and completion date)
+- P:PP-3.2-08 (financial charges: discharged by the seller on completion)
+- P:PP-3.2-02 (unadopted roads: right of way, maintenance, adoption agreement and bond)
+- P:PP-3.2-07 (registered greens and common land: why development is blocked)
+- P:PP-3.1-05 (what the drainage and water search shows)
+- P:PP-3.2-05 (private drainage and sewers within the boundary)
+- P:PP-3.2-06 (acting on environmental, flood and mining results)
+- P:PP-3.1-06 (location- and property-specific searches)
+- P:PP-21-02 (building operations and engineering operations defined)
+- P:PP-21-03 (material change of use: fact and degree, intensification)
+- P:PP-22-02 (incidental use within the curtilage of a dwellinghouse)
+- P:PP-22-03 (agriculture and forestry)
+- P:PP-23-05 (changes between classes permitted under Part 3)
+- P:PP-23-06 (resuming a use without permission)
+- P:PP-23-07 (certificates of lawfulness of existing and proposed use or development)
+- P:PP-20-04 (outline permission: reserved matters and when development must begin)
+- add:7 (3 years to apply for approval of reserved matters)
+- add:8 (beginning development under an outline permission: 2 years in England; in Wales the later of 5 years or 2 years)
+- P:PP-24-02 (the ways to show building regulations compliance: look-up detail)
+- P:PP-25-07 (the stop notice in full, including compensation)
+- add:22 (breach of condition notice: at least 28 days to comply; no appeal; summary offence)
+- add:28 (28 days to comply with a building regulations notice, or longer if allowed)
+- add:30 (no time limit for an injunction against non-compliant building work)
+- add:26 (planning enforcement order for a concealed breach in England: 6 months, then a further year)
+- add:1 (chancel repair liability since 13 October 2013)
+- D2.3 (unadopted estate sewers: a section 104 agreement and bond, not section 38)
+- add:17 (21 days to reply to a planning contravention notice)
+- P:PP-3.2-04 (search entries restricting use or alteration: listed building, conservation area, Article 4 direction, tree preservation order)
+- D6.7 (conservation areas: demolition, tree works and narrower permitted development)
+- add:15 (six weeks' notice of tree works in a conservation area)
+- P:PP-24-07 (missing completion certificates: the options)
+- P:PP-25-12 (breaches found on a sale: what the local search shows and the remedies in full)
+- P:PP-4-04 (the Protocol's stages: look-up detail)
+- P:PP-4-05 (related transactions, chain timing and completion dates)
+---
+
+## Map
+Will: The big question: what must the buyer's solicitor find out, and tell the client, before exchange? Six areas, in three groups: the report on title and the searches; planning and building regulations; and enquiries of the seller.
+Hannah: First, a warm-up on investigating title. After exchange, can a buyer raise a requisition on the title the seller showed before the contract?
+Will (scenario pause): <think>
+Will: No: under the Standard Conditions he can't raise requisitions on title shown before the contract, so title queries are resolved before exchange, or covered by a special condition. The tempting yes treats requisitions as an after-exchange step.
+Hannah: So title problems get settled before exchange, or by a special condition.
+Will: Right: the report on title comes before exchange too.
+
+## Block 1: Report on title
+Hannah: First, the report on title: what must the client get, and when?
+Will: A written report on title, searches, enquiries and the contract, before exchange, because after exchange the client is bound. For each issue it gives the material facts, implications and solutions, in plain English.
+Hannah: What's the professional duty behind the report?
+Will: To disclose all information material to the matter that the solicitor is aware of, in a way the client can understand, so they can make informed decisions; and to provide a competent service. So failing to explain an adverse search entry is negligent. There are four exceptions: a legal restriction, such as national security or crime prevention; the client's informed consent to not being told, given or evidenced in writing; a risk of serious physical or mental injury; and a privileged document received by mistaken disclosure.
+Hannah (summing up): Report every material fact you know of before exchange, unless one of four exceptions applies, such as the client's informed consent, given or evidenced in writing, to not being told.
+Will: Yes: everything material you know of, before exchange, barring those four exceptions.
+
+## Block 2: Pre-contract searches and the local search
+Hannah: Before the searches, a question on the report. A buyer phones to say she doesn't want minor search results; the local search shows a tree preservation order on a tree she means to fell. Must it be reported?
+Will (scenario pause): <think>
+Will: Yes: it's material to her plans. The tempting answer is that she waived it, but a phone remark isn't consent given or evidenced in writing.
+Hannah: Right: no written consent, so the order is reported.
+Will: Now the searches, made before exchange, because the buyer then takes subject to what they'd have shown. Four every time: local authority, drainage and water, desktop environmental, and chancel repair; then any the location needs, such as brine in Cheshire. Results are a snapshot: no protection against later entries.
+Hannah: How old can the search results be at completion?
+Will: For a lender, searches without a priority period must be no more than six months old. Search indemnity insurance is an alternative only if the lender agrees.
+Hannah: And what does the local search show?
+Will: Two parts. LLC1 searches the local land charges register: it reveals restrictions including tree preservation orders, listed status, conservation areas and Article 4 directions, and financial charges. CON29 asks the authority about planning and building regulation decisions, notices and roads, so building regulations approvals are in CON29, not LLC1. It covers only the property searched, not planning decisions on neighbouring land, though a few CON29 questions, such as road schemes, look wider.
+Hannah: What happens if the search misses a local land charge?
+Will: It still binds: local land charges bind whether or not registered, and override registration of title. The buyer claims statutory compensation instead, as for a charge unregistered at a personal search. Contrast a clear land charges certificate in unregistered land: there the buyer takes free.
+Hannah: When do you add the optional CON29O enquiries?
+Will: When relevant, for example on whether land is registered common land or a town or village green: vital for undeveloped land, or land next to a green. Public rights of way are in the standard CON29.
+Hannah: Who pays to clean up contaminated land?
+Will: Whoever caused or knowingly permitted it; only when no such person can be found does liability fall on the current owner or occupier.
+Hannah (summing up): Search before exchange; a local land charge an official search missed still binds, with compensation.
+Will: Right: the missed charge binds, and compensation is the remedy.
+
+## Block 3: Searches relating to the title and the seller
+Hannah: Before the title and seller searches, a question on the local search: which part shows an Article 4 direction, and which an enforcement notice?
+Will (scenario pause): <think>
+Will: The Article 4 direction is a local land charge, so it's in LLC1; the enforcement notice comes from the CON29 enquiries. The tempting slip is lumping every planning matter into one part.
+Hannah: Yes: charges sit in LLC1, and notices come from the CON29 replies.
+Will: Now the searches that depend on the title or the seller. In unregistered land, the K15 is against each estate owner's name, for their period of ownership, not the address. Its certificate gives 15 working days' priority. Unregistered land also needs an index map search, and a company seller a Companies House search.
+Hannah: When is a bankruptcy-only search made?
+Will: The lender's solicitor makes a K16 against each borrower's full name before completion; it isn't the Land Registry title search. Before exchange it's also made against a seller disposing at an undervalue, such as a gift.
+Hannah: Why does a sale at an undervalue matter?
+Will: The trustee in bankruptcy can apply to the court to restore the position, where the bankruptcy application or petition comes within five years. After two years, only if the seller was then insolvent, or became so as a result; that's presumed for an associate.
+Hannah (summing up): In unregistered land, the land charges search is against each estate owner's name for their period of ownership, not the address; an undervalue seller also gets a bankruptcy-only search.
+Will: Yes: each owner's name, for their period of ownership, for the land charges search, and the seller's position adds the rest.
+
+## Block 4: Planning permission, permitted development, listed buildings and building regulations
+Hannah: Before planning, a question mixing both search areas. An unregistered industrial site in Cheshire is sold by a limited company. Which searches go beyond the standard four?
+Will (scenario pause): <think>
+Will: Four more: brine, a company search, a K15 against owners' names, and an index map search. The tempting answer is a land charges search against the address.
+Hannah: Right: location, seller and unregistered title each add a search.
+Will: Now planning: does the work need permission? It's needed for any development, meaning two things: building, engineering, mining or other operations; or a material change in the use of land. Without permission, that's a breach of planning control but not in itself a crime; it becomes an offence only on failure to comply with an enforcement or similar notice.
+Hannah: So what isn't development?
+Will: Works affecting only the interior, or not materially affecting the external appearance, except works adding space below ground, like a basement. Demolishing a building of 50 cubic metres or less. And a change of use within the same use class.
+Hannah: Which use class matters most in England?
+Will: Class E groups commercial, business and service uses, so a café becoming a solicitors' office needs no permission, unless a condition or external works intervene.
+Hannah: And what about sui generis uses, like a takeaway?
+Will: They're in no class, so a change to or from one is never within the use-class exemption: it's development if material, as it usually is, and needs permission unless permitted development applies.
+Hannah: When does permitted development avoid an application?
+Will: The General Permitted Development Order grants permission, provided the work is within the class's limits and conditions. Some needs prior approval first, such as Class E to residential under Class MA. Rights are restricted on protected land and for listed buildings, and lost where an Article 4 direction or a planning condition removes them.
+Hannah: How long does a full planning permission last?
+Will: Development must begin within three years of the grant in England, or five in Wales, unless the permission specifies another period; otherwise it lapses. Permission runs with the land, binding a buyer to its conditions, unless it states otherwise.
+Hannah: Who can appeal against a refusal?
+Will: Only the applicant, against refusal, non-determination or conditions; a third party's route is judicial review. The usual period is six months from the decision. For a householder appeal, it's 12 weeks.
+Hannah: When is listed building consent needed?
+Will: For demolition, or any alteration or extension affecting special character, internal works included, even where it isn't development. Unauthorised works are an offence, and a listed building enforcement notice can be served on the current owner and occupier at any time: there's no time limit.
+Hannah: Do building regulations apply when no permission is needed?
+Will: Yes: they're a separate regime for the standard of building work, internal work included, so removing a load-bearing wall needs compliance but no planning permission.
+Hannah (summing up): Development needs permission unless permitted development applies; basements count, interior works don't; listed building consent and building regulations apply separately.
+Will: Yes: development, then permitted development, then the separate consents.
+
+## Block 5: Planning and building regulations breaches: enforcement, time limits and the buyer's options
+Hannah: Before breaches, a question on consents. An owner wants to remove internal partition walls, part of the historic plan, in a Grade II listed house. What consent is needed?
+Will (scenario pause): <think>
+Will: Listed building consent, not planning permission: the works aren't development, but they alter its special character. The tempting answer is that no consent is needed.
+Hannah: Right: not development, but still listed building consent.
+Will: Now breaches and enforcement. Enforcement runs with the land, so notices go to the current owner, the occupier and others with a materially affected interest, not the previous owner.
+Hannah: When does an enforcement notice take effect?
+Will: At least 28 days after service, and an appeal before then suspends it. The trap: the compliance period runs from the date it takes effect, not from service.
+Hannah: How can the authority stop the activity sooner?
+Will: A stop notice, served with or after the enforcement notice, is usually effective 3 to 28 days after service, with no appeal, only judicial review.
+Hannah: What can't a stop notice prohibit?
+Will: Use of a building as a dwellinghouse, or an activity carried on, continuously or not, for over four years ending with the day of service, ignoring any period with planning permission; though that limit doesn't protect operations or the deposit of refuse or waste.
+Hannah: And the version that needs no enforcement notice?
+Will: The temporary stop notice: effective when displayed on site, lasting up to 28 days, or 56 days in England. It can't stop use as a dwelling, and there's no appeal.
+Hannah: Now time limits: how long does an English authority have?
+Will: A single ten-year limit for all breaches. The trap: operations substantially completed, or a change of use to a single dwellinghouse made, before 25 April 2024 keep the old four-year limit.
+Hannah: And what are the Welsh limits?
+Will: Four years for operations and for changing any building into a single dwelling. Everything else gets 10 years. Listed building enforcement has no time limit.
+Hannah: Can an owner who hid the breach rely on the limit?
+Will: No: deliberate concealment stops that. Otherwise, once the limit passes, the development is immune and lawful.
+Hannah: How is a building regulations breach different?
+Will: Contravening the regulations is itself a crime, committed by whoever contravenes them, triable either way, with no time limit for prosecution; in planning, only ignoring a notice is a crime.
+Hannah: Can the authority make the owner undo the work?
+Will: Yes: by a notice to pull down, remove or alter it, up to 10 years after completion.
+Hannah: Has that time limit always been so long?
+Will: No: it used to be 12 months.
+Hannah: And what if the owner doesn't comply with the notice?
+Will: If it's not done within 28 days, or any longer period allowed on the owner's application, the authority can do the work and recover the cost.
+Hannah: Does Wales now follow England on both?
+Will: It does, since 1 July 2026, for prosecution and for the notice.
+Hannah: So what does the buyer do about a breach?
+Will: Check first whether enforcement is time-barred; once it is, get a certificate of lawfulness. Liability passes to the buyer, as whoever owns the land when a notice isn't complied with commits the offence; and tell the lender.
+Hannah: And while the breach is still enforceable?
+Will: Four options: withdraw, where the issue is central; require the seller to regularise, say by retrospective permission; indemnity insurance at the seller's cost; or a price reduction. Approaching the local authority usually invalidates the insurance.
+Hannah (summing up): Check the time limit first; if still enforceable: withdraw if it's central, make the seller regularise, insure before any approach to the authority, or cut the price.
+Will: Yes: time limit first, then the options: withdrawing only if it's central, and insuring before any approach.
+
+## Block 6: Pre-contract enquiries, the Conveyancing Protocol and the CPSE
+Hannah: Before the enquiries, a date question. An English extension built without permission was substantially completed in June 2022; the buyer exchanges in September 2026. Can it still be enforced against?
+Will (calculation pause): <think>
+Will: No: it was finished before the April 2024 cut-off, so the old limit applied, and it ran out in June 2026; get a certificate of lawfulness. The tempting answer is the ten-year limit, but that's for later breaches.
+Hannah: Right: work finished before the cut-off keeps four years, now passed.
+Will: Now enquiries of the seller. The Law Society's Conveyancing Protocol sets its preferred practice for residential conveyancing. It's compulsory for firms in the Conveyancing Quality Scheme, and a firm not following it should tell the other side at the outset. Commercial sales use the CPSE forms.
+Hannah: What does the seller's solicitor send first?
+Will: The seller's solicitor sends a pre-contract package: the draft contract, official copies, the Protocol forms and relevant documents.
+Hannah: What further enquiries can the buyer raise?
+Will: Only specific ones needed to clarify title or the documents, not generic standard enquiries or survey matters. Replies completed over two months earlier must be confirmed and updated. Replies revealing disputes, notices or proposals go to the client, who decides whether to proceed.
+Hannah: How must the seller's side answer?
+Will: Never misleadingly. "Not so far as the seller is aware" implies no actual knowledge and the investigations a prudent solicitor would make, so the seller is liable where those would have revealed the matter. A reply that becomes untrue before exchange, left uncorrected, is a misrepresentation: an exception to the rule that silence isn't.
+Hannah: What if the client wants a false reply given?
+Will: Refuse; if the client insists, stop acting, without disclosing unless the client consents. A false reply that induced the contract and caused loss may give a misrepresentation claim, which the seller escapes only by proving it had reasonable grounds to believe, and did believe up to the contract, that the facts were true.
+Hannah (summing up): Raise only specific enquiries; a reply left untrue at exchange can be a misrepresentation.
+Will: Yes: specific questions, and true answers right up to exchange.
+
+## Recap
+Hannah: Last question, on replies. A seller truthfully replied "no disputes" in March; in May a neighbour brings a boundary claim, and the seller forbids updating it before the June exchange. What must the solicitor do?
+Will (scenario pause): <think>
+Will: Correct it, or, being forbidden, stop acting without disclosing: the representation continues until the contract is made. The tempting answer is to warn the buyer, but confidentiality bars that without consent.
+Hannah: Right: correct it or stop acting, but never disclose without consent.
+Will: Now for the quick-fire round.
+Hannah: What's the summary for the report on title?
+Will (quick-fire pause): <think>
+Will: Report every material fact you know of before exchange, unless one of four exceptions applies, such as the client's informed consent, given or evidenced in writing, to not being told.
+Hannah: What's the summary for the searches before exchange and the local search?
+Will (quick-fire pause): <think>
+Will: Search before exchange; a local land charge an official search missed still binds, with compensation.
+Hannah: What's the summary for the searches that depend on the title and the seller?
+Will (quick-fire pause): <think>
+Will: In unregistered land, the land charges search is against each estate owner's name for their period of ownership, not the address; an undervalue seller also gets a bankruptcy-only search.
+Hannah: What's the summary for when planning permission and the other consents are needed?
+Will (quick-fire pause): <think>
+Will: Development needs permission unless permitted development applies; basements count, interior works don't; listed building consent and building regulations apply separately.
+Hannah: What's the summary for breaches, enforcement and the buyer's options?
+Will (quick-fire pause): <think>
+Will: Check the time limit first; if still enforceable: withdraw if it's central, make the seller regularise, insure before any approach to the authority, or cut the price.
+Hannah: What's the summary for enquiries of the seller?
+Will (quick-fire pause): <think>
+Will: Raise only specific enquiries; a reply left untrue at exchange can be a misrepresentation.
+Hannah: And how would you sum up the whole workshop in one sentence?
+Will: Most questions turn on timing: search, enquire and report before exchange, when the buyer becomes bound; check the enforcement time limit first; and keep replies true until exchange.
