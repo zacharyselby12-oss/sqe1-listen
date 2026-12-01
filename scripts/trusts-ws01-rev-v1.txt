@@ -1,0 +1,134 @@
+---
+id: trusts-ws01-rev-v1
+unit: u-bpp-Trusts-01
+guide_hash: f558def242
+made: 2026-12-01T17:45:24+00:00
+kind: revision
+title: Trusts WS01 · Revision · 16 min
+map:
+- Certainty of intention; formalities
+- Certainty of subject matter
+- Certainty of objects
+recap:
+- Precatory words create no trust unless the context shows a binding obligation; a lifetime trust of personal property needs no formality, but one of land needs the settlor's signed writing, without which it's unenforceable, not void.
+- Part of a bulk of tangible goods fails unless segregated, but part of identical intangible property needn't be; certain property with uncertain beneficial interests or objects is held for the settlor or his estate on resulting trust.
+- A fixed trust needs a complete list; a discretionary trust or power needs only the "is or is not" test, though an unworkably wide class defeats a discretionary trust.
+summary: Take the certainties in turn: failed intention leaves an outright transfer as a gift, uncertain property means no trust, and certain property with uncertain beneficial interests or objects means a resulting trust for the settlor.
+invented:
+- Margaret
+- Tom
+- Raj
+- Priya
+- Daniel
+guide_only: []
+---
+## Map
+Will: Today's big question is whether a trust has actually been created: did the settlor mean it, is the property clear, and can we tell who benefits? That gives us three areas: certainty of intention with the formalities, then certainty of subject matter, then certainty of objects.
+Hannah: So three certainties, and along the way, when a trust has to be put in writing?
+Will: Yes: the three certainties, plus the formality rules for personal property, land and wills.
+
+## Block 1: Certainty of intention; formalities
+Hannah: Let's start with certainty of intention and the formalities. What does the settlor have to show?
+Will: For certainty of intention, the words or conduct must show an intention to impose a binding obligation to hold property for another, not just a moral one. No special words are needed, and the word "trust" is neither required nor conclusive.
+Hannah: So what happens with words like "in full confidence" or "I wish and hope"?
+Will: Those are precatory words, and they show only a moral obligation, so no trust arises and the recipient takes the property absolutely. A trust arises only if the context shows a binding obligation, for example where the words copy a precedent already held to create a trust. Picture money left to a wife "in full confidence she'll provide for the children": she takes it outright, with no trust for them.
+Hannah: Can uncertainty somewhere else in the gift feed into intention?
+Will: It can. Uncertainty in the subject matter or the objects can itself show that no binding trust was intended, so words of wish or confidence are read as imposing no obligation, and the recipient takes absolutely.
+Hannah: And can intention come from what someone does rather than what they say?
+Will: Yes. Intention can be inferred from conduct: a business that pays customers' prepayments into a separate account to protect them shows an intention to hold that money on trust.
+Hannah: What follows when intention isn't certain at all?
+Will: If certainty of intention fails, there's no trust at all. An outright transfer takes effect as a gift to the recipient, and there's no resulting trust.
+Hannah: Now the formalities. Does a trust of personal property need anything in writing?
+Will: A lifetime declaration of trust of personal property, such as money, shares or chattels, needs no formality: it may be oral or inferred from conduct. Land is different. A declaration of trust of land, or of an interest in land, must be manifested and proved by writing signed by the person able to declare the trust, which is the settlor. Without that writing, the trust is unenforceable, not void.
+Hannah: And what about a trust set up in a will?
+Will: That must comply with the Wills Act, which has four requirements. One: the will is in writing and signed by the testator, or by someone else in his presence and by his direction. Two: it appears that the testator intended by his signature to give effect to the will.
+Hannah: And what are the rules for the witnesses?
+Will: Three: the testator makes or acknowledges the signature in the presence of the witnesses, all present at the same time. There must be two or more of them. Four: each witness then attests and signs the will, or acknowledges his signature, in the testator's presence, though not necessarily in the presence of any other witness. No form of attestation is necessary. In one line: signed writing, intention to give effect, two or more witnesses present together, then each witness signs or acknowledges his signature before the testator.
+Hannah: Do the lifetime formalities, like the one for land, apply to wills as well?
+Will: They don't: the lifetime formalities are a different regime from the Wills Act rules.
+Hannah (summing up): Precatory words create no trust unless the context shows a binding obligation; a lifetime trust of personal property needs no formality, but one of land needs the settlor's signed writing, without which it's unenforceable, not void.
+Will: Yes: words of wish alone leave the recipient owning outright, and among lifetime trusts it's land that needs the settlor's signed writing; without it the trust is unenforceable rather than void.
+
+## Block 2: Certainty of subject matter
+Hannah: Before certainty of subject matter, a question on intention. Margaret transfers her shares to her son Tom "in full confidence that he will provide for his sister". Is Tom a trustee for his sister?
+Will (scenario pause): <think>
+Will: There's no trust: "in full confidence" is precatory, showing only a moral obligation, so Tom takes the shares absolutely. The tempting answer is a trust because the sister is named, but naming her doesn't make the obligation binding.
+Hannah: That's the point: a wish on its own leaves Tom owning the shares outright, whoever it mentions.
+Will: Now, certainty of subject matter: is the property clear, and is each share certain? The trust property must be clearly identified, so a description such as "the bulk of my estate" or "most of my money" is too uncertain, and no trust of it arises.
+Hannah: What if the trust property is only part of a larger bulk?
+Will: That turns on what the bulk is. A trust over part of a bulk of tangible goods, such as cases of wine, fails unless the part has been segregated from the bulk. But a trust of part of a holding of intangible, identical property, such as shares of the same class in one company, is valid without segregation.
+Hannah: Can you put the two side by side for me, starting with the wine? How many cases does the merchant hold?
+Will: Say a wine merchant holds 80 identical cases of wine in his cellar.
+Hannah: And how many of those does he declare himself trustee of?
+Will: He declares himself trustee of 20 cases, without separating them from the rest.
+Hannah: So does that trust fail because the cases were never set aside?
+Will: Exactly: it fails, because they're tangible goods left in the bulk.
+Hannah: Now the shares. How many does the shareholder hold?
+Will: Say a shareholder holds 950 shares, all of one class in a single company.
+Hannah: And how many of those does he declare himself trustee of?
+Will: He declares himself trustee of 50 shares, again without separating them.
+Hannah: So is that trust valid even though nothing was set aside?
+Will: Yes, it's valid: the shares are intangible, identical property, so no segregation is needed.
+Hannah: Once the property is clear, what about how much each beneficiary gets?
+Will: The beneficial shares must also be certain. If the shares depend on a choice that can no longer be made, the trust fails. But a share fixed by an objective yardstick, such as "a reasonable income", is valid, because the court can quantify it.
+Hannah: And what happens when the property is certain but the beneficiaries aren't?
+Will: If the trust property is certain but the beneficial interests or objects are uncertain, the trustee holds the property on resulting trust for the settlor, or his estate.
+Hannah (summing up): Part of a bulk of tangible goods fails unless segregated, but part of identical intangible property needn't be; certain property with uncertain beneficial interests or objects is held for the settlor or his estate on resulting trust.
+Will: Yes: segregation is needed for tangible goods but not for identical intangible property, and when the beneficial interests or objects are unclear, the resulting trust is for the settlor or his estate.
+
+## Block 3: Certainty of objects
+Hannah: Before certainty of objects, a question mixing the formalities with subject matter. Raj, a wine merchant, tells Priya out loud that he holds 20 of the 80 identical cases in his cellar on trust for her, but never sets any aside. Does Priya have a trust?
+Will (scenario pause): <think>
+Will: She doesn't: the cases are part of a bulk of tangible goods, and they weren't segregated. The tempting answer blames the missing writing, but a lifetime trust of personal property needs no formality, so the oral declaration was fine.
+Hannah: Right: the oral declaration was fine, and it's the unsegregated tangible goods that sink the trust.
+Will: Now, certainty of objects: which test fits, and what else can defeat a discretionary trust? First, fixed trusts. In a fixed interest trust, the trust instrument fixes each beneficiary's share or interest, so the trustees have no discretion over who takes or how much.
+Hannah: So what's the test for certainty of objects in a fixed trust?
+Will: It's the complete list test: the trustees must be able to draw up a complete list of every beneficiary. Each beneficiary takes a defined share, so a class that is conceptually uncertain, or can't be fully listed, makes the trust fail.
+Hannah: What if one of the listed beneficiaries simply can't be found?
+Will: That doesn't invalidate a fixed trust. The trustees can hold that share, or apply to court for a Benjamin order to distribute on the footing that he's dead.
+Hannah: Now discretionary trusts and mere powers. How does a discretionary trust work?
+Will: Under a discretionary trust the trustees must distribute or consider distributing, but they choose which members of the class benefit and in what amounts. No object has a fixed share: only a hope of benefit plus the right to be considered and to ensure proper administration.
+Hannah: And how do you tell a discretionary trust from a mere power?
+Will: It's a matter of construction. If the trustees must distribute, it's a discretionary trust. If they may choose not to appoint, it's a mere power.
+Hannah: And where does the property go when a power isn't used?
+Will: Unappointed property passes under any gift in default, and otherwise on resulting trust. A gift in default suggests, but doesn't prove, a power, so don't treat it as decisive: the wording as a whole still decides. And the "is or is not" test applies to both.
+Hannah: Can discretionary trustees keep some of the income back?
+Will: That depends on the type. An exhaustive discretionary trust requires the trustees to distribute all the income; a non-exhaustive one allows them to accumulate income instead of distributing it.
+Hannah: What do the trustees have to do, and what happens when they don't distribute?
+Will: They must consider whether and how to exercise their discretion, survey the range of objects, and consider individual appointments. If they fail to distribute, the court has three options: it may appoint new trustees, direct representative beneficiaries to prepare a scheme, or itself direct distribution.
+Hannah: Do the other two certainties still matter for a discretionary trust?
+Will: They do: certainty of intention and of subject matter apply to discretionary trusts too. That no one knows how much each object will get isn't uncertainty of subject matter, because the trustees' discretion decides it.
+Hannah: So what's the test for certainty of objects in a discretionary trust?
+Will: It's the "is or is not" test: the trust is valid if it can be said with certainty of any given person that he is or is not a member of the class. A complete list isn't needed. That's the contrast with a fixed trust, which needs the complete list. So first ask whether the instrument fixes each share or the trustees choose who benefits and how much.
+Hannah: Does the way the class is worded matter?
+Will: It does: the class must be conceptually certain, meaning defined in words with a clear meaning. "Relatives" and "dependants" pass, but vague terms such as "friends" or "people with a moral claim" fail for a discretionary trust.
+Hannah: Is "friends" hopeless everywhere, then?
+Will: Not quite. A series of individual gifts, say "any of my friends may buy a painting at a low price", needs only proof that each claimant qualifies, so "friends" can be certain enough there, unlike for a discretionary trust.
+Hannah: What about people who are hard to prove or hard to find?
+Will: Neither defeats a discretionary trust. Difficulty proving whether a particular person is in the class, which is evidential uncertainty, doesn't invalidate it; someone who can't prove membership is treated as outside the class. And that some members of the class can't be traced or found, which is ascertainability, doesn't invalidate it either.
+Hannah: Can a class be conceptually certain and still fail?
+Will: Yes, through administrative unworkability. A discretionary trust fails if the class is so wide it cannot form anything like a class, for example all the inhabitants of a large county, even if it's conceptually certain. But that doesn't invalidate a mere power: a power to appoint to anyone in the world except a small excluded class is valid, because trustees of a power need not distribute and the court need not execute it.
+Hannah: And where does capriciousness come in?
+Will: A power, and arguably a discretionary trust, may be void if the class is capricious, meaning it shows no sensible intention on the settlor's part, such as a class defined by the hair colour of the settlor's neighbours. That rests only on obiter dicta and is rarely decisive.
+Hannah: How do I keep capriciousness and unworkability apart?
+Will: Unworkability is about size: the class is too large to form any sort of class, which can make a discretionary trust void. Capriciousness is about sense: the class shows no sensible intention. All the residents of Greater London is the classic unworkable discretionary trust, yet a power for that class was called capricious where the settlor had no link with it.
+Hannah (summing up): A fixed trust needs a complete list; a discretionary trust or power needs only the "is or is not" test, though an unworkably wide class defeats a discretionary trust.
+Will: Yes: the list for fixed trusts, the class test for the rest, and an unworkably wide class defeats only the discretionary trust, never a power.
+
+## Recap
+Hannah: One last question, on certainty of objects. Daniel leaves a fund to trustees who must distribute it among "my friends" in whatever shares they choose. Is that valid?
+Will (scenario pause): <think>
+Will: It fails. The trustees must distribute, so it's a discretionary trust. "Friends" isn't conceptually certain, so the "is or is not" test can't be met. The tempting answer is that "friends" works, but that's only for a series of individual gifts where each claimant just proves he qualifies.
+Hannah: That's it: a must-distribute gift among friends is a discretionary trust, and it fails for conceptual uncertainty.
+Will: Yes: it's the vague word, not the size of the class, that sinks it. Now the quick-fire round.
+Hannah: What's the summary for intention and the formalities?
+Will (quick-fire pause): <think>
+Will: Precatory words create no trust unless the context shows a binding obligation; a lifetime trust of personal property needs no formality, but one of land needs the settlor's signed writing, without which it's unenforceable, not void.
+Hannah: What's the summary for identifying the trust property and the shares?
+Will (quick-fire pause): <think>
+Will: Part of a bulk of tangible goods fails unless segregated, but part of identical intangible property needn't be; certain property with uncertain beneficial interests or objects is held for the settlor or his estate on resulting trust.
+Hannah: What's the summary for certainty of objects?
+Will (quick-fire pause): <think>
+Will: A fixed trust needs a complete list; a discretionary trust or power needs only the "is or is not" test, though an unworkably wide class defeats a discretionary trust.
+Hannah: And in one sentence, what decides most of the questions in this workshop?
+Will: Take the certainties in turn: failed intention leaves an outright transfer as a gift, uncertain property means no trust, and certain property with uncertain beneficial interests or objects means a resulting trust for the settlor.

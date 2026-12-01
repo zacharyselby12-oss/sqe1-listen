@@ -1,0 +1,190 @@
+---
+id: saw-ws01-rev-v1
+unit: u-bpp-SAW-01
+guide_hash: 955e191623
+made: 2026-12-01T17:45:24+00:00
+kind: revision
+title: SAW WS01 · Revision · 18 min
+map:
+- The SRA Risk Outlook: protecting client money
+- The Accounts Rules: purpose and who is responsible
+- Accountants' reports and accounting records
+- Joint accounts and clients' own accounts
+- Third party managed accounts
+- Client money, the client account and paying in
+- Withdrawals from client account and transfers
+- Double entry and the firm's own accounts
+recap:
+- Reconcile each client account at least every five weeks; deliberate misuse is usually dishonest, whatever the intention to repay.
+- Every manager is jointly and severally responsible for compliance by the firm, its managers and employees.
+- Client money held or received, or a joint or client's own account operated as signatory, means a report within six months of the period's end, unless exempt.
+- Joint accounts and signatory-operated clients' own accounts need statements at least every five weeks and bills records; only clients' own accounts are reconciled at least every five weeks.
+- A firm that only uses a TPMA, with no joint or client's own account, holds no client money and needs no accountant's report.
+- Money for fees and unpaid disbursements is client money only if received before the bill; client money goes promptly into client account unless an exception applies.
+- Withdraw only for a permitted reason with enough held for that specific client; replace any shortfall immediately from business money.
+- A cash book debit is money in; a ledger's client-column credit is money held, and its business-column debit is money owed.
+summary: Most questions turn on whether money is client money, which goes promptly into client account unless an exception applies, and comes out only for a permitted reason with enough held for that client.
+invented:
+- Dev
+- £2,000
+- Maya
+- £8,000
+- £300,000
+- Ruth
+- Leo
+- Ana
+- £1,000
+- £1,200
+- Sam
+guide_only:
+- P:SA-2.1-03 (general and separate designated client accounts)
+- P:SA-1.2-04 (failing to bank promptly also breaches the duty to safeguard money and assets)
+- P:SA-9-08 (cooperating with the SRA and producing records when asked)
+- P:SA-2.3-02 (controls over withdrawals; no prescribed signatory)
+---
+## Map
+Will: Today: how a firm keeps client money safe. Eight areas, in four groups: responsibility, reports and records; accounts outside the client account rules; client money in and out; and double entry.
+
+## Block 1: The SRA Risk Outlook: protecting client money
+Hannah: First, the SRA Risk Outlook on protecting client money: how does a firm check it's all there?
+Will: Each client account must be reconciled at least every five weeks. The adjusted bank balance, the client cash book and the client ledger total must agree. The COFA or a manager signs each one off, and any difference is promptly investigated and resolved.
+Hannah: Does that reconciliation cover the business account too?
+Will: No, that's the trap: business accounts aren't part of it. The deciding rule: deliberately using one client's money for another client or the firm breaches the Rules, lacks integrity, and will usually be dishonest on the objective Ivey test, whatever the intention to repay. It usually means strike-off.
+Hannah (summing up): Reconcile each client account at least every five weeks; deliberate misuse is usually dishonest, whatever the intention to repay.
+Will: Yes: client accounts only, and repaying never excuses misuse.
+
+## Block 2: The Accounts Rules: purpose and who is responsible
+Hannah: Before who is responsible under the Accounts Rules, a question on misuse. Dev, a partner, uses £2,000 of one client's money to cover another's shortfall, meaning to repay it. Is that dishonest?
+Will (scenario pause): <think>
+Will: Usually yes, judged objectively. The tempting answer is that meaning to repay makes it honest, but the objective test doesn't excuse him.
+Hannah: Right: his plan to repay doesn't stop it being dishonest.
+Will: Now who is responsible. Every manager of the firm is jointly and severally responsible for compliance with the Accounts Rules by the firm, its managers and its employees. Managers include partners, LLP members and company directors.
+Hannah (summing up): Every manager is jointly and severally responsible for compliance by the firm, its managers and employees.
+Will: Yes: each manager answers for the whole firm.
+
+## Block 3: Accountants' reports and accounting records
+Hannah: Before accountants' reports, a question on responsibility. An employee makes a wrong payment, and Maya, a partner who never touches the accounts, says it's not her problem. Is she right?
+Will (scenario pause): <think>
+Will: No. Like every manager, Maya is jointly and severally responsible. The tempting answer is that only the person at fault answers, but the responsibility is shared.
+Hannah: Yes: as a manager, Maya answers, whoever made the payment.
+Will: Now accountants' reports and records. A firm that, at any time in an accounting period, held or received client money, or operated a joint or client's own account as signatory, must obtain an accountant's report within six months of the period's end.
+Hannah: When is a firm exempt from that?
+Will: When all its client money came from the Legal Aid Agency, or its client account balances averaged no more than £10,000 and never exceeded £250,000. The SRA can still require one, for example in the public interest.
+Hannah: Does the report always go to the SRA?
+Will: No: only a qualified report need be delivered, by that same six-month deadline, unless the SRA requires it; an unqualified one is obtained and kept. The trap: it's qualified where the accountant finds a breach such that client or third party money is, has been, or is likely to be placed at risk; a breach alone isn't enough.
+Hannah: And what about bank statements and records?
+Will: Statements for every client and business account at least every five weeks. Accounting records are stored securely and kept for at least six years.
+Hannah (summing up): Client money held or received, or a joint or client's own account operated as signatory, means a report within six months of the period's end, unless exempt.
+Will: Right: client money or signing on those accounts brings it in.
+
+## Block 4: Joint accounts and clients' own accounts
+Hannah: Before joint accounts, a question on reports. Not all of a firm's client money came from the Legal Aid Agency, and its client balances averaged £8,000 over the period but briefly hit £300,000. Is it exempt?
+Will (scenario pause): <think>
+Will: No. The average was under £10,000 but the balance went above £250,000. The exemption needs both. The tempting answer looks only at the average.
+Hannah: Yes: one spike over the maximum loses the exemption.
+Will: Now joint accounts and clients' own accounts; neither is a client account. A joint account is in the names of the firm and a client, a third party or another firm. The client account rules don't apply, except that the firm must obtain statements at least every five weeks, and keep a readily accessible central record of all bills and written notifications of costs. There's no reconciliation.
+Hannah: And what about a client's own account the firm operates as signatory, say as attorney?
+Will: The firm still gets statements and reconciles it, each at least every five weeks, and keeps the bills record. Operating either kind of account also brings the firm within the report requirement, even with no other client money.
+Hannah (summing up): Joint accounts and signatory-operated clients' own accounts need statements at least every five weeks and bills records; only clients' own accounts are reconciled at least every five weeks.
+Will: Yes: a joint account need not be reconciled; a client's own account must be, at least every five weeks, when the firm operates it as signatory.
+
+## Block 5: Third party managed accounts
+Hannah: Before third party managed accounts, a question on joint accounts. Ruth, a partner, signs on a client's own account as attorney, and the firm also has a joint retention account. Which must be reconciled?
+Will (scenario pause): <think>
+Will: Only the client's own account. The tempting answer is neither, since neither is a client account, but the signatory account is still reconciled.
+Hannah: Right: Ruth's signatory account is reconciled, and the joint account isn't.
+Will: Now third party managed accounts. A TPMA is a bank or building society account in the name of a third party, an FCA-regulated payment institution, which owns the money beneficially and runs it as an escrow service on terms agreed with the firm and the client.
+Hannah: When can a firm use one?
+Will: Only if it doesn't result in the firm receiving or holding the client's money. And before accepting instructions, the firm must take reasonable steps to ensure the client is informed of and understands the terms, including who bears the fees, and the right to terminate and dispute the firm's payment requests.
+Hannah: What about statements and the report?
+Will: Regular statements from the provider, accurately reflecting all transactions, with no fixed period. The deciding rule: money in a TPMA isn't client money held by the firm, so a firm that only uses a TPMA, holding no client money and operating no joint or client's own account, needs no accountant's report.
+Hannah (summing up): A firm that only uses a TPMA, with no joint or client's own account, holds no client money and needs no accountant's report.
+Will: Right: the third party holds the money, not the firm.
+
+## Block 6: Client money, the client account and paying in
+Hannah: Before client money and paying in, a mixed question. A firm takes its fees through a TPMA, but a partner also signs on a client's own account. Does it need an accountant's report?
+Will (scenario pause): <think>
+Will: Yes, because of the client's own account. The tempting answer is that a TPMA firm never needs one, but that's only when it does nothing else.
+Hannah: Yes: the signatory role brings the report back in.
+Will: Now client money and paying in. Client money is money held or received for regulated services the firm delivers to a client, for a third party in relation to those services, or as trustee or office-holder. So is money for the firm's fees and unpaid disbursements held or received before a bill for them is delivered.
+Hannah: And what about money paid after the bill?
+Will: That's the deciding line: it's business money, whether or not those disbursements have been paid. So an unpaid search fee sent before the bill is client money; paying the bill afterwards is business money.
+Hannah: Which money in a transaction or an estate is client money?
+Will: Including a deposit received on exchange, as stakeholder or as agent; money held to the buyer's solicitor's order before completion; a lender's mortgage advance before completion; and estate money received for personal representatives. So is money held as executor, administrator or trustee; all goes into client account.
+Hannah: Where must client money be held?
+Will: In a client account: at a branch or head office of a bank or building society in England and Wales, named with the firm's name and the word client. It's kept separate from the firm's money, which goes in business account; business money sits in client account only briefly where unavoidable, like replacing a shortfall.
+Hannah: How quickly must it be paid in?
+Will: Promptly, unless a permitted exception applies, judged on the facts rather than a fixed number of days: usually the day of receipt or the next working day. A mixed payment usually goes wholly into client account, and the business part is transferred out promptly.
+Hannah: When can client money stay out of client account?
+Will: The deciding exception: an alternative arrangement agreed in writing with the client, or the third party it's held for. Also trustee or office-holder money, where paying it in would conflict with that office's obligations, though there's no general exception for trust money; and Legal Aid Agency payments for the firm's costs. Money kept out is still client money: keep accurate records, and, like all client money, return it promptly once there's no longer any proper reason to hold it.
+Hannah: Does the client earn interest on it?
+Will: The firm must account to clients, and third parties such as a lender, for a fair sum of interest. There's no set rate or threshold: fairness turns on the amount, how long it's held and the rate reasonably obtainable. A different arrangement can be agreed in writing, provided the firm gives enough information for informed consent.
+Hannah (summing up): Money for fees and unpaid disbursements is client money only if received before the bill; client money goes promptly into client account unless an exception applies.
+Will: Yes: the bill is the dividing line.
+
+## Block 7: Withdrawals from client account and transfers
+Hannah: Before withdrawals and transfers, a question on paying in. Leo pays the firm's bill for its fees and a search fee it hasn't yet paid. Client account or business account?
+Will (scenario pause): <think>
+Will: Business account: paid after the bill, it's business money though the search fee is unpaid. The tempting answer is client account, but unpaid disbursements only count before the bill.
+Hannah: Right: after the bill, Leo's payment is the firm's money.
+Will: Now withdrawals from client account and transfers. Client account must never provide banking facilities: every payment must relate to regulated services the firm is delivering. Stamp duty land tax, Land Registry fees or estate debts are proper, as part of the legal transaction. But passing money through with no proper connection to those services is a red flag, and should be refused; an underlying transaction or bare retainer isn't enough.
+Hannah: So when may client money come out?
+Will: Three ways only: for its purpose; on the instructions of the client or third party it's held for; or with the SRA's prior written authorisation or in prescribed circumstances. The deciding rule: enough must be held for that specific client or third party; otherwise the payment comes from business account, or business money is transferred in first. A transfer between clients counts as a withdrawal from the paying client.
+Hannah: What happens to money left at the end of a matter?
+Will: It's returned promptly. There's no separate duty to remind the client every 12 months.
+Hannah: And what if the firm can't find the owner?
+Will: Then the residual balance needs the SRA's prior written authorisation, or prescribed circumstances. One is that it's £500 or less on any one client matter, so exactly £500 qualifies.
+Hannah: What are the other prescribed conditions?
+Will: Four more: it's paid to a charity; the firm took reasonable steps to return it and keeps records of them for at least six years; it keeps a central register of such payments; and it doesn't deduct its tracing costs.
+Hannah: And if the owner turns up later?
+Will: If the charity gives no indemnity, the firm remains liable to repay the owner.
+Hannah: And when can the firm take its own costs?
+Will: Only after a bill or other written notification of costs. The money held to meet it then belongs to the firm and must go to business account promptly; leaving it there breaches separation.
+Hannah: What if money comes out wrongly?
+Will: The deciding rule: any breach is corrected promptly on discovery, and money improperly withheld or withdrawn is paid in or replaced immediately, with the firm's own money, whoever caused the shortfall and even if the firm expects to recover it from the client.
+Hannah (summing up): Withdraw only for a permitted reason with enough held for that specific client; replace any shortfall immediately from business money.
+Will: Yes: a proper reason, enough held, and gaps filled at once.
+
+## Block 8: Double entry and the firm's own accounts
+Hannah: Before double entry, a question on withdrawals. Ana has £1,000 in client account; the firm must pay £1,200 of stamp duty land tax for her. Can it all come from client account?
+Will (scenario pause): <think>
+Will: Not all from client money: only the £1,000 held for Ana can be used; the rest must be business money, paid from business account or transferred in first. The tempting answer lets the general client account cover it, using other clients' money.
+Hannah: Right: a proper purpose still needs enough held for that client, and business money fills the gap.
+Will: Now double entry and the firm's own accounts. Every transaction is recorded twice, as a debit in one account and a matching credit in another, with client and business money in separate columns of the cash book and each client ledger.
+Hannah: And how do I read the debits and credits?
+Will: In the cash book, a debit is money in and a credit is money out. On a client ledger, a credit balance on the client column is money held for the client, and a debit balance on the business column is money the client owes the firm.
+Hannah (summing up): A cash book debit is money in; a ledger's client-column credit is money held, and its business-column debit is money owed.
+Will: Right: the ledger shows what's held and what's owed.
+
+## Recap
+Hannah: Last, a question on double entry. Sam's ledger shows a credit on the client column and a debit on the business column. What does each mean?
+Will (scenario pause): <think>
+Will: The credit is money held for Sam; the debit is money Sam owes the firm. The tempting answer reads a debit as money in, but that's the cash book.
+Hannah: Right: held for Sam on one side, owed by Sam on the other.
+Will: Now the quick-fire round.
+Hannah: What's the summary for the Risk Outlook?
+Will (quick-fire pause): <think>
+Will: Reconcile each client account at least every five weeks; deliberate misuse is usually dishonest, whatever the intention to repay.
+Hannah: What's the summary for responsibility under the Accounts Rules?
+Will (quick-fire pause): <think>
+Will: Every manager is jointly and severally responsible for compliance by the firm, its managers and employees.
+Hannah: What's the summary for accountants' reports and records?
+Will (quick-fire pause): <think>
+Will: Client money held or received, or a joint or client's own account operated as signatory, means a report within six months of the period's end, unless exempt.
+Hannah: What's the summary for joint accounts and clients' own accounts?
+Will (quick-fire pause): <think>
+Will: Joint accounts and signatory-operated clients' own accounts need statements at least every five weeks and bills records; only clients' own accounts are reconciled at least every five weeks.
+Hannah: What's the summary for third party managed accounts?
+Will (quick-fire pause): <think>
+Will: A firm that only uses a TPMA, with no joint or client's own account, holds no client money and needs no accountant's report.
+Hannah: What's the summary for client money and paying it in?
+Will (quick-fire pause): <think>
+Will: Money for fees and unpaid disbursements is client money only if received before the bill; client money goes promptly into client account unless an exception applies.
+Hannah: What's the summary for withdrawals and transfers?
+Will (quick-fire pause): <think>
+Will: Withdraw only for a permitted reason with enough held for that specific client; replace any shortfall immediately from business money.
+Hannah: What's the summary for double entry?
+Will (quick-fire pause): <think>
+Will: A cash book debit is money in; a ledger's client-column credit is money held, and its business-column debit is money owed.
+Hannah: And in one sentence, what decides most of this workshop's questions?
+Will: Most questions turn on whether money is client money, which goes promptly into client account unless an exception applies, and comes out only for a permitted reason with enough held for that client.

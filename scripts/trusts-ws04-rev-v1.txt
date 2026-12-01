@@ -1,0 +1,163 @@
+---
+id: trusts-ws04-rev-v1
+unit: u-bpp-Trusts-04
+guide_hash: fb6da1f30d
+made: 2026-12-01T17:45:24+00:00
+kind: revision
+title: Trusts WS04 · Revision · 18 min
+map:
+- Who is a fiduciary
+- The no-conflict rule: self-dealing, fair-dealing and two principals
+- The no-profit rule and its remedies
+- Dishonest assistance: accessory liability
+- Knowing receipt: recipient liability
+recap:
+- Outside the settled categories, you need an undertaking to act in another's interests, excluding your own, with trust and confidence; reliance alone isn't enough.
+- Without authorisation, a trustee's purchase of trust property is voidable however fair; buying a beneficiary's interest stands if the trustee shows no advantage was taken, disclosure was full and the price fair.
+- A fiduciary accounts for any unauthorised profit from the position, or from opportunity or information gained through it, however honest; a bribe is held on constructive trust for the principal.
+- A stranger who dishonestly assists someone else's breach is personally liable if loss to the trust or a profit to them results, dishonesty being judged objectively on what they actually knew or believed; the trustee needn't be dishonest.
+- Knowing receipt needs beneficial receipt of assets disposed of in breach of trust, and knowledge making it unconscionable to keep the benefit; dishonesty isn't needed.
+summary: Unless authorised, fiduciaries must avoid any real sensible possibility of conflict and account for any position-derived profit, however honest; strangers answer for dishonestly assisting breaches causing loss or profit, or beneficially receiving trust property with knowledge making retention unconscionable.
+invented:
+guide_only:
+- P:TR-7.2-05 (a trustee retiring in order to buy: not in the guide's text)
+- P:TR-7.1-06 (trustees' remuneration and the statutory entitlement: too many limbs to say whole in the time)
+- P:TR-7.1-07 (reimbursement of expenses, which goes with remuneration)
+- P:TR-6.1-03 (Akindele and the Baden categories of knowledge)
+- P:TR-7.2-08 (acquiescence or delay, and the election once a bona fide purchaser has the property)
+- P:TR-7.3-06 (the list of remedies for breach of the no-conflict rule)
+- P:TR-6.2-04 (the Twinsectra test no longer applied)
+- P:TR-6.2-09 (a company's dishonest assistance through its directing mind)
+- P:TR-6.1-09 (a company's knowledge for knowing receipt)
+---
+## Map
+Will: Today's question: who owes fiduciary duties, and when is a stranger to the trust liable? Five areas, in two halves. First, fiduciaries and their duties: who is a fiduciary, the no-conflict rule and the no-profit rule. Then the liability of strangers to the trust: dishonest assistance and knowing receipt.
+Hannah: First, a warm-up on trustees' liability. A trust deed excludes liability for any loss unless caused by actual fraud, and a trustee invests with gross negligence. Is the trustee protected?
+Will (scenario pause): <think>
+Will: Yes. An exemption clause can exclude liability even for gross negligence, but not for actual fraud, meaning dishonesty. The tempting answer is that gross negligence is too serious, but only the irreducible core of honesty and good faith can't be excluded.
+Hannah: Right: even gross negligence can be excluded, but dishonesty can't.
+## Block 1: Who is a fiduciary
+Will: First, who is a fiduciary? The settled relationships include trustee and beneficiary, solicitor and client, and agent and principal.
+Hannah: Which of the settled ones come from business?
+Will: Director and company, and partners. Beyond those, a fiduciary relationship can arise where one person undertakes to act for or on behalf of another, in circumstances giving rise to a relationship of trust and confidence.
+Hannah: Does relying heavily on someone make them a fiduciary?
+Will: Not by itself. An arm's-length commercial counterparty pursuing its own interest isn't a fiduciary merely because the other side relies on it. There must be an undertaking to act in the other's interests, to the exclusion of one's own.
+Hannah (summing up): Outside the settled categories, you need an undertaking to act in another's interests, excluding your own, with trust and confidence; reliance alone isn't enough.
+Will: Yes: settled categories aside, it takes that undertaking, and reliance isn't one.
+## Block 2: The no-conflict rule: self-dealing, fair-dealing and two principals
+Hannah: Before conflicts, a question on who's a fiduciary. A car dealer arranges finance for a customer who relies on it entirely, and profits from that finance. Does the dealer owe the customer fiduciary duties?
+Will (scenario pause): <think>
+Will: It doesn't: it's an arm's-length counterparty pursuing its own interest. The tempting answer is that reliance creates the duty, but without an undertaking to act in the customer's interests, it doesn't.
+Hannah: That's it: no undertaking of loyalty, so no fiduciary.
+Will: Now the no-conflict rule. A fiduciary must not place themselves where their personal interest conflicts, or may conflict, with their duty. The test is whether there's a real sensible possibility of conflict.
+Hannah: Must the beneficiary prove bad faith, or a loss?
+Will: No, and questions turn on this: the rule is strict. It applies without proof of bad faith, actual loss to the trust or actual profit to the fiduciary.
+Hannah: Isn't that just the no-profit rule again?
+Will: They overlap but are distinct: a profit may be caught although no conflict arose, and a conflict is a breach although no profit was made. And a trustee running a trust business mustn't set up a competing business, and can be restrained by injunction.
+Hannah: What happens when a trustee buys trust property?
+Will: That's self-dealing. The purchase is voidable at the instance of any beneficiary, however fair the price and however honest the trustee. It applies to personal representatives too, and to sales of the trustee's own property to the trust.
+Hannah: Can the trustee buy through someone else instead?
+Will: No: it can't be avoided by buying through a nominee, or through a company in which the trustee has a substantial interest or of which they're a director.
+Hannah: How can such a purchase be saved?
+Will: It's valid if authorised by the trust instrument or by the court, or with the fully informed consent of all the beneficiaries, adult and with capacity. And exceptionally, Holder v Holder upheld a sale.
+Hannah: Why was that sale upheld?
+Will: Four facts. The executor had done only minor acts before renouncing, and never really took on the administration. He'd acquired no special knowledge as executor. The beneficiaries hadn't relied on him. And the price was fair, at public auction.
+Hannah: Otherwise, what can the beneficiary do about the sale?
+Will: Have it set aside, the property reconveyed against repayment of the price; or, where the trustee has resold, require the trustee to account for the profit. The remedy must be sought within a reasonable time.
+Hannah: What if the trustee buys a beneficiary's interest instead?
+Will: That's the contrast questions turn on: the fair-dealing rule. The purchase isn't automatically voidable; it stands if the trustee shows no advantage was taken of the position, full disclosure was made and the price was fair. Self-dealing is a specific application of the no-conflict rule and is voidable regardless of fairness; buying a beneficial interest gets the more lenient fair-dealing rule.
+Hannah: What does a fiduciary acting for two principals need?
+Will: Where their interests may conflict, the informed consent of both; and the fiduciary mustn't prefer one over the other, or use one's information for the other.
+Hannah: And how can a conflict be permitted?
+Will: If authorised by the trust instrument or the court, or by the fully informed consent of all the beneficiaries, adult and with capacity.
+Hannah (summing up): Without authorisation, a trustee's purchase of trust property is voidable however fair; buying a beneficiary's interest stands if the trustee shows no advantage was taken, disclosure was full and the price fair.
+Will: Yes: trust property is voidable regardless; a beneficiary's interest stands only if the trustee proves fair dealing.
+## Block 3: The no-profit rule and its remedies
+Hannah: Before profits, a question on conflicts. A trustee buys a beneficiary's interest, disclosing everything, paying a fair price and taking no advantage. Is the sale voidable just because the buyer is a trustee?
+Will (scenario pause): <think>
+Will: No: that's fair dealing, so it stands. The tempting answer is voidable however fair, but that's self-dealing, the rule for buying the trust property itself.
+Hannah: Spot on: a beneficial interest bought fairly and openly stands.
+Will: Now the no-profit rule. A fiduciary must account for any profit made by reason of their position, or of opportunity or information acquired through it, unless authorised.
+Hannah: Does honesty help, or the fact that the trust gained too?
+Will: No. Liability is strict: honesty, good faith and benefit to the trust are irrelevant, and so is the fact that the trust could not or would not have made the profit itself. But a profit made outside the scope of the relationship, not using the position, information or opportunity obtained through it, isn't caught.
+Hannah: What are the typical breaches?
+Will: Three. First, a trustee who uses votes attached to trust shares to secure appointment as a company director must account for the director's fees, unless the appointment wasn't obtained through the trust holding or the fees are authorised. Second, a trustee who renews for themselves a lease held on trust holds the renewed lease on trust, even where the landlord refused to renew to the trust.
+Hannah: What's the third typical breach?
+Will: The one questions turn on: a bribe or secret commission received by a fiduciary is held on constructive trust for the principal. So the principal has a proprietary claim, including any increase in value and priority on the fiduciary's insolvency.
+Hannah: When is a profit authorised?
+Will: When it's permitted by the trust instrument, the court or statute, or by the fully informed consent of all the beneficiaries, all adult and with capacity. That's every one of them: most won't do.
+Hannah: What remedies are there for an unauthorised profit?
+Will: A personal account of profits, or a constructive trust over the profit and its proceeds. The proprietary one matters where the fiduciary is insolvent or the asset has risen in value. And no loss to the trust needs to be shown.
+Hannah: Does an honest fiduciary who must account get anything for the work?
+Will: Possibly: an equitable allowance for the work and skill that produced the profit, perhaps on a liberal scale. But the court grants it sparingly, and not where an allowance would encourage fiduciaries to put themselves in a position of conflict.
+Hannah (summing up): A fiduciary accounts for any unauthorised profit from the position, or from opportunity or information gained through it, however honest; a bribe is held on constructive trust for the principal.
+Will: Yes: strict liability for profits from the position, and a proprietary claim to any bribe.
+## Block 4: Dishonest assistance: accessory liability
+Hannah: Before dishonest assistance, a question on profits. A fiduciary invests a secret commission, it rises in value, and the fiduciary goes insolvent. What's the principal's best claim?
+Will (scenario pause): <think>
+Will: A proprietary one: the commission is held on constructive trust, so the principal gets the increase in value and priority on the insolvency. The tempting answer is a personal account of profits, but here the proprietary claim is what matters.
+Hannah: Correct: the commission is held on trust, increase and all.
+Will: Now dishonest assistance: when is a stranger who helps a breach of trust personally liable? Four requirements. One, a breach of trust or fiduciary duty by someone else. Two, the defendant's assistance in that breach, or procuring or inducing it. Three, dishonesty by the defendant. Four, resulting loss to the trust, or a profit to the defendant.
+Hannah: Must the trustee be dishonest too?
+Will: No, and questions turn on that. The trustee's breach need not be dishonest or fraudulent: it's the assistant's dishonesty that matters, so an assistant can be liable even where the trustee acted innocently.
+Hannah: What counts as assistance?
+Will: Any act that facilitates the breach; the defendant need never receive or hold the trust property.
+Hannah: How is dishonesty tested?
+Will: In two stages. First, the court finds the defendant's actual state of knowledge or belief as to the facts. Then it asks whether the conduct was dishonest by the objective standards of ordinary decent people. The defendant needn't have realised it was dishonest by those standards.
+Hannah: What about someone who simply doesn't ask questions?
+Will: Wilful blindness can be dishonesty: a defendant who suspects wrongdoing and deliberately avoids asking questions, so as not to find out the truth, may be found dishonest. But mere carelessness or negligence isn't dishonesty.
+Hannah: Must the assistant know about the trust itself?
+Will: No, and this decides questions too. The defendant need not know of the trust, its terms or the precise breach. Knowledge, or a clear suspicion, that the money was being misapplied or wasn't at the trustee's free disposal suffices, provided their conduct with that state of mind was dishonest by ordinary standards.
+Hannah: What is a dishonest assistant liable to pay?
+Will: They're personally liable, jointly and severally with the trustee, to compensate the trust for the loss caused by the breach, or alternatively to account for the profits they made from the assistance. There's no proprietary claim, because no property was received.
+Hannah: What's the limitation period for that claim?
+Will: Six years. The no-limit rule doesn't apply, because a dishonest assistant isn't a trustee within it. Time can be postponed for fraud or deliberate concealment.
+Hannah (summing up): A stranger who dishonestly assists someone else's breach is personally liable if loss to the trust or a profit to them results, dishonesty being judged objectively on what they actually knew or believed; the trustee needn't be dishonest.
+Will: Right: the assistant's own dishonesty decides it, once the trust suffers loss or the assistant profits.
+## Block 5: Knowing receipt: recipient liability
+Hannah: Before knowing receipt, a question on dishonest assistance. An accountant helps a trustee pay trust money away; the trustee honestly but wrongly thinks it's allowed, and the accountant doesn't know the trust's terms but clearly suspects misapplication. Can the accountant be liable?
+Will (scenario pause): <think>
+Will: Yes, if loss to the trust or a profit to the accountant results. It's the assistant's dishonesty that matters, and a clear suspicion of misapplication suffices without knowing the terms, provided the conduct was dishonest by ordinary standards. The tempting answer, no dishonest trustee so no claim, is wrong.
+Hannah: Yes: it's the stranger's own dishonesty that counts, not the trustee's, given loss or a profit.
+Will: Now knowing receipt: when is a stranger who receives trust property personally liable? Three elements. One, a disposal of assets in breach of trust or fiduciary duty. Two, beneficial receipt by the defendant of those assets, or of assets traceable as them. Three, the defendant's knowledge that the assets are traceable to a breach of trust or fiduciary duty.
+Hannah: Why does the receipt have to be beneficial?
+Will: Questions turn on it. The receipt must be for the defendant's own benefit, so an agent such as a bank or solicitor, receiving money purely as agent and paying it on as instructed, doesn't receive beneficially, though it may be liable for dishonest assistance.
+Hannah: Does it matter where the property has been before?
+Will: Yes. Knowing receipt depends on the claimant's continuing equitable interest. If that interest was extinguished before or on the defendant's receipt, for example because the property had already passed through a bona fide purchaser for value without notice, there's no knowing receipt claim, however much the recipient knew.
+Hannah: What knowledge makes a recipient liable?
+Will: Knowledge that makes it unconscionable for them to keep the benefit of the receipt: unconscionable, not merely uncomfortable. Dishonesty isn't required.
+Hannah: What about a recipient who only finds out later?
+Will: This decides questions. If the recipient learns of the breach after receipt, while still holding the property, and then deals with it inconsistently with the trust, they become liable from the time they acquired the knowledge.
+Hannah: What is a knowing recipient liable for?
+Will: They must account personally for the value of the property received, with interest, as if a constructive trustee. That's whether or not they still have it, and jointly and severally with the trustee who committed the breach.
+Hannah: And what about a recipient without that knowledge?
+Will: That's an innocent volunteer, with no personal liability in knowing receipt; but the beneficiaries can still bring a proprietary claim by tracing into the property or its substitute while the recipient holds it. A bona fide purchaser of the legal estate for value without notice, though, takes free of the beneficiaries' interest, so neither claim lies against them.
+Hannah: What's the limitation period against a knowing recipient?
+Will: Six years again. The no-limit rule for fraudulent trustees doesn't apply to strangers, and time can be postponed for fraud or concealment.
+Hannah: How do the two stranger claims differ?
+Will: Knowing receipt needs receipt but not dishonesty; dishonest assistance needs dishonesty but not receipt. Where a defendant both received property and acted dishonestly, both claims can be run.
+Hannah (summing up): Knowing receipt needs beneficial receipt of assets disposed of in breach of trust, and knowledge making it unconscionable to keep the benefit; dishonesty isn't needed.
+Will: Yes: beneficial receipt plus unconscionable knowledge, not dishonesty.
+## Recap
+Hannah: Last, a question mixing both stranger claims. A solicitor receives trust money purely as agent and pays it on as instructed, having suspected wrongdoing and deliberately not asked. Is that knowing receipt, dishonest assistance, or neither?
+Will (scenario pause): <think>
+Will: Not knowing receipt: receiving purely as agent isn't beneficial receipt. But possibly dishonest assistance: deliberately avoiding questions while suspecting wrongdoing is wilful blindness, which can be dishonesty. The tempting answer is knowing receipt, since the money passed through the solicitor's hands, but not for the solicitor's own benefit.
+Hannah: Correct: no beneficial receipt, but wilful blindness can make the solicitor a dishonest assistant.
+Will: Now the quick-fire round.
+Hannah: What's the summary for who counts as a fiduciary?
+Will (quick-fire pause): <think>
+Will: Outside the settled categories, you need an undertaking to act in another's interests, excluding your own, with trust and confidence; reliance alone isn't enough.
+Hannah: What's the summary for the no-conflict rule and trustees buying?
+Will (quick-fire pause): <think>
+Will: Without authorisation, a trustee's purchase of trust property is voidable however fair; buying a beneficiary's interest stands if the trustee shows no advantage was taken, disclosure was full and the price fair.
+Hannah: What's the summary for the no-profit rule?
+Will (quick-fire pause): <think>
+Will: A fiduciary accounts for any unauthorised profit from the position, or from opportunity or information gained through it, however honest; a bribe is held on constructive trust for the principal.
+Hannah: What's the summary for dishonest assistance?
+Will (quick-fire pause): <think>
+Will: A stranger who dishonestly assists someone else's breach is personally liable if loss to the trust or a profit to them results, dishonesty being judged objectively on what they actually knew or believed; the trustee needn't be dishonest.
+Hannah: What's the summary for knowing receipt?
+Will (quick-fire pause): <think>
+Will: Knowing receipt needs beneficial receipt of assets disposed of in breach of trust, and knowledge making it unconscionable to keep the benefit; dishonesty isn't needed.
+Hannah: And what decides most of this workshop's questions, in one sentence?
+Will: Unless authorised, fiduciaries must avoid any real sensible possibility of conflict and account for any position-derived profit, however honest; strangers answer for dishonestly assisting breaches causing loss or profit, or beneficially receiving trust property with knowledge making retention unconscionable.

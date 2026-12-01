@@ -7531,6 +7531,107 @@
       "audioUrl": "https://github.com/zacharyselby12-oss/sqe1-listen/releases/download/audio/sap-ws05-rev-v1-e9d9d63f.mp3",
       "siteAudio": "audio/sap-ws05-rev-v1-e9d9d63f.mp3",
       "pubDate": "2026-12-01T12:46:24+00:00"
+    },
+    {
+      "id": "saw-ws01-rev-v1",
+      "unitId": "u-bpp-SAW-01",
+      "title": "SAW WS01 · Revision · 18 min",
+      "guideHash": "955e191623",
+      "script": "scripts/saw-ws01-rev-v1.txt",
+      "scriptHash": "b564a88f4cec",
+      "audio": "audio/saw-ws01-rev-v1.mp3",
+      "recap": [
+        "Reconcile each client account at least every five weeks; deliberate misuse is usually dishonest, whatever the intention to repay.",
+        "Every manager is jointly and severally responsible for compliance by the firm, its managers and employees.",
+        "Client money held or received, or a joint or client's own account operated as signatory, means a report within six months of the period's end, unless exempt.",
+        "Joint accounts and signatory-operated clients' own accounts need statements at least every five weeks and bills records; only clients' own accounts are reconciled at least every five weeks.",
+        "A firm that only uses a TPMA, with no joint or client's own account, holds no client money and needs no accountant's report.",
+        "Money for fees and unpaid disbursements is client money only if received before the bill; client money goes promptly into client account unless an exception applies.",
+        "Withdraw only for a permitted reason with enough held for that specific client; replace any shortfall immediately from business money.",
+        "A cash book debit is money in; a ledger's client-column credit is money held, and its business-column debit is money owed."
+      ],
+      "map": [
+        "The SRA Risk Outlook: protecting client money",
+        "The Accounts Rules: purpose and who is responsible",
+        "Accountants' reports and accounting records",
+        "Joint accounts and clients' own accounts",
+        "Third party managed accounts",
+        "Client money, the client account and paying in",
+        "Withdrawals from client account and transfers",
+        "Double entry and the firm's own accounts"
+      ],
+      "summary": "Most questions turn on whether money is client money, which goes promptly into client account unless an exception applies, and comes out only for a permitted reason with enough held for that client.",
+      "madeAt": "2026-12-01T17:45:24+00:00",
+      "status": "queued",
+      "pilot": false,
+      "approved": false,
+      "checks": "Written (v1) from the guide as applied. Code ok (check_script_v23 0 errors; revcheck covers 118/118, about 19 min); known-error scan: no hits; Opus episode-check and line-by-line check: 9 fixes applied by fixflow; one script-revise (a figure not in the guide, a repeated run); Opus changed-lines verify found 3 turns; targeted round 1 and a fresh Opus verify found 2 turns; targeted round 2 and a fresh Opus verify: pass; code checks and scan clean.",
+      "part": 1,
+      "of": 1,
+      "blocks": [],
+      "spec": "2.2"
+    },
+    {
+      "id": "trusts-ws01-rev-v1",
+      "unitId": "u-bpp-Trusts-01",
+      "title": "Trusts WS01 · Revision · 16 min",
+      "guideHash": "f558def242",
+      "script": "scripts/trusts-ws01-rev-v1.txt",
+      "scriptHash": "da9efbd2b745",
+      "audio": "audio/trusts-ws01-rev-v1.mp3",
+      "recap": [
+        "Precatory words create no trust unless the context shows a binding obligation; a lifetime trust of personal property needs no formality, but one of land needs the settlor's signed writing, without which it's unenforceable, not void.",
+        "Part of a bulk of tangible goods fails unless segregated, but part of identical intangible property needn't be; certain property with uncertain beneficial interests or objects is held for the settlor or his estate on resulting trust.",
+        "A fixed trust needs a complete list; a discretionary trust or power needs only the \"is or is not\" test, though an unworkably wide class defeats a discretionary trust."
+      ],
+      "map": [
+        "Certainty of intention; formalities",
+        "Certainty of subject matter",
+        "Certainty of objects"
+      ],
+      "summary": "Take the certainties in turn: failed intention leaves an outright transfer as a gift, uncertain property means no trust, and certain property with uncertain beneficial interests or objects means a resulting trust for the settlor.",
+      "madeAt": "2026-12-01T17:45:24+00:00",
+      "status": "queued",
+      "pilot": false,
+      "approved": false,
+      "checks": "Written (v1) from the guide as applied. Code ok (check_script_v23 0 errors; revcheck covers 38/38, about 16 min); known-error scan: no hits; Opus episode-check and line-by-line check: 8 of 9 fixes applied by fixflow; one script-revise (the unapplied closing-line fix, a repeated run, two turns with four figures); Opus changed-lines verify found 1 turn; targeted round 1 and a fresh Opus verify: pass; code checks and scan clean.",
+      "part": 1,
+      "of": 1,
+      "blocks": [],
+      "spec": "2.2"
+    },
+    {
+      "id": "trusts-ws04-rev-v1",
+      "unitId": "u-bpp-Trusts-04",
+      "title": "Trusts WS04 · Revision · 18 min",
+      "guideHash": "fb6da1f30d",
+      "script": "scripts/trusts-ws04-rev-v1.txt",
+      "scriptHash": "582fc755f989",
+      "audio": "audio/trusts-ws04-rev-v1.mp3",
+      "recap": [
+        "Outside the settled categories, you need an undertaking to act in another's interests, excluding your own, with trust and confidence; reliance alone isn't enough.",
+        "Without authorisation, a trustee's purchase of trust property is voidable however fair; buying a beneficiary's interest stands if the trustee shows no advantage was taken, disclosure was full and the price fair.",
+        "A fiduciary accounts for any unauthorised profit from the position, or from opportunity or information gained through it, however honest; a bribe is held on constructive trust for the principal.",
+        "A stranger who dishonestly assists someone else's breach is personally liable if loss to the trust or a profit to them results, dishonesty being judged objectively on what they actually knew or believed; the trustee needn't be dishonest.",
+        "Knowing receipt needs beneficial receipt of assets disposed of in breach of trust, and knowledge making it unconscionable to keep the benefit; dishonesty isn't needed."
+      ],
+      "map": [
+        "Who is a fiduciary",
+        "The no-conflict rule: self-dealing, fair-dealing and two principals",
+        "The no-profit rule and its remedies",
+        "Dishonest assistance: accessory liability",
+        "Knowing receipt: recipient liability"
+      ],
+      "summary": "Unless authorised, fiduciaries must avoid any real sensible possibility of conflict and account for any position-derived profit, however honest; strangers answer for dishonestly assisting breaches causing loss or profit, or beneficially receiving trust property with knowledge making retention unconscionable.",
+      "madeAt": "2026-12-01T17:45:24+00:00",
+      "status": "queued",
+      "pilot": false,
+      "approved": false,
+      "checks": "Written (v1) from the guide as applied. Code ok (check_script_v23 0 errors; revcheck covers 59/59, about 18 min); known-error scan: no hits; Opus episode-check and line-by-line check: 7 of 8 merged fixes applied by fixflow; one script-revise (summary length); Opus changed-lines verify found 1 line; targeted round 1 and a fresh Opus verify: pass; code checks and scan clean.",
+      "part": 1,
+      "of": 1,
+      "blocks": [],
+      "spec": "2.2"
     }
   ],
   "replays": [
