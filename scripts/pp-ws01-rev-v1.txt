@@ -1,0 +1,221 @@
+---
+id: pp-ws01-rev-v1
+unit: u-bpp-PP-01
+guide_hash: 44669584e0
+made: 2026-12-01T21:44:09+00:00
+kind: revision
+title: PP WS01 · Revision · 22 min
+map:
+- The parties' aims and what each solicitor must ensure
+- Outline of the conveyancing process: stages, exchange and completion
+- Caveat emptor and finding out about the property
+- Initial advice: EPC, timescale and costs
+- Initial advice: co-ownership
+- Initial advice: surveys
+- Initial advice: tax (SDLT/LTT, CGT, VAT)
+- Funding the purchase and types of mortgage
+- Professional conduct: taking instructions and acting for buyer and lender
+recap:
+- Exchange a dependent sale and purchase together, never one alone; in a chain, Formula C commits the buyer below first.
+- Before exchange either side can withdraw without liability; after it both are bound, and the buyer bears the risk unless a special condition says otherwise.
+- The seller must disclose latent defects in title but not physical ones, so the buyer investigates the rest itself before exchange.
+- Only a seller with no valid EPC must commission one before marketing; at the outset, check identity, conflicts and authority, and give the costs.
+- At law co-owners are always joint tenants; in equity they choose survivorship or shares, and with no valid declaration an investment property follows contributions.
+- The lender's valuation isn't a survey, so the buyer gets its own, suited to the property, and can sue a negligent surveyor in contract.
+- The buyer pays SDLT or LTT; a new commercial freehold always bears VAT, an older one only if the seller opted, and silence makes the price VAT-inclusive.
+- Have every sum ready before exchange, with the deposit not from the mortgage; tell the lender about a gift, and report repayable money as a loan.
+- Act for buyer and lender only with no conflict or significant risk of one, never on negotiated loan terms; tell the lender everything material, with the borrower's consent, or stop acting for the lender, and usually for the borrower.
+summary: Exchange is the dividing line: before it, investigate, fund and advise so the client can commit safely; after it, both parties are bound and the buyer bears the risk unless a special condition keeps it with the seller.
+invented:
+- Sam
+- Ravi
+- Eve
+- Nadia
+- eight years
+- Leo
+- Omar
+- Zara
+- Kai
+guide_only:
+- P:PP-6.1-04 (block 1, what the lender wants: not yet checked, and not in the guide's text)
+- D6.1 (block 9, acting for seller and buyer: under an open legal fix, so not taught)
+- P:PP-4-01 (block 2, the Conveyancing Protocol: left out for time)
+- P:PP-7.3-05 (block 2, how Formula B works: left out for time)
+- P:PP-7.4-06 (block 2, bankruptcy after exchange: left out for time)
+- P:PP-7.3-06 (block 2, how Formula C works, Part I and Part II: left out for time)
+- P:PP-7.1.4-05 (block 2, a flat buyer and the block policy: left out for time)
+- P:PP-8.1-01 (block 2, the transfer forms: left out for time)
+- P:PP-27.1.1-01 (block 7, the chargeable consideration and slice rates: left out for time)
+- P:PP-28.2-07 (block 7, a landlord opting after granting a lease: left out for time)
+- P:PP-5.1-06 (block 8, bridging loans and undertakings: left out for time)
+- P:PP-5.1-04 (block 8, money laundering checks: left out for time)
+- P:PP-6.1-11 (block 9, other mortgage fraud warning signs: left out for time)
+---
+## Map
+Will: Freehold transactions asks what must happen, and when, for a sale and purchase to go through safely. Nine areas, in three groups: the transaction and its stages, initial advice, and funding and professional conduct.
+Hannah: And exchange sits at the heart of it.
+## Block 1: The parties' aims and what each solicitor must ensure
+Will: First, the parties' aims and what each solicitor must ensure. Where a client's sale and purchase depend on each other, the exchanges are synchronised, so it's never bound on one without the other.
+Hannah: How is that done in a chain?
+Will: With Formula C: the buyer below commits under Part I, then the client exchanges on its purchase and immediately on its sale.
+Hannah (summing up): Exchange a dependent sale and purchase together, never one alone; in a chain, Formula C commits the buyer below first.
+Will: Yes: neither exchange runs ahead of the other.
+## Block 2: Outline of the conveyancing process: stages, exchange and completion
+Hannah: Before the conveyancing process, one on linked deals. Sam needs his flat's sale to fund his purchase. His purchase is ready to exchange, but his own buyer isn't. Should Sam exchange?
+Will (scenario pause): <think>
+Will: No: the exchanges must be synchronised. Exchanging now is tempting, but he'd be bound to buy with nobody bound to buy his flat.
+Hannah: Agreed: Sam waits and exchanges on both together.
+Will: Now the conveyancing process: stages, exchange and completion. Six stages, in three pairs: instructions and client care, then pre-contract; exchange, then pre-completion; completion, then post-completion. Pre-contract, the seller deduces title and drafts the contract; the buyer investigates title, makes searches and enquiries, checks finance and survey, and reports. Pre-completion covers the transfer deed, searches, the certificate of title and funds.
+Hannah: What changes on exchange?
+Will: Both parties become legally bound. Before it, either can withdraw without liability. Title, searches and enquiries, survey and finance must therefore be satisfactory first. After it, neither can withdraw without breach, so gazumping and gazundering stop. The buyer stays bound even if its lender, which isn't a party, withdraws its offer, or its sale falls through; failing to complete means a notice to complete, a lost deposit and damages.
+Hannah: How is exchange actually done?
+Will: With the client's express authority, ideally written; then a solicitor holding the signed contract may exchange by telephone. The deposit must first be cleared funds in client account; using other clients' money breaches the SRA Accounts Rules.
+Hannah: Who carries the risk after exchange?
+Will: The buyer, who gets an equitable interest; the seller keeps the legal estate, possession and income as a qualified trustee, owing reasonable care. Under an open contract and both sets of Standard Conditions, the buyer must complete at full price even if the property is destroyed, so it should insure from exchange.
+Hannah: Must the seller keep insuring?
+Will: Not unless the contract continues its policy or a lease obliges it to, and the Standard Conditions exclude the buyer's statutory claim to the seller's insurance money. A special condition can change all this, for example keeping the risk with the seller and letting the buyer withdraw on damage.
+Hannah: What if a party dies after exchange?
+Will: The contract binds its personal representatives, though completion may wait for a grant, with compensation. A sole personal representative gives a valid receipt that overreaches; a sole surviving trustee can't. So if one of two joint-tenant sellers dies, the survivor can complete, but the buyer pays two trustees to overreach, unless the survivor is solely beneficially entitled.
+Hannah: When is completion due?
+Will: Under the Standard Conditions, unless agreed otherwise, 20 working days after the contract. Time isn't of the essence unless a notice to complete is served. That notice gives 10 working days, and makes time of the essence.
+Hannah: How do the commercial conditions differ?
+Will: Twice. The deposit is held as stakeholder, so it can't fund a related purchase. And only the buyer pays compensation for late completion, whereas the Standard Conditions make whichever party is at fault pay. Risk passes on exchange under both.
+Hannah: Is there another right to rescind?
+Will: Yes: a contractual right if a landlord's consent to assign isn't given 3 working days before completion.
+Hannah: What happens on completion?
+Will: The buyer pays the balance for the executed transfer, title documents and keys; the seller's mortgage is redeemed from the proceeds, usually on its solicitor's undertaking to send evidence of discharge.
+Hannah: And the deadlines afterwards?
+Will: SDLT is filed and paid within 14 days. LTT, in Wales, within 30 days.
+Hannah: And what about registration?
+Will: Register the transfer and any new mortgage within the pre-completion search's priority period: 30 working days. A company buyer registers its charge at Companies House within 21 days of the charge's creation.
+Hannah (summing up): Before exchange either side can withdraw without liability; after it both are bound, and the buyer bears the risk unless a special condition says otherwise.
+Will: Yes: exchange locks everyone in, and moves the risk.
+## Block 3: Caveat emptor and finding out about the property
+Hannah: Before caveat emptor, one on exchange. Ravi is buying a shop on the commercial conditions, with nothing special on risk, and hasn't insured. It burns down after exchange. Must he complete?
+Will (scenario pause): <think>
+Will: Yes, at full price: the risk passed on exchange. Refusing to pay for a ruin is tempting, but he should have insured.
+Hannah: True: no special condition, so the fire is his loss.
+Will: Now caveat emptor and finding out about the property. The seller needn't disclose physical defects, but must disclose latent defects in title. The buyer takes the property's physical state at the contract date, unless the seller is building or converting it, so it relies on its own survey, searches and enquiries. A false reply to an enquiry is a misrepresentation.
+Hannah: What about unregistered land?
+Will: Apply for first registration within 2 months of completion. Otherwise the legal estate reverts to the transferor.
+Hannah: What does the seller promise about title?
+Will: Under limited title guarantee, it promises that it hasn't incumbered the property and is unaware of anyone else doing so since the last disposition for value. And if a plan or statement in the contract or negotiations misdescribes the property, the buyer gets damages for a material difference in description or value.
+Hannah: When can the buyer rescind instead?
+Will: Only if the error came from fraud or recklessness. Or if the buyer would have to accept, to its prejudice, property differing substantially in quantity, quality or tenure.
+Hannah (summing up): The seller must disclose latent defects in title but not physical ones, so the buyer investigates the rest itself before exchange.
+Will: Yes: physical defects are the buyer's risk, hidden title defects the seller's to reveal.
+## Block 4: Initial advice: EPC, timescale and costs
+Hannah: Before initial advice on the EPC, one on enquiries. Eve's seller replied that there were no boundary disputes, but there's a long-running one. Does caveat emptor protect the seller?
+Will (scenario pause): <think>
+Will: No: a false reply is a misrepresentation. Caveat emptor is tempting, but it covers silence, not a wrong answer.
+Hannah: Right: silence can be safe, a false reply never is.
+Will: Now initial advice: the EPC, timescale and costs. Only where no valid EPC is available must the seller commission one before marketing. An EPC is valid only if it isn't superseded and was entered on the register no more than 10 years before it's made available.
+Hannah: What else happens on taking instructions?
+Will: Check identity, conflicts and authority, and give client care information, including costs; for a buyer, confirm the sources of funds and any linked sale. The likely timescale is about 6 to 8 weeks for residential work.
+Hannah (summing up): Only a seller with no valid EPC must commission one before marketing; at the outset, check identity, conflicts and authority, and give the costs.
+Will: Yes: a valid certificate is enough, and the checks and costs come first.
+## Block 5: Initial advice: co-ownership
+Hannah: Before co-ownership, one on the EPC. Nadia's was entered on the register eight years ago, with nothing since. Must she get a new one?
+Will (scenario pause): <think>
+Will: No: entered within the last 10 years and not superseded, it's valid. A new certificate for every sale is tempting, but the duty only arises without a valid one.
+Hannah: Yes: a valid certificate can be reused.
+Will: Now initial advice on co-ownership. The legal estate can only be held as a joint tenancy, which can't be severed, by trustees of a trust of land; only the beneficial interest can be held in common. At most four can hold it: if land goes to more, the first four named who are able and willing to act hold on trust for all.
+Hannah: Can a child be a legal owner?
+Will: No: trustees must be 18 or over, and a transfer to a minor takes effect as a declaration of trust in its favour.
+Hannah: And in equity, how do they hold?
+Will: Words of severance, like "in equal shares", create a tenancy in common; equity presumes one for partnership property, joint mortgagees and business tenants with separate purposes. Survivorship always operates at law, but in equity only if the joint tenancy hasn't been severed, by written notice or a Williams v Hensman act, leaving the legal estate unaffected. A tenant in common's share passes by will or intestacy.
+Hannah: What if the transfer says tenants in common 70:30?
+Will: The legal estate is still a joint tenancy, on trust for them in those shares. With no valid declaration, an investment property is held on a resulting trust in proportion to contributions, since Stack v Dowden's family-home approach doesn't apply. A family home in joint names is presumed a beneficial joint tenancy, unless evidence shows a different common intention.
+Hannah (summing up): At law co-owners are always joint tenants; in equity they choose survivorship or shares, and with no valid declaration an investment property follows contributions.
+Will: Yes: law is fixed, equity follows the choice, and investors without a valid declaration in signed writing share by contribution.
+## Block 6: Initial advice: surveys
+Hannah: Before surveys, one on co-ownership. Ali and Ben buy a warehouse for their partnership in joint names, with no declaration. Ali dies, leaving everything to his daughter. Who owns it?
+Will (scenario pause): <think>
+Will: Ben holds the legal title by survivorship, but Ali's share goes to his daughter. Ben taking it all is tempting, but equity presumes partnership property is held in common.
+Hannah: That's it: survivorship at law, a share in equity.
+Will: Now initial advice on surveys. The lender's valuation is for the lender and isn't a survey, so the buyer should inspect and commission its own. A homebuyer report suits a conventional house in reasonable condition. That means under about 150 years old. A full structural survey suits an old, listed, unusual or much-altered property, or planned major works. The buyer instructs the surveyor, so it can sue in contract for a negligent survey.
+Hannah (summing up): The lender's valuation isn't a survey, so the buyer gets its own, suited to the property, and can sue a negligent surveyor in contract.
+Will: Yes: the valuation protects the lender, the survey the buyer.
+## Block 7: Initial advice: tax (SDLT/LTT, CGT, VAT)
+Hannah: Before initial advice on tax, one on surveys. Leo is buying a listed, much-altered Victorian farmhouse, relying on his lender's valuation. What's the advice?
+Will (scenario pause): <think>
+Will: Commission his own full structural survey. The valuation is tempting, but it serves only the lender.
+Hannah: Right: listed and altered means the full survey.
+Will: Now initial advice on tax. The buyer pays SDLT in England or LTT in Wales; the seller doesn't.
+Hannah: When is VAT compulsory?
+Will: On a freehold sale of a new commercial building, completed within the last 3 years, whether or not the seller opted. Completed means the earlier of the certificate of practical completion and first full occupation, and a promise not to opt is useless there. Older commercial buildings, and commercial leases even of new buildings, are exempt unless the seller or landlord opted.
+Hannah: And what about new homes?
+Will: The first grant of a new dwelling's freehold, or a lease over 21 years, by its builder is zero-rated.
+Hannah: Why would an owner opt to tax?
+Will: Opting makes exempt commercial supplies standard-rated, like an old building's sale, a lease or rent. That lets the owner recover input VAT on buying, building, refurbishing or managing the property, which exempt supplies never allow. But it must then charge VAT on rent and sales, deterring buyers and tenants who can't recover it, and VAT on the price raises their SDLT or LTT; so they may seek a covenant not to opt.
+Hannah: What if the contract is silent on VAT?
+Will: Then the price includes VAT, as under the Standard Conditions of Sale, and the seller accounts for it out of the price; the commercial conditions add VAT on top, unless Part 2 condition A1 or A2 applies.
+Hannah: Who actually bears VAT on the price?
+Will: A business making taxable supplies recovers it: just a cash-flow cost, plus SDLT on the VAT. Buyers making exempt supplies, or not registered, can't. They include banks, insurers and many charities.
+Hannah: And who else can't recover it?
+Will: Residential landlords and private individuals. So a VAT-exempt buyer should seek a VAT-inclusive price, or the seller's promise not to opt.
+Hannah (summing up): The buyer pays SDLT or LTT; a new commercial freehold always bears VAT, an older one only if the seller opted, and silence makes the price VAT-inclusive.
+Will: Yes: newness or an option brings VAT, and silence costs the seller.
+## Block 8: Funding the purchase and types of mortgage
+Hannah: Before funding the purchase, one on VAT. Omar's company has opted to tax and sells an old office block on its own contract, silent on VAT. Does the buyer pay VAT on top?
+Will (scenario pause): <think>
+Will: No: silence makes the price VAT-inclusive, so the seller accounts for VAT out of it. Assuming the option adds VAT is tempting, but it only makes VAT due.
+Hannah: Agreed: the option makes VAT due, the contract decides who bears it.
+Will: Now funding the purchase and types of mortgage. Before exchange, confirm the client has every sum needed, since exchange binds it to complete. The advance comes only on completion, so the deposit comes from the buyer's own money, a gift or a bridging loan, or in a residential chain its own sale's deposit.
+Hannah: What must the lender know about a gift?
+Will: It must be disclosed. Lenders usually want the donor's written confirmation that it's a gift, with no interest in the property and no repayment, and an adult donor living there to sign an occupier's waiver; otherwise the donor may claim a beneficial interest. Repayable money is reported as a loan.
+Hannah: What rules govern the money itself?
+Will: Purchase money is client money, paid into client account promptly; client account is never a banking facility, so money is held only for the regulated services the firm provides.
+Hannah: Which types of mortgage should I know?
+Will: A repayment mortgage clears interest and capital by the end of the term, if all payments are made. An interest-only mortgage repays the capital at the end from a separate vehicle, risking a shortfall, so lenders require a credible repayment strategy; endowment and pension mortgages are forms of it.
+Hannah (summing up): Have every sum ready before exchange, with the deposit not from the mortgage; tell the lender about a gift, and report repayable money as a loan.
+Will: Yes: the money in place first, and the lender told its source.
+## Block 9: Professional conduct: taking instructions and acting for buyer and lender
+Hannah: Before professional conduct, one on funding. Zara's aunt is putting money towards the price, and Zara will repay her. What must Zara's solicitor, also acting for the lender, report?
+Will (scenario pause): <think>
+Will: A loan, not a gift. Calling family money a gift is tempting, but repayable money can't be confirmed as one.
+Hannah: Yes: repayable means a loan, reported to the lender.
+Will: Now professional conduct: taking instructions, and acting for buyer and lender. Run a firm-wide conflict and confidentiality check before accepting instructions or taking detailed confidential information from a prospective client; what it says at a first meeting is confidential, and may later stop you acting for the other side.
+Hannah: When can you act for buyer and lender?
+Will: Only if there's no conflict or significant risk of one. A standard residential mortgage on standard terms usually qualifies; individually negotiated loan terms, typical in commercial lending, or a conflict arising, rule it out. Consent can't fix that: it helps only once an exception applies.
+Hannah: What must you tell the lender?
+Will: Everything material to its lending decision, like a price reduction, a cashback or a deposit not from the buyer's own funds, with the borrower's consent; if the borrower refuses, stop acting for the lender, and usually the borrower. Other than the borrower, everyone aged 17 or over who lives or will live there signs the lender's waiver. Otherwise their beneficial interest could bind the lender.
+Hannah: What signals mortgage fraud?
+Will: If the seller has owned the property for less than six months, or isn't the registered owner, report it to the lender as a fraud risk. Exceptions include personal representatives, mortgagees and receivers.
+Hannah (summing up): Act for buyer and lender only with no conflict or significant risk of one, never on negotiated loan terms; tell the lender everything material, with the borrower's consent, or stop acting for the lender, and usually for the borrower.
+Will: Yes: standard terms usually allow both, and if the borrower won't consent to the lender hearing everything material, you stop acting for the lender, and usually for the borrower too.
+## Recap
+Hannah: Last one, on professional conduct. Kai is asked to act for a company buying offices and its bank, whose loan terms are being negotiated. Both consent in writing. Can he act for both?
+Will (scenario pause): <think>
+Will: No, for one only: negotiated terms mean a conflict, and no exception applies. Consent is tempting, but it only helps within an exception.
+Hannah: That's right: consent can't cure the conflict alone.
+Will: Now the quick-fire round, one summary for each area.
+Hannah: What's the summary for the parties' aims and linked deals?
+Will (quick-fire pause): <think>
+Will: Exchange a dependent sale and purchase together, never one alone; in a chain, Formula C commits the buyer below first.
+Hannah: What's the summary for exchange and completion?
+Will (quick-fire pause): <think>
+Will: Before exchange either side can withdraw without liability; after it both are bound, and the buyer bears the risk unless a special condition says otherwise.
+Hannah: What's the summary for caveat emptor?
+Will (quick-fire pause): <think>
+Will: The seller must disclose latent defects in title but not physical ones, so the buyer investigates the rest itself before exchange.
+Hannah: What's the summary for the EPC and costs?
+Will (quick-fire pause): <think>
+Will: Only a seller with no valid EPC must commission one before marketing; at the outset, check identity, conflicts and authority, and give the costs.
+Hannah: What's the summary for co-ownership?
+Will (quick-fire pause): <think>
+Will: At law co-owners are always joint tenants; in equity they choose survivorship or shares, and with no valid declaration an investment property follows contributions.
+Hannah: What's the summary for surveys?
+Will (quick-fire pause): <think>
+Will: The lender's valuation isn't a survey, so the buyer gets its own, suited to the property, and can sue a negligent surveyor in contract.
+Hannah: What's the summary for tax?
+Will (quick-fire pause): <think>
+Will: The buyer pays SDLT or LTT; a new commercial freehold always bears VAT, an older one only if the seller opted, and silence makes the price VAT-inclusive.
+Hannah: What's the summary for funding the purchase?
+Will (quick-fire pause): <think>
+Will: Have every sum ready before exchange, with the deposit not from the mortgage; tell the lender about a gift, and report repayable money as a loan.
+Hannah: What's the summary for professional conduct?
+Will (quick-fire pause): <think>
+Will: Act for buyer and lender only with no conflict or significant risk of one, never on negotiated loan terms; tell the lender everything material, with the borrower's consent, or stop acting for the lender, and usually for the borrower.
+Hannah: Last of all, what decides most of this workshop's questions, in one sentence?
+Will: Exchange is the dividing line: before it, investigate, fund and advise so the client can commit safely; after it, both parties are bound and the buyer bears the risk unless a special condition keeps it with the seller.

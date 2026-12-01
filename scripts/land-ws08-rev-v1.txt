@@ -1,0 +1,173 @@
+---
+id: land-ws08-rev-v1
+unit: u-bpp-Land-08
+guide_hash: bb282d4a23
+made: 2026-12-01T21:44:08+00:00
+kind: revision
+title: Land WS08 · Revision · 18 min
+map:
+- Lease and licence: nature and distinction
+- Requirements of a lease: certainty of term, fixed and periodic
+- Exclusive possession
+- Multiple occupiers: joint tenancy or individual licences
+- Formalities: legal and equitable leases
+- Factors that defeat a lease; tenancies at will, subleases and fixtures
+recap:
+- A lease is proprietary and can bind third parties; a licence is personal and doesn't, unless a constructive trust or estoppel arises; substance decides which.
+- A lease's maximum term must be certain or ascertainable at the start; accepted rent paid by reference to a period may imply a periodic tenancy.
+- Exclusive possession means excluding everyone, even the landlord; limited reserved entry is fine, but services needing unrestricted access, with the owner in control, make a lodger.
+- Several occupiers hold a joint tenancy only if together they have exclusive possession and the four unities; separate agreements at different times and rents, with changing occupiers, leave each a licensee.
+- No deed means void at law, unless it's 3 years or less, in possession, at the best rent without a premium; a valid written contract, if specifically enforceable, gives an equitable lease.
+- Exclusive possession for a term still isn't a tenancy without intention to create legal relations, where occupation is referable to another legal relationship, or without power to grant.
+summary: Substance decides: exclusive possession for a term whose maximum is certain or ascertainable makes a lease, unless an exception applies; without a deed or the short-lease exception it's void at law, though a valid, specifically enforceable written contract gives an equitable lease.
+invented:
+- Nadia
+- Owen
+- Dina
+- Rob
+- Ella
+- Mo
+- Priya
+- two years (Priya's oral lease)
+- Jo
+guide_only:
+- P:LL-5.2-15 (business premises: the point is not yet checked, so the checked guide does not state it)
+---
+## Map
+Will: Today, leases: is an occupier's right a lease or only a licence, and if a lease, is it legal or equitable? Six areas. First, lease and licence, the requirements of a lease, and exclusive possession. Then multiple occupiers, formalities, and the factors that defeat a lease.
+Hannah: First, a warm-up from co-ownership. Nadia and Owen are beneficial joint tenants, but Nadia paid most of the price. When she severs, what share does she take?
+Will (scenario pause): <think>
+Will: An equal share, as a tenant in common. Not a share matching what she paid: severance gives an equal share, irrespective of contributions.
+Hannah: Yes: an equal share, whatever she put in.
+## Block 1: Lease and licence: nature and distinction
+Will: First, lease and licence: what did the occupier actually get? A lease, a term of years absolute, is one of the two legal estates: a proprietary estate for a term that can bind third parties, and can be assigned, sublet or mortgaged.
+Hannah: And what does the landlord keep?
+Will: The reversion, the freehold or a superior lease, carrying the right to rent, to enforce the covenants and to possession at the end.
+Hannah: How long can a lease be, and how far ahead can it start?
+Will: A term of years includes fixed terms of any length, even under a year, and periodic tenancies. And it may take effect up to 21 years in the future, but no later.
+Hannah: And what is a licence, by contrast?
+Will: Only a personal permission to occupy, not an estate or interest in land, so it doesn't bind the licensor's successors.
+Hannah: So why does the difference matter?
+Will: Because a lease is proprietary: it can bind a purchaser of the reversion, subject to the registration and overriding-interest rules; it can be assigned or sublet; the tenant can sue anyone in trespass, even the landlord; and it attracts statutory protection.
+Hannah: And what follows from a licence being personal?
+Will: A bare licence is revocable on reasonable notice, a contractual licence depends on the contract, and a licence doesn't bind a purchaser of the land, unless a constructive trust or estoppel arises.
+Hannah: Then how does the court tell which one it is?
+Will: By substance: the court looks at the rights actually granted, ignoring the words licence, licence fee and licensee if exclusive possession for a term is in fact given. The label tempts you, but labels and stated intention don't decide.
+Hannah (summing up): A lease is proprietary and can bind third parties; a licence is personal and doesn't, unless a constructive trust or estoppel arises; substance decides which.
+Will: Yes: proprietary or personal, and substance decides.
+## Block 2: Requirements of a lease: certainty of term, fixed and periodic
+Hannah: Before certainty of term, a question on labels. Dina's agreement calls itself a licence, but gives her exclusive possession of a flat for a year. Is she a licensee?
+Will (scenario pause): <think>
+Will: A tenant, unless an exceptional case applies: exclusive possession for a term makes a lease. The word licence tempts you, but labels don't decide.
+Hannah: Right: substance gives Dina a lease.
+Will: Now, the requirements of a lease. Exclusive possession of premises for a term, fixed or periodic, makes a lease whatever the label, unless one of three exceptional cases applies; they come at the end.
+Hannah: Does a lease need a rent?
+Will: No: it's usual but not essential, though its absence may suggest no intention to create legal relations. It does matter for the short-lease exception's best rent.
+Hannah: And how certain must the term be?
+Will: Its maximum duration must be certain or ascertainable at the start. So a term lasting until an uncertain event can't take effect as a lease for that term.
+Hannah: Can anything save a grant like that?
+Will: Yes, for an individual, where the parties intended a binding contract: it may take effect as a lease for life. Statute turns that into a lease for 90 years. After the tenant's death, it ends by at least one month's written notice expiring on a quarter day; during life, only under its own terms.
+Hannah: And what if the grantee is a company?
+Will: Then it may take effect as a periodic tenancy, or a contractual licence on the agreed terms.
+Hannah: How do fixed and periodic terms differ?
+Will: A fixed term, of any length, ends automatically on expiry. A periodic tenancy runs on until ended by notice to quit, and it's certain because each period is certain and either party can end it by notice. So a term stopping one party from giving notice indefinitely is void as repugnant.
+Hannah: And when is a periodic tenancy implied?
+Will: Where someone occupies with the owner's consent and pays rent by reference to a period, which the owner accepts, a periodic tenancy may be implied, on the terms of any void lease so far as consistent. Its period follows how rent is calculated, so a yearly rent payable monthly gives a yearly tenancy.
+Hannah: Is that automatic whenever rent is paid?
+Will: No: if the parties are still negotiating, the occupier may be only a tenant at will.
+Hannah (summing up): A lease's maximum term must be certain or ascertainable at the start; accepted rent paid by reference to a period may imply a periodic tenancy.
+Will: Yes: certainty at the start, and accepted periodic rent.
+## Block 3: Exclusive possession
+Hannah: Before exclusive possession, a question on certainty of term. Rob, an individual, is let a garage until the land is needed for road widening, and both meant to be bound. Does the grant simply fail?
+Will (scenario pause): <think>
+Will: Not as a lease for that term, but as Rob is an individual and both intended a binding contract, it may be a lease for life, turned into a 90-year term. Simply failing is tempting, but ignores that.
+Hannah: That's it: being an individual saves Rob's grant.
+Will: Now, exclusive possession: the right to exclude everyone, including the landlord. A landlord's limited reserved rights of entry, such as to inspect or repair, are consistent with it.
+Hannah: So a landlord keeping a key doesn't stop it being a tenancy?
+Will: Not for those limited purposes. The contrast is the lodger: where the owner provides attendance or services needing unrestricted access to the room, and keeps control, the occupier is a lodger with a licence.
+Hannah: What about terms suggesting the place is shared?
+Will: Sham or pretence terms, never genuinely intended to be acted on, are disregarded when deciding whether exclusive possession was granted.
+Hannah (summing up): Exclusive possession means excluding everyone, even the landlord; limited reserved entry is fine, but services needing unrestricted access, with the owner in control, make a lodger.
+Will: Right: limited entry is fine; services needing unrestricted access, with the owner in control, mean a lodger.
+## Block 4: Multiple occupiers: joint tenancy or individual licences
+Hannah: Before multiple occupiers, a question on exclusive possession. Ella's owner keeps a key and comes in daily to clean and change the linen, keeping control. Is Ella a tenant?
+Will (scenario pause): <think>
+Will: A lodger with a licence: the owner provides services needing unrestricted access, and keeps control. Tenant is tempting, since a key alone doesn't defeat exclusive possession, but only for limited reserved purposes.
+Hannah: Yes: daily services and control make Ella a lodger.
+Will: Now, multiple occupiers: one joint tenancy, or individual licences? A joint tenancy needs the occupiers together to have exclusive possession and the four unities: possession, interest, title and time. A tenancy in common needs only unity of possession.
+Hannah: How does that work for people sharing a flat?
+Will: Separate agreements, signed at different times for different rents, with occupiers changing over time, mean no joint tenancy: each is a licensee. But a couple signing interdependent agreements together for the whole flat hold a joint tenancy.
+Hannah (summing up): Several occupiers hold a joint tenancy only if together they have exclusive possession and the four unities; separate agreements at different times and rents, with changing occupiers, leave each a licensee.
+Will: Yes: together, exclusive possession and the four unities; separate agreements at different times and rents, with occupiers changing, leave each a licensee.
+## Block 5: Formalities: legal and equitable leases
+Hannah: Before formalities, a question on multiple occupiers. Three students move in at different times, on separate agreements at different rents, and the occupants keep changing. Do they hold a joint tenancy?
+Will (scenario pause): <think>
+Will: They don't: with separate agreements like these, they lack exclusive possession together and the four unities, so each is a licensee. Sharing the flat tempts you, but sharing alone doesn't give them exclusive possession together and the four unities.
+Hannah: Right: with separate agreements like these there's no joint tenancy, and each student is a licensee.
+Will: Now, formalities: legal, equitable, or void at law? A conveyance of land or an interest in it is void for creating or conveying a legal estate unless made by deed.
+Hannah: What makes a document a deed, for an individual?
+Will: Three things: it's clear on its face that it's intended as a deed; it's signed by the maker before an attesting witness, or signed at their direction, in their presence and that of two attesting witnesses; and it's delivered as a deed. No seal is needed.
+Hannah: What are the exceptions to the deed rule?
+Will: They include the short-lease exception, assents by personal representatives in writing, surrenders by operation of law and court vesting orders. But assigning even a short lease needs a deed. And easements can be legal by implication or prescription, without an express deed.
+Hannah: So what is the short-lease exception?
+Will: The limit is 3 years. A lease not exceeding that can be made orally or in writing if it takes effect in possession, at the best rent reasonably obtainable, without taking a premium.
+Hannah: Do periodic tenancies fall within it?
+Will: Normally, but that's the trap: one granted at a premium, or below the best rent, needs a deed to be legal.
+Hannah: And where does registration come in?
+Will: A grant of more than 7 years out of a registered title must be registered. The lease gets its own title and a notice on the landlord's; until then, it takes effect in equity only.
+Hannah: And what about unregistered land?
+Will: A grant over 7 years triggers first registration. In registered land, a legal lease of 7 years or less, granted not assigned, is an overriding interest, so it needn't be registered.
+Hannah: Can a shorter lease be protected some other way?
+Will: Yes: a lease over 3 years can be protected by notice.
+Hannah: So what happens with no deed and no exception?
+Will: It's void at law, but equity treats a valid contract for the lease as an equitable lease on the agreed terms, because specific performance would be available. In equity, it prevails over any legal periodic tenancy implied from paying rent.
+Hannah: What does that contract need?
+Will: Three things: writing, all the expressly agreed terms, and signature by or for each party. Since equity treats as done what ought to be done, a failed deed that meets those rules and is specifically enforceable gives an equitable lease, easement or mortgage.
+Hannah: Is an equitable lease as strong as a legal one?
+Will: No, it's weaker: it depends on specific performance, a discretionary remedy. Against a purchaser of registered land, it binds only if protected by a notice, or the tenant is in actual occupation; the 7-year override is for legal leases only.
+Hannah: And how does it fare in unregistered land?
+Will: It's an estate contract, which must be registered as a Class C four land charge, or it's void against a purchaser of a legal estate for money or money's worth.
+Hannah (summing up): No deed means void at law, unless it's 3 years or less, in possession, at the best rent without a premium; a valid written contract, if specifically enforceable, gives an equitable lease.
+Will: Yes: no deed and no short-lease exception means void at law; a compliant, specifically enforceable written contract gives an equitable lease.
+## Block 6: Factors that defeat a lease; tenancies at will, subleases and fixtures
+Hannah: Before the factors that defeat a lease, a question on formalities. Mo grants Priya an oral two-year lease of a shop, in possession, at the best rent, but takes a premium. Is it a legal lease?
+Will (scenario pause): <think>
+Will: It isn't: the premium puts it outside the exception, so without a deed it's void at law. Being under the 3-year limit is tempting, but the term is only one condition.
+Hannah: Right: the premium takes Priya's lease outside the exception.
+Will: Now, the factors that defeat a lease, then tenancies at will, subleases and fixtures. Even exclusive possession for a term gives no tenancy in three cases. First, no intention to create legal relations, as in a family arrangement or an act of friendship or generosity.
+Hannah: And what's the second case?
+Will: Occupation referable to another legal relationship, above all the service occupier: an employee required to live there for the better performance of their duties. It also covers a purchaser let into possession before completion, a mortgagee in possession, and an object of charity.
+Hannah: And what's the third case?
+Will: No power in the grantor to grant a tenancy. Don't confuse that with a grantor who merely has no estate in the land: exclusive possession for a term can still give a tenancy binding the parties, but not third parties.
+Hannah: What about someone with permission, but no term?
+Will: That's a tenancy at will: no term, ending when either party wishes. A tenancy at sufferance is a tenant holding over after the lease ends without the landlord's consent or objection. Neither is a lease for a term.
+Hannah: How does a sublease work?
+Will: A tenant may grant a sublease for any shorter term, even one day shorter, becoming the subtenant's landlord while staying its own landlord's tenant. A purported sublease for the whole remaining term, or longer, is an assignment.
+Hannah: And can a tenant take its fixtures when it leaves?
+Will: It may remove the trade, ornamental and domestic fixtures it installed, making good any damage, at any time during the tenancy and while it stays in possession as tenant. Once it gives up possession at the end without removing them, they're the landlord's; landlord's fixtures, and items now part of the structure, can't be removed.
+Hannah (summing up): Exclusive possession for a term still isn't a tenancy without intention to create legal relations, where occupation is referable to another legal relationship, or without power to grant.
+Will: Yes: any one of those three defeats a tenancy, despite exclusive possession.
+## Recap
+Hannah: One last question, mixing two areas. Jo's employer requires her to live in a cottage for the better performance of her duties, and accepts her monthly rent. Does she have a periodic tenancy?
+Will (scenario pause): <think>
+Will: No tenancy: as a service occupier, her occupation is referable to her employment. An implied periodic tenancy from accepted rent is tempting, but a service occupier isn't a tenant.
+Hannah: Right: the job, not the rent, explains her occupation. Now, quick-fire: what's the summary for lease and licence?
+Will (quick-fire pause): <think>
+Will: A lease is proprietary and can bind third parties; a licence is personal and doesn't, unless a constructive trust or estoppel arises; substance decides which.
+Hannah: What's the summary for the requirements of a lease?
+Will (quick-fire pause): <think>
+Will: A lease's maximum term must be certain or ascertainable at the start; accepted rent paid by reference to a period may imply a periodic tenancy.
+Hannah: What's the summary for exclusive possession?
+Will (quick-fire pause): <think>
+Will: Exclusive possession means excluding everyone, even the landlord; limited reserved entry is fine, but services needing unrestricted access, with the owner in control, make a lodger.
+Hannah: What's the summary for multiple occupiers?
+Will (quick-fire pause): <think>
+Will: Several occupiers hold a joint tenancy only if together they have exclusive possession and the four unities; separate agreements at different times and rents, with changing occupiers, leave each a licensee.
+Hannah: What's the summary for the formalities?
+Will (quick-fire pause): <think>
+Will: No deed means void at law, unless it's 3 years or less, in possession, at the best rent without a premium; a valid written contract, if specifically enforceable, gives an equitable lease.
+Hannah: What's the summary for the factors that defeat a lease?
+Will (quick-fire pause): <think>
+Will: Exclusive possession for a term still isn't a tenancy without intention to create legal relations, where occupation is referable to another legal relationship, or without power to grant.
+Hannah: And in one sentence, what decides most of this workshop?
+Will: Substance decides: exclusive possession for a term whose maximum is certain or ascertainable makes a lease, unless an exception applies; without a deed or the short-lease exception it's void at law, though a valid, specifically enforceable written contract gives an equitable lease.

@@ -1,0 +1,337 @@
+---
+id: wae-ws02-rev-v1
+unit: u-bpp-WAE-02
+guide_hash: bf5245ad2f
+made: 2026-12-01T21:44:09+00:00
+kind: revision
+title: WAE WS02 · Revision · 24 min
+map:
+- 1975 Act claims: costs, domicile and who can apply
+- 1975 Act claims: time limit, late claims and the court
+- 1975 Act claims: net estate, the ground and the orders
+- Stage 1: the standard of provision
+- Stage 1: the section 3 factors and maintained persons
+- Stage 2: the award
+- Validity: age and testamentary capacity
+- Validity: knowledge and approval
+- Validity: undue influence, duress and fraud
+- Validity: formalities, attestation and gifts to witnesses
+- Drafting: opening clauses, revocation and executors
+- Drafting: gifts, legacies and residue
+- Drafting: codicils, the date a will speaks from, and ademption
+- Drafting: tax, costs, charges and construction
+- Drafting: survivorship and commorientes
+- Drafting: gifts to particular beneficiaries
+recap:
+- Domicile here and an applicant in a category; only remarriage, a new civil partnership or a barring order bars a former spouse.
+- Six months from the first grant, not the death; later only with the court's permission.
+- Provision is judged objectively, not by whether the deceased behaved unreasonably.
+- A spouse or civil partner, unless judicially separated with the separation continuing, gets what's reasonable whether or not needed for maintenance.
+- A maintained person needs the deceased's substantial contribution, in money or money's worth, to their reasonable needs immediately before death, not for full value under a commercial arrangement.
+- Facts are judged at the hearing, not at the death.
+- Capacity is presumed for a duly executed will, rational on its face, until the challenger raises a real doubt.
+- When someone who prepared the will takes a substantial benefit, or other suspicious circumstances arise, the propounder must positively prove knowledge and approval.
+- Undue influence is coercion, not persuasion, and the challenger must prove it, with no presumption.
+- Both witnesses together when the testator signs or acknowledges; then each signs or acknowledges in the testator's presence.
+- A final divorce treats the former spouse as dying on the order's date, unless the will shows otherwise.
+- Only a specific gift adeems; a general legacy is provided from the estate.
+- Property is read at death and people at the will's date, unless a contrary intention appears.
+- If the will is silent, residue bears the tax on UK specific gifts, and the specific beneficiary bears delivery costs.
+- With the order of deaths uncertain, the younger is presumed to survive, but for tax the property is taxed only in the elder's estate.
+- A gift to someone who dies first lapses, unless the will substitutes or section thirty-three saves it.
+summary: Eligible applicants challenge objectively unreasonable provision from a deceased domiciled here within six months of first grant unless permitted; wills need testators signing or acknowledging before two witnesses together, each witness then signing or acknowledging in the testator's presence.
+invented:
+- Harry
+- Wendy
+- Dee
+- Sam
+- eighteen months
+- Mo
+- Gus
+- Fay
+- eight months
+- Lena
+- Tom
+- Jo
+- nine months
+- Ann
+- Tim
+guide_only:
+- D1.2 (short absences in the two years)
+- P:WE-12.2-03 (who counts as a child)
+- P:WE-12.2-04 (child of the family)
+- P:WE-12.1-03 (limited grant ignored)
+- P:WE-12.1-04 (standing search; joint share order time limit)
+- P:WE-12.1-02 (factors for a late claim)
+- P:WE-12.3-03 (common factors)
+- P:WE-12.3-04 (spouse and cohabitant extra factors)
+- P:WE-12.3-05 (child and child of the family extra factors)
+- D18.4 (Banks v Goodfellow, not the Mental Capacity Act)
+- P:WE-2.1-07 (golden rule)
+- D19.0 (golden rule not law)
+- P:WE-2.5-01 (legal burden on the propounder)
+- P:WE-2.5-04 (incapacity presumed to continue)
+- P:WE-2.5-07 (caveat)
+- add:6 (caveat six months)
+- P:WE-2.2-03 (blind or illiterate testator, evidence)
+- P:WE-10.3-05 (affidavit evidence for the registry)
+- D21.11 (plight and condition)
+- P:WE-2.2-05 (mistake omitted from probate)
+- P:WE-2.3-04 (duress)
+- P:WE-2.3-06 (effect of undue influence, duress or fraud)
+- P:WE-2.4-02 (what counts as a signature)
+- P:WE-2.4-03 (signature intended to give effect)
+- D9.1 (later acknowledgment before both)
+- P:WE-2.4-06 (presence; video witnessing)
+- P:NEW-WE-A-B-01 (who can witness)
+- P:WE-2.4-11 (attestation clause and affidavit)
+- P:WE-2.5-02 (presumption of due execution)
+- P:WE-5.1.1-01 (ways of revoking)
+- P:WE-5.1.1-04 (foreign wills)
+- P:WE-5.1.1-05 (conditional revocation)
+- P:WE-3.1.1-01 (who can be executor)
+- D5.1 (minor executor)
+- add:11 (minor executor at eighteen)
+- add:10 (at most four executors)
+- P:WE-3.1.2-01 (choosing executors)
+- P:WE-3.1.2-02 (lay and professional executors)
+- P:WE-3.1.2-04 (substitute executors)
+- P:WE-5.2-01 (divorce, including overseas)
+- P:WE-5.2-02 (failed gift to former spouse)
+- P:WE-5.2-05 (testamentary guardian)
+- D6.0 (two trustees for a sale of land)
+- P:WE-3.1.1-06 (appointing a firm)
+- D6.1 (partners at the date of death)
+- P:WE-3.1.2-03 (charging)
+- P:WE-6.2-14 (uncertainty)
+- P:WE-7.1-09 (personal chattels)
+- D10.0 (a will cannot sever)
+- P:WE-8.1-03 (severance in lifetime)
+- P:WE-6.1-03 (pecuniary and demonstrative legacies)
+- P:WE-6.1-04 (residue and charged debts)
+- P:WE-7.1-12 (partial intestacy)
+- P:WE-4.2-01 (making a codicil)
+- P:WE-4.2-02 (codicil or new will)
+- P:WE-4.2-03 (codicil prevails)
+- P:WE-5.1.2-01 (revoking by codicil)
+- P:WE-5.1.2-02 (gift revoked by codicil)
+- P:WE-4.2-06 (proving codicils)
+- P:WE-6.2-03 (contract to sell)
+- D12.0 (exempt share of residue)
+- P:WE-6.1-07 (income, costs and interest on gifts)
+- add:12 (executor's year)
+- add:15 (spouse survives by 28 days on intestacy)
+- D14.0 (who counts as issue)
+- D14.1 (stepchildren)
+- P:WE-6.1-09 (class closing)
+- D14.2 (set sum to each member)
+- D15.0 (Saunders v Vautier)
+- D15.1 (substitution and failed contingency)
+- D16.0 (issue take in a class gift)
+- D16.2 (minor grandchild)
+- P:WE-6.2-11 (forfeiture)
+- add:16 (forfeiture three months)
+- P:WE-6.2-13 (closed charity)
+- D17.1 (home on trust and RNRB)
+- add:17 (discretionary trust two years)
+---
+## Map
+Will: The big question: who gets what after a death? Three areas: family provision, validity and drafting. First, a warm-up on intestacy.
+Hannah: Harry and Wendy separated without any court order, then Harry dies intestate. Does Wendy take as his spouse?
+Will (scenario pause): <think>
+Will: Yes, if she survives him by twenty-eight days: informal separation changes nothing. Only a final divorce, or a judicial separation order in force with the separation continuing, would shut her out.
+Hannah: Right: still married, and surviving him by twenty-eight days, she takes as his spouse.
+## Block 1: 1975 Act claims: costs, domicile and who can apply
+Will: Family provision claims first: who can apply? The deceased must have died domiciled in England and Wales, and the claim ends if the applicant dies before the order. Six categories, in two groups. Spouses: a spouse or civil partner, and a former one not in a new marriage or civil partnership. Family: a cohabitant, a child, a child of the family, and anyone the deceased maintained immediately before death.
+Hannah: What makes someone a cohabitant?
+Will: Living in the same household as a couple for the whole two years before death; short of that, they can claim as maintained. And a former spouse is barred only by a new marriage or civil partnership, or by a court order, made on or any time after the divorce, barring a claim.
+Hannah (summing up): Domicile here and an applicant in a category; only remarriage, a new civil partnership or a barring order bars a former spouse.
+Will: Yes: category first, then the bars.
+## Block 2: 1975 Act claims: time limit, late claims and the court
+Hannah: Before the time limit: Dee lived with Sam as a couple for the eighteen months before he died, and he paid her rent throughout. Can she claim?
+Will (scenario pause): <think>
+Will: Yes, as maintained, not as a cohabitant: she's short of the whole two years.
+Hannah: Right: she claims as maintained. So when must a claim be made?
+Will: Within six months of the first grant, not the death, and a claim can come before any grant. After that, the claimant needs the court's permission.
+Hannah (summing up): Six months from the first grant, not the death; later only with the court's permission.
+Will: Yes: the clock starts at the grant.
+## Block 3: 1975 Act claims: net estate, the ground and the orders
+Hannah: Before the net estate: Mo died in March, the grant issued in May, and his son claims in October. In time, or late?
+Will (calculation pause): <think>
+Will: In time: the limit runs from May, not March. The trap is counting from the death.
+Hannah: Yes: count from the grant. Now, what can the court use, and what must the applicant show?
+Will: The net estate is what passes by will or intestacy after debts, expenses and tax, plus nominated property and any donatio mortis causa. A joint tenant's severable share needs a court order, under the general time limit, and a life policy in trust or a discretionary pension benefit doesn't count. The ground is objective: does the will or intestacy make reasonable financial provision? Not: did the deceased act unreasonably?
+Hannah (summing up): Provision is judged objectively, not by whether the deceased behaved unreasonably.
+Will: Yes: the outcome, not the conduct.
+## Block 4: Stage 1: the standard of provision
+Hannah: Before the standard of provision: can the court use Gus's share of a house he held with his brother as joint tenants?
+Will (scenario pause): <think>
+Will: Yes, but only by court order. The trap is thinking survivorship puts it out of reach.
+Hannah: Right: a joint share needs an order. Now, what can a spouse expect, compared with others?
+Will: A spouse or civil partner gets what's reasonable whether or not it's needed for maintenance, unless judicially separated with the separation continuing. Everyone else, cohabitants included, gets maintenance only: everyday living costs, which can include housing.
+Hannah: Can a former spouse ever get the higher standard?
+Will: Possibly, if death comes within twelve months of a final divorce, nullity or judicial separation order. There must also have been no application for financial provision, or one still undetermined at the death. The court may then apply the spouse standard, if just. For judicial separation, the order must still be in force and the separation continuing.
+Hannah (summing up): A spouse or civil partner, unless judicially separated with the separation continuing, gets what's reasonable whether or not needed for maintenance.
+Will: Yes: others get maintenance only, unless the court applies the twelve-month exception after a final order of divorce, nullity or judicial separation.
+## Block 5: Stage 1: the section 3 factors and maintained persons
+Hannah: Before the factors: Fay's husband died eight months after their final divorce, with her financial application pending, and she hasn't remarried. Which standard can apply?
+Will (scenario pause): <think>
+Will: The spouse standard, at the court's discretion: death within twelve months, application undetermined. The trap is assuming an ex gets maintenance only.
+Hannah: Yes: inside the year, with an open application. Now, who counts as a maintained person?
+Will: Someone whose reasonable needs the deceased substantially contributed to, in money or money's worth, immediately before death, other than for full value under a commercial arrangement. So a paid carer doesn't count, but giving something in return is no bar.
+Hannah (summing up): A maintained person needs the deceased's substantial contribution, in money or money's worth, to their reasonable needs immediately before death, not for full value under a commercial arrangement.
+Will: Yes: support in money or money's worth counts, but a full-value commercial bargain isn't maintenance.
+## Block 6: Stage 2: the award
+Hannah: Before the award: until he died, Lena's neighbour paid her rent, and she did his shopping in return. Can she claim as maintained?
+Will (scenario pause): <think>
+Will: Yes: rent is a substantial contribution, and shopping isn't a full-value commercial bargain, so the exchange doesn't bar her.
+Hannah: Right: only a full-value commercial bargain does. Now, which facts count, and can the court reach gifts?
+Will: Facts are taken at the hearing, not the death. The deceased's reasons and wishes are relevant but not decisive, and orders include periodical payments, lump sums, and property transfers and settlements. And a donee can be made to fund an award for a gift within six years before death, for less than full value, intended to defeat a claim.
+Hannah (summing up): Facts are judged at the hearing, not at the death.
+Will: Yes: so later changes count.
+## Block 7: Validity: age and testamentary capacity
+Hannah: Before validity and capacity: a widow wins two hundred thousand pounds after the death but before the hearing. Does the court count it?
+Will (scenario pause): <think>
+Will: Yes: it's part of her resources at the hearing. The trap is fixing facts at the death.
+Hannah: Yes: later windfalls count. Now, who can make a will?
+Will: Anyone eighteen or over, unless it's a privileged will: a soldier in actual military service or a sailor at sea, at any age. Capacity is the Banks v Goodfellow test, in four parts. Understanding what a will is and does, and the extent of their property. Appreciating the claims they ought to give effect to. And no disorder of the mind poisoning their affections, perverting their sense of right, or preventing their natural faculties working.
+Hannah: When must the testator have capacity?
+Will: At execution, so a lucid interval will do. Under Parker v Felgate, capacity when giving instructions is enough, if the will follows them and at execution they understood they were signing a will made on their instructions.
+Hannah (summing up): Capacity is presumed for a duly executed will, rational on its face, until the challenger raises a real doubt.
+Will: Yes: then the propounder must prove it.
+## Block 8: Validity: knowledge and approval
+Hannah: Before knowledge and approval: Tom, eighty-eight, needs help paying bills and thinks his neighbours spy on him. His will splits everything between his children. Is it valid?
+Will (scenario pause): <think>
+Will: Yes: the delusion doesn't touch the gifts, and needing help isn't the test. The trap is the Mental Capacity Act.
+Hannah: Right: a delusion matters only when it shapes the gifts. Now, what does knowledge and approval mean?
+Will: At execution, the testator must know and approve the will's contents. Capacity plus due execution raises a rebuttable presumption that they did. Suspicious circumstances displace it: someone who prepared the will, or was instrumental in preparing it, taking a substantial benefit; or a blind or illiterate testator. The propounder must then prove it positively.
+Hannah: How strong must that proof be?
+Will: The more suspicious the circumstances, the stronger the proof needed.
+Hannah: And what about a mistake in the wording?
+Will: The probate court can't add words. But the court can rectify a will that fails to carry out the testator's intentions because of a clerical error or a failure to understand their instructions. Apply within six months of the first grant, later only with permission.
+Hannah (summing up): When someone who prepared the will takes a substantial benefit, or other suspicious circumstances arise, the propounder must positively prove knowledge and approval.
+Will: Yes: a drafter's substantial benefit, or other suspicion, moves the burden.
+## Block 9: Validity: undue influence, duress and fraud
+Hannah: Before undue influence: a typing error put the wrong name in Jo's will, and the grant issued nine months ago. Can the family still rectify?
+Will (scenario pause): <think>
+Will: Only with the court's permission, as six months from the first grant have passed. The trap is thinking a late claim is barred outright.
+Hannah: Yes: late means permission. Now, when is a will forced on someone?
+Will: Undue influence means coercion that overpowers the testator's wishes; persuasion, advice, appeals to affection, opportunity or suspicion aren't enough. Unlike lifetime gifts, there's no presumption, even with trust and confidence. Whoever alleges it must prove it on the balance of probabilities, with circumstances inconsistent with any other explanation, and an unfounded plea risks costs.
+Hannah (summing up): Undue influence is coercion, not persuasion, and the challenger must prove it, with no presumption.
+Will: Yes: coercion, proved, never presumed.
+## Block 10: Validity: formalities, attestation and gifts to witnesses
+Hannah: Before formalities, a mixed question: Ann's carer typed her will, leaving herself the residue, and Ann's son can prove only opportunity. What's the likely outcome?
+Will (scenario pause): <think>
+Will: Undue influence fails, since opportunity isn't coercion, but the carer must prove knowledge and approval. The trap is relying only on undue influence.
+Hannah: Right: switch to knowledge and approval. Now, how must a will be signed and witnessed?
+Will: In writing, signed by the testator, or by another in their presence and by their direction. The testator signs, or acknowledges the signature, before two or more witnesses present at the same time. Then each witness signs, or acknowledges, in the testator's presence, though not necessarily in the other's.
+Hannah: Can a witness benefit under the will?
+Will: No: a gift to a witness, or to their spouse or civil partner at the time of execution, is void, though the will stands and they can still be executor. It's saved if the will is duly executed without them, say with two other independent witnesses. A witness's unmarried partner isn't caught.
+Hannah (summing up): Both witnesses together when the testator signs or acknowledges; then each signs or acknowledges in the testator's presence.
+Will: Yes: together for the testator's signature, then each in the testator's presence, together or not.
+## Block 11: Drafting: opening clauses, revocation and executors
+Hannah: Before drafting: T's will is witnessed only by X, the cohabitant of beneficiary P, and Y, the husband of beneficiary Z. Which gifts fail?
+Will (scenario pause): <think>
+Will: Only Z's: the rule catches a witness's spouse, not a cohabitant, and the will stays valid. The trap is failing both.
+Hannah: Yes: spouses and civil partners are caught, unmarried partners aren't. Now, which earlier wills does a new will revoke?
+Will: A revocation clause revokes all earlier wills, but only if the new will is valid; without one, a later will revokes only so far as it's inconsistent. Divorce doesn't revoke a will. But unless it shows a contrary intention, after a final order the former spouse is treated as having died on its date. Gifts to them fail, and any substitute gift takes effect. Their appointment as executor or trustee fails, and so does any power of appointment given to them. Separation without a final order has no effect.
+Hannah (summing up): A final divorce treats the former spouse as dying on the order's date, unless the will shows otherwise.
+Will: Yes: the will survives, but the ex drops out.
+## Block 12: Drafting: gifts, legacies and residue
+Hannah: Before gifts and legacies: Tim's will appoints his wife and his sixteen-year-old son. They divorce, with a final order, then Tim dies. What grant issues?
+Will (scenario pause): <think>
+Will: Administration with the will annexed, not probate: the ex-wife is treated as dead, and the son can't take a grant until eighteen.
+Hannah: Right: no executor can act. Now, what kinds of gift are there?
+Will: A specific gift is a particular item, like "my gold watch", and only a specific gift can adeem. A general gift, like "a car", is provided out of the estate, bought if need be, so it never adeems.
+Hannah (summing up): Only a specific gift adeems; a general legacy is provided from the estate.
+Will: Yes: classify the gift first.
+## Block 13: Drafting: codicils, the date a will speaks from, and ademption
+Hannah: Before codicils and ademption: T's will leaves "a gold watch" to a friend, but T owned no watch at death. What does the friend get?
+Will (scenario pause): <think>
+Will: A watch the personal representatives buy: "a" watch is a general legacy, so it can't adeem. The trap is calling it adeemed.
+Hannah: Yes: a general gift doesn't adeem. Now, from what date does a will speak?
+Will: For property, from death, so "my car" or "all my shares" catches what's owned at death; "my" alone isn't a contrary intention, but "the car I now own" ties it to the will's date. For people, "my wife" means the wife at the will's date. A specific gift adeems if the item isn't in the estate at death, and the beneficiary gets neither the proceeds nor a replacement, unless the will gives a substitute. The exception: property disposed of under the Court of Protection's powers, where the beneficiary takes what represents it.
+Hannah: How can a codicil change that date?
+Will: A codicil confirming the will republishes it, so the will speaks as if made at the codicil's date, subject to contrary intention. That can change what "the car I now own" means, validate earlier unattested alterations, and save a gift to someone who witnessed the will but not the codicil.
+Hannah (summing up): Property is read at death and people at the will's date, unless a contrary intention appears.
+Will: Yes: and a confirming codicil can move that date.
+## Block 14: Drafting: tax, costs, charges and construction
+Hannah: Before tax and costs: when T's will left B "the car I now own", she had a Ford. She swaps it for a Toyota, then makes a codicil confirming the will. What does B get?
+Will (scenario pause): <think>
+Will: The Toyota: the codicil republished the will, so "now" means the codicil's date. The trap is ademption.
+Hannah: Right: the codicil moved the date. Now, who bears tax and costs on a gift?
+Will: With the will silent, specific gifts of UK property and pecuniary legacies pass free of inheritance tax, and residue pays it as a testamentary expense. But the specific beneficiary bears the costs of transferring and delivering the gift.
+Hannah (summing up): If the will is silent, residue bears the tax on UK specific gifts, and the specific beneficiary bears delivery costs.
+Will: Yes: tax to residue, costs to the gift.
+## Block 15: Drafting: survivorship and commorientes
+Hannah: Before survivorship: T leaves her car, kept at her home in England, to her nephew and residue to her son, saying nothing on tax or costs. Who bears the car's tax, and its delivery?
+Will (scenario pause): <think>
+Will: Residue bears the tax; the nephew pays for delivery. The trap is putting both on the nephew.
+Hannah: Right: tax from residue, costs from the gift. Now, what if testator and beneficiary die close together?
+Will: With no survivorship clause, surviving for any time is enough. Where nobody knows who died first, the younger is treated as surviving the elder for succession, so the gift passes through the younger's estate. But for inheritance tax the deaths are simultaneous, so it's taxed only in the elder's estate.
+Hannah: What does a survivorship clause change?
+Will: The usual clause is twenty-eight or thirty days. A beneficiary who dies within it is treated as dying first, and the gift goes to any substitute, else residue, else intestacy, never to their estate. A clause of up to six months is taxed as passing straight to the ultimate taker.
+Hannah (summing up): With the order of deaths uncertain, the younger is presumed to survive, but for tax the property is taxed only in the elder's estate.
+Will: Yes: the younger inherits, and tax bites once.
+## Block 16: Drafting: gifts to particular beneficiaries
+Hannah: Before gifts to particular beneficiaries: H is seventy and W is sixty-five. They die together, order unknown, and H's will leaves everything to W, with no survivorship clause. Where does it go?
+Will (scenario pause): <think>
+Will: Into W's estate: H, the elder, is presumed to die first. The trap is sending it back to H's family.
+Hannah: Right: the younger is presumed to survive. Now, what if a beneficiary dies before the testator?
+Will: The gift lapses: a non-residuary gift falls into residue, and a share of residue passes on partial intestacy, unless the will provides a substitute. But section thirty-three saves a gift to the testator's child or remoter descendant who leaves issue living at the testator's death: it passes to that issue in equal shares per stirpes, unless the will shows a contrary intention. Gifts to nephews, siblings or a spouse aren't saved.
+Hannah (summing up): A gift to someone who dies first lapses, unless the will substitutes or section thirty-three saves it.
+Will: Yes: lapse by default, but a predeceasing descendant's issue take the gift.
+## Recap
+Hannah: Last question, on particular beneficiaries: T leaves forty thousand pounds "to G if she reaches twenty-one", and G, nineteen, demands it now. Can she have it?
+Will (scenario pause): <think>
+Will: No: her gift is contingent until twenty-one, so being an adult isn't enough.
+Hannah: Right: contingent means she waits. Now the quick-fire round. What's the summary for who can bring a family provision claim?
+Will (quick-fire pause): <think>
+Will: Domicile here and an applicant in a category; only remarriage, a new civil partnership or a barring order bars a former spouse.
+Hannah: What's the summary for the time limit on those claims?
+Will (quick-fire pause): <think>
+Will: Six months from the first grant, not the death; later only with the court's permission.
+Hannah: What's the summary for the ground for a claim?
+Will (quick-fire pause): <think>
+Will: Provision is judged objectively, not by whether the deceased behaved unreasonably.
+Hannah: What's the summary for the standard of provision?
+Will (quick-fire pause): <think>
+Will: A spouse or civil partner, unless judicially separated with the separation continuing, gets what's reasonable whether or not needed for maintenance.
+Hannah: What's the summary for maintained persons?
+Will (quick-fire pause): <think>
+Will: A maintained person needs the deceased's substantial contribution, in money or money's worth, to their reasonable needs immediately before death, not for full value under a commercial arrangement.
+Hannah: What's the summary for the court's award?
+Will (quick-fire pause): <think>
+Will: Facts are judged at the hearing, not at the death.
+Hannah: What's the summary for age and capacity?
+Will (quick-fire pause): <think>
+Will: Capacity is presumed for a duly executed will, rational on its face, until the challenger raises a real doubt.
+Hannah: What's the summary for knowledge and approval?
+Will (quick-fire pause): <think>
+Will: When someone who prepared the will takes a substantial benefit, or other suspicious circumstances arise, the propounder must positively prove knowledge and approval.
+Hannah: What's the summary for undue influence?
+Will (quick-fire pause): <think>
+Will: Undue influence is coercion, not persuasion, and the challenger must prove it, with no presumption.
+Hannah: What's the summary for signing and witnessing?
+Will (quick-fire pause): <think>
+Will: Both witnesses together when the testator signs or acknowledges; then each signs or acknowledges in the testator's presence.
+Hannah: What's the summary for revocation and divorce?
+Will (quick-fire pause): <think>
+Will: A final divorce treats the former spouse as dying on the order's date, unless the will shows otherwise.
+Hannah: What's the summary for the kinds of gift?
+Will (quick-fire pause): <think>
+Will: Only a specific gift adeems; a general legacy is provided from the estate.
+Hannah: What's the summary for the date a will speaks from?
+Will (quick-fire pause): <think>
+Will: Property is read at death and people at the will's date, unless a contrary intention appears.
+Hannah: What's the summary for who bears tax and costs?
+Will (quick-fire pause): <think>
+Will: If the will is silent, residue bears the tax on UK specific gifts, and the specific beneficiary bears delivery costs.
+Hannah: What's the summary for deaths close together?
+Will (quick-fire pause): <think>
+Will: With the order of deaths uncertain, the younger is presumed to survive, but for tax the property is taxed only in the elder's estate.
+Hannah: What's the summary for gifts to particular beneficiaries?
+Will (quick-fire pause): <think>
+Will: A gift to someone who dies first lapses, unless the will substitutes or section thirty-three saves it.
+Hannah: And in one sentence, what decides most of this workshop's questions?
+Will: Eligible applicants challenge objectively unreasonable provision from a deceased domiciled here within six months of first grant unless permitted; wills need testators signing or acknowledging before two witnesses together, each witness then signing or acknowledging in the testator's presence.
