@@ -1,0 +1,99 @@
+---
+id: sap-ws05-rev-v1
+unit: u-bpp-SAP-05
+guide_hash: 813e8fdbe7
+made: 2026-12-01T12:45:23+00:00
+kind: revision
+title: SAP WS05 · Revision · 10 min
+map:
+- Deposits: stakeholder or agent
+- Mortgage advances and redeeming the seller's mortgage
+- Private loans between clients
+- Reconciliation adjustments
+recap:
+- A deposit held as stakeholder sits on a separate stakeholder ledger until completion, then moves to the seller's ledger by journal transfer, with no cash book entry.
+- Before completion, a mortgage advance is client money held for the lender, and redeeming the seller's mortgage is a proper payment.
+- Loans between clients skip the cash book but are treated like withdrawals from the payer, needing a proper purpose or their instructions, and enough held for them.
+- In a reconciliation, uncleared lodgements are added to the bank statement balance, and unpresented payments are deducted.
+summary: Money into or out of client account goes through the cash book, but money only moving between ledgers, like a stakeholder deposit on completion or a loan between clients, has no cash book entry.
+invented:
+- Amy
+- Ben
+- Cal
+- Dee
+- Ella
+guide_only: []
+---
+
+## Map
+Will: This is accounts in property transactions, and the big question is whose money each sum is, and which entries record it as a sale or purchase goes through. Four areas: deposits held as stakeholder or agent; mortgage advances and redeeming the seller's mortgage; private loans between clients; and reconciliation adjustments.
+
+## Block 1: Deposits: stakeholder or agent
+Hannah: Let's start with deposits held as stakeholder or agent: which ledger records the deposit, and what happens to it on completion?
+Will: The method is to ask whether client money is coming in or going out, then whose ledger takes it. When client money comes in, debit the cash book and credit the client's ledger, both in the client columns.
+Hannah: And what happens when client money goes out?
+Will: It's the mirror image: debit the client's ledger and credit the cash book, client columns again.
+Hannah: So how does a deposit paid on exchange fit into that?
+Will: A deposit the seller's solicitor receives on exchange is client money, so it must go into client account. That's true whether the solicitor holds it as stakeholder for both parties until completion or as agent for the seller.
+Hannah: And which ledger takes it when it's held as stakeholder?
+Will: Two steps. On receipt, debit the cash book, client column, and credit a separate stakeholder ledger. Then, on completion, a journal transfer moves it to the seller's ledger: debit the stakeholder ledger and credit the seller's ledger, client columns, with no cash book entry. In one line: in through the cash book to the stakeholder ledger, then across by journal to the seller's.
+Hannah: What changes when the seller's solicitor holds it as agent for the seller instead?
+Will: Then it's client money received for the seller, so the cash book is debited and the seller's ledger credited straight away, client columns. The deciding question, then, is how the seller's solicitor holds the deposit: as stakeholder, or as agent for the seller.
+Hannah (summing up): A deposit held as stakeholder sits on a separate stakeholder ledger until completion, then moves to the seller's ledger by journal transfer, with no cash book entry.
+Will: Yes: the stakeholder ledger in between, and a journal at completion that never touches the cash book, are what set it apart from an agent's deposit.
+
+## Block 2: Mortgage advances and redeeming the seller's mortgage
+Hannah: Before mortgage advances and redeeming the seller's mortgage, a question on deposits: on exchange, Amy's solicitor receives the deposit as agent for Amy, the seller; which ledger is credited?
+Will (scenario pause): <think>
+Will: Amy's own ledger, client column, with the cash book debited, because a deposit held as agent for the seller is client money received for the seller. The tempting answer is a separate stakeholder ledger, but that's only for a deposit held as stakeholder, for both parties until completion.
+Hannah: Right: held as agent, the deposit goes straight onto Amy's ledger, and only a stakeholder deposit waits on a ledger of its own.
+Will: Now, mortgage advances and redeeming the seller's mortgage: whose money is an advance before completion, and may client money pay off the seller's mortgage? Take the advance first. A mortgage advance received from the lender before completion goes into client account, because it's client money, held for the lender until completion.
+Hannah: Now, the firm's own bill: how does a delivered bill get paid?
+Will: It depends where the money comes from. If the client pays a delivered bill direct, debit the cash book and credit the client's ledger, both in the business columns. If it's paid from money held for the client, it's a transfer from client to business account, four entries, made after the bill is given.
+Hannah: So back to the seller's mortgage: is paying it off a proper use of client money?
+Will: It is. If a payment is part of the legal transaction on which the firm is delivering regulated services, it's a proper payment, and redeeming the seller's mortgage is one. So are other payments, including stamp duty land tax, Land Registry fees and the deposit.
+Hannah (summing up): Before completion, a mortgage advance is client money held for the lender, and redeeming the seller's mortgage is a proper payment.
+Will: Right: until completion the advance sits in client account for the lender, and paying off the seller's mortgage is a proper use of client money.
+
+## Block 3: Private loans between clients
+Hannah: Before private loans between clients, a question on mortgage money: Ben's lender sends his mortgage advance to the firm before completion; whose money is it, and where must it go?
+Will (scenario pause): <think>
+Will: It's client money, held for the lender until completion, so it goes into client account. The tempting answer is Ben, because he's the borrower, but completion hasn't happened yet.
+Hannah: That's it: before completion the advance belongs in client account, held for the lender rather than for Ben.
+Will: Now, private loans between clients: how is a loan between clients recorded, and what does the transfer need? Start with the entries. No money leaves the client bank account, so there are no cash book entries. You debit the paying client's ledger and credit the receiving client's ledger, both in the client columns.
+Hannah: And with no money leaving the bank, why would the transfer need anything at all?
+Will: Because it's treated like a withdrawal from the paying client. So it needs a proper purpose or that client's instructions. And enough must be held for the paying client.
+Hannah (summing up): Loans between clients skip the cash book but are treated like withdrawals from the payer, needing a proper purpose or their instructions, and enough held for them.
+Will: Yes: nothing leaves client account, but for the paying client it counts like a withdrawal.
+
+## Block 4: Reconciliation adjustments
+Hannah: Before reconciliation adjustments, a question on loans between clients: Cal tells the firm to lend Dee money from his funds, but the firm holds less for Cal than the loan; can the transfer go ahead?
+Will (scenario pause): <think>
+Will: It can't: a transfer between clients is treated like a withdrawal from Cal, so enough must be held for him. The tempting answer is yes, since no money leaves client account, but that only means there are no cash book entries.
+Hannah: Spot on: Cal's say-so isn't sufficient by itself, and the firm must also hold enough for him.
+Will: Now, reconciliation adjustments: what goes on the bank statement balance, and what comes off it? Uncleared lodgements, receipts recorded but not yet on the statement, are added to it.
+Hannah: And what gets deducted from the statement balance?
+Will: Unpresented payments are deducted: those are payments recorded but not yet cleared.
+Hannah (summing up): In a reconciliation, uncleared lodgements are added to the bank statement balance, and unpresented payments are deducted.
+Will: Right: receipts the bank hasn't shown yet go on top, and payments it hasn't cleared come off.
+
+## Recap
+Hannah: Before the quick-fire round, a question on reconciliation adjustments: the firm's payment redeeming Ella's mortgage on her sale is in the cash book but hasn't cleared; is it added to the bank statement balance or deducted?
+Will (scenario pause): <think>
+Will: Deducted: a payment recorded but not yet cleared is an unpresented payment, and those come off the statement balance. The tempting answer is to add it, mixing it up with uncleared lodgements, but those are receipts not yet on the statement.
+Hannah: Yes: a payment still waiting to clear comes off, while money received but not yet showing goes on.
+Will: Now the quick-fire round: the summary for each area, in order.
+Hannah: What's the summary for deposits held as stakeholder or agent?
+Will (quick-fire pause): <think>
+Will: A deposit held as stakeholder sits on a separate stakeholder ledger until completion, then moves to the seller's ledger by journal transfer, with no cash book entry.
+Hannah: What's the summary for mortgage advances and redeeming the seller's mortgage?
+Will (quick-fire pause): <think>
+Will: Before completion, a mortgage advance is client money held for the lender, and redeeming the seller's mortgage is a proper payment.
+Hannah: What's the summary for private loans between clients?
+Will (quick-fire pause): <think>
+Will: Loans between clients skip the cash book but are treated like withdrawals from the payer, needing a proper purpose or their instructions, and enough held for them.
+Hannah: What's the summary for reconciliation adjustments?
+Will (quick-fire pause): <think>
+Will: In a reconciliation, uncleared lodgements are added to the bank statement balance, and unpresented payments are deducted.
+Hannah: And what's the whole workshop in one sentence: what decides most of its questions?
+Will: Money into or out of client account goes through the cash book, but money only moving between ledgers, like a stakeholder deposit on completion or a loan between clients, has no cash book entry.

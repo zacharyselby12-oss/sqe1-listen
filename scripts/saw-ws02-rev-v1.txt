@@ -1,0 +1,159 @@
+---
+id: saw-ws02-rev-v1
+unit: u-bpp-SAW-02
+guide_hash: 97aa8549d5
+made: 2026-12-01T12:45:23+00:00
+kind: revision
+title: SAW WS02 · Revision · 18 min
+map:
+- Double-entry book-keeping: records, ledgers and balances
+- Bills: the entries, payment and the record of bills
+- Five-weekly statements and client account reconciliation
+- Basic entries: receipts and payments of client and business money; petty cash
+- Transfers between client and business account: costs, mixed payments and breaches
+- Transfers between clients
+recap:
+- Every transaction is entered twice; a debit balance on a client's business column is money owed to the firm, but on the client column it's a breach.
+- A bill debits the client's business column; money held pays it only by a transfer after the bill or other written notification, for the specific sum it identifies, covered by what's held for that client.
+- At least every five weeks, each client account is reconciled, and the adjusted bank balance must agree with the client cash book and the client ledger total.
+- Whose money decides the column; money in debits the cash book and credits the ledger, money out the reverse; without enough held for that client, pay from business account.
+- Costs move only after a bill or written notification; a mixed payment's business part, promptly; a breach, promptly on discovery; but a shortfall or withheld client money, immediately.
+- An inter-client transfer is just two ledger entries; like a withdrawal, it needs a proper purpose, the paying client's instructions or the SRA's prior written authorisation, and enough held for that client.
+summary: Most questions turn on two things, whose money it is and whether enough is held for that client, which decide the column, whether money may move and how fast a breach is put right.
+invented:
+- Priya
+- Owen
+- Mrs Khan
+- Dev
+- Lena
+- Mr Ford
+guide_only: []
+---
+## Map
+Will: Today's big question: how does a firm record client and business money, and when may money move between accounts? Six areas: double entry and balances; bills; statements and reconciliation; basic receipts and payments; transfers between client and business account; and transfers between clients.
+Hannah: First, a warm-up from the Accounts Rules: after the firm delivers its bill, the client pays the fees and disbursements on it, some still unpaid. Is that client money or business money?
+Will (scenario pause): <think>
+Will: Business money, whether or not those disbursements have yet been paid. The tempting answer is client money, but that's only so for fees and unpaid disbursements received before the bill.
+Hannah: Yes: once the bill is delivered, the whole payment is business money; only fees and unpaid disbursements received before it are client money.
+## Block 1: Double-entry book-keeping: records, ledgers and balances
+Will: Now, double entry: what records must the firm keep, and how is every transaction entered? The firm must keep accurate, contemporaneous and chronological records. Those are client ledgers by client name and matter, recording all client money receipts and payments on the client side; a list of all client ledger balances with a running total; and a cash book with a running total of all client account transactions.
+Hannah: And how does each transaction go into those records?
+Will: Twice: a debit in one account and a matching credit in another. Client money and business money sit in separate columns, in both the cash book and each client ledger.
+Hannah: Reading the balances is where questions turn, so what does each one mean?
+Will: In the cash book, a debit is money in and a credit is money out. On a client ledger, a credit balance on the client column is money held for the client, and a debit balance on the business column is money the client owes the firm.
+Hannah: And can the client column ever show a debit balance?
+Will: Never. It would mean other clients' money has been used, which is a breach. So the trap is which column shows the debit: on the business column the client owes the firm; on the client column it's a breach.
+Hannah (summing up): Every transaction is entered twice; a debit balance on a client's business column is money owed to the firm, but on the client column it's a breach.
+Will: Yes: business column in debit is a debt to the firm, and client column in debit is a breach.
+## Block 2: Bills: the entries, payment and the record of bills
+Hannah: Before bills, a question on balances: Priya's ledger shows a debit balance on the client column after the firm paid her surveyor. What does that tell you?
+Will (scenario pause): <think>
+Will: A breach: other clients' money paid for Priya. The tempting answer is that Priya owes the firm, but that's a business column debit.
+Hannah: Right, the client column in debit means other clients' money was used, so it's a breach.
+Will: Now, bills: which entries record a bill, and what record must the firm keep? On delivering a bill, debit the client's ledger business column with the profit costs and with the VAT. The second entries credit the profit costs ledger with the costs and the HMRC ledger with the VAT.
+Hannah: Does the firm need to keep any record of the bills it sends?
+Will: Yes: a readily accessible central record or file of all bills and other written notifications of costs it gives or sends.
+Hannah: So how is payment of a delivered bill recorded?
+Will: That turns on who pays. If the client pays direct, debit the cash book business column and credit the client ledger business column. If it's paid from money held for the client, the firm transfers the sum from client to business account, which takes four entries.
+Hannah: And when can that transfer be made?
+Will: Only after the bill or other written notification of the costs has been given, and only for the specific sum it identifies. That sum must be covered by the amount held for that client. And don't confuse the two: delivering a bill records a debt, with no cash book entry, while a direct payment is money received, so it goes through the cash book.
+Hannah (summing up): A bill debits the client's business column; money held pays it only by a transfer after the bill or other written notification, for the specific sum it identifies, covered by what's held for that client.
+Will: That's it: the bill creates the debt, and money held pays it only by a transfer after the bill or other written notification.
+## Block 3: Five-weekly statements and client account reconciliation
+Hannah: Before reconciliation, a question on bills: the firm holds plenty for Owen and wants its costs from it, but hasn't sent a bill or any written notification. Can it transfer the money now?
+Will (scenario pause): <think>
+Will: No. The transfer may be made only after the bill or written notification has been given. The tempting answer is yes because enough is held for Owen, but the bill must come first.
+Hannah: Good: holding enough isn't enough without the bill or written notification.
+Will: Now, statements and reconciliation: what checks must the firm make, and how often? Statements first. The firm must obtain them at least every five weeks, from its banks or building societies, for all client accounts and all business accounts.
+Hannah: And what does reconciling a client account involve?
+Will: Each client account must be reconciled at least every five weeks. Three balances must agree: the bank statement balance, adjusted; the client cash book balance; and the total of the client ledger client balances.
+Hannah: Who signs off a reconciliation, and what if it shows a difference?
+Will: The COFA or a manager signs off each one, and any differences must be promptly investigated and resolved.
+Hannah (summing up): At least every five weeks, each client account is reconciled, and the adjusted bank balance must agree with the client cash book and the client ledger total.
+Will: Correct: at least every five weeks, and all three balances must agree.
+## Block 4: Basic entries: receipts and payments of client and business money; petty cash
+Hannah: Before the basic entries, a question on reconciliation: the adjusted bank balance and the client cash book agree, but the client ledger total is lower. Is the reconciliation done?
+Will (scenario pause): <think>
+Will: No. All three must agree, and the difference must be promptly investigated and resolved. The tempting answer is that two matching is enough, but it isn't.
+Hannah: Yes: two out of three isn't a reconciliation, and the gap must be resolved.
+Will: Now, the basic entries: which entries record money received or paid out for a client? Ask whose money it is, which decides the column, then whether it's coming in or going out. On receipt of client money, debit the cash book client column and credit the client's ledger client column.
+Hannah: And when client money is paid out?
+Will: The reverse: debit the client's ledger client column and credit the cash book client column.
+Hannah: What about business money received for a client, like a client paying a delivered bill direct?
+Will: Debit the cash book business column and credit the client's ledger business column.
+Hannah: And a payment from business account on a client's behalf?
+Will: Say a disbursement when no or not enough client money is held: debit the client's ledger business column and credit the cash book business column.
+Hannah: The deciding question is a withdrawal when there may not be enough held. How does that work?
+Will: A withdrawal from client account debits the client's ledger client column and credits the cash book client column. But where there's not enough client money, pay from business account instead, with the business column entries. So a purchase price paid from enough held for the buyer uses the client columns, but a search fee paid before any money on account arrives comes from business account, or business money is first transferred in. What decides it is whether sufficient funds are held for that specific client or third party.
+Hannah: And how is petty cash recorded?
+Will: Petty cash is the firm's own money, drawn from business account. So a client expense paid from it, like a taxi fare, debits the client's ledger business column and credits the petty cash book.
+Hannah: And topping it up, or the client paying it back?
+Will: Topping up debits the petty cash book and credits the cash book business column. The client's repayment is business money paid into business account, so the cash book business column is debited and the client's business column credited.
+Hannah (summing up): Whose money decides the column; money in debits the cash book and credits the ledger, money out the reverse; without enough held for that client, pay from business account.
+Will: Yes: the owner picks the column, and a shortage sends the payment to business account.
+## Block 5: Transfers between client and business account: costs, mixed payments and breaches
+Hannah: Before transfers, a question on basic entries: the firm pays a court fee for Mrs Khan, but holds nothing for her yet. Which columns are used?
+Will (scenario pause): <think>
+Will: The business columns: with nothing held, the firm pays from business account, unless it first transfers business money in. The tempting answer is the client columns with no transfer in, but that would use other clients' money, a breach.
+Hannah: Spot on: with nothing held for Mrs Khan, the fee comes from business account, or business money must go in first.
+Will: Now, transfers between client and business account: when does money move? There are three reasons: costs, a mixed payment or a breach. Before taking client money for its own costs, the firm must give the client, or the paying party, a bill of costs or other written notification of the costs.
+Hannah: And does it matter how much is held for that client?
+Will: It does. Client money may be withdrawn for a client only if sufficient funds are held for that specific client or third party. Otherwise the payment must come from business account, or business money must first be transferred in.
+Hannah: So what are the entries for taking costs from client money?
+Will: Once the bill or written notification has been given, and if enough is held for that client, take the client side out: debit the client ledger client column, credit the cash book client column. Then bring the business side in: debit the cash book business column, credit the client ledger business column.
+Hannah: What's a mixed payment, and how is it handled?
+Will: It's part client money and part business money, and it must be allocated promptly to the correct account. In practice the whole sum goes into client account, entered in the client columns, and the business element is transferred out promptly with those same four transfer entries.
+Hannah: Is there another way to deal with a mixed payment?
+Will: Yes: the bank may be instructed to split it, so the client part goes through the client columns and the business part through the business columns, each as money in.
+Hannah: What about moving money the other way, from business to client account?
+Will: Credit the cash book business column and debit the client ledger business column. Then debit the cash book client column and credit the client ledger client column.
+Hannah: Now breaches. How fast must they be put right?
+Will: Any breach of the Accounts Rules must be corrected promptly on discovery. But money improperly withheld from or withdrawn from client account must be immediately paid in or replaced.
+Hannah: And who pays to replace a shortfall?
+Will: The firm, with its own money from business account, whoever caused it and even if it expects to recover the sum from the client later. So an overdrawn client column must be replaced immediately by a business-to-client transfer, with those four entries.
+Hannah: And if client money is wrongly paid into business account?
+Will: It must be immediately paid into client account, using the same four business-to-client entries.
+Hannah: And what about the firm's own money wrongly left in client account, like payment of a delivered bill?
+Will: That breaches separation. It must be corrected promptly on discovery by a transfer out of client account, with the four client-to-business entries. So the trap is whose money is in the wrong account: client money kept out of client account goes in immediately; the firm's own money left in it comes out promptly on discovery.
+Hannah (summing up): Costs move only after a bill or written notification; a mixed payment's business part, promptly; a breach, promptly on discovery; but a shortfall or withheld client money, immediately.
+Will: Yes: costs wait for the bill, and client money that's missing or kept out goes back immediately.
+## Block 6: Transfers between clients
+Hannah: Before transfers between clients, a question on breaches: a cashier's error overdraws Dev's client column, and the firm plans to wait until Dev repays it. Is that allowed?
+Will (scenario pause): <think>
+Will: No. The firm must immediately replace the shortfall from its own money, even if it expects to recover it from Dev. The tempting answer is promptly on discovery, but a shortfall is replaced immediately.
+Hannah: That's the point: the firm's own money goes in now, not when Dev pays.
+Will: Now, transfers between clients: how is money moved, and when is it allowed? No money leaves the client bank account, so there are no cash book entries. Debit the paying client's ledger client column and credit the receiving client's ledger client column.
+Hannah: How does that differ from a transfer between client and business account?
+Will: That takes four entries, two of them in the cash book, because money moves between the firm's bank accounts.
+Hannah: And when is an inter-client transfer allowed?
+Will: It's treated like a withdrawal from the paying client. It must be for the purpose the money is held for, on the instructions of the client or third party it's held for, or with the SRA's prior written authorisation. And enough must be held for that specific client or third party.
+Hannah: So does a loan between two clients need the written authority of both of them?
+Will: No rule requires the written authority of both lender and borrower. The test is the same as for any withdrawal from the paying client.
+Hannah (summing up): An inter-client transfer is just two ledger entries; like a withdrawal, it needs a proper purpose, the paying client's instructions or the SRA's prior written authorisation, and enough held for that client.
+Will: Yes: two ledger entries only, and the paying client's money moves only on one of those three grounds, with enough held, as a withdrawal could.
+## Recap
+Hannah: One last question, mixing two areas: Lena tells the firm to move money from her ledger to Mr Ford's, but it holds less for Lena than the sum. Can it make the transfer?
+Will (scenario pause): <think>
+Will: No. An inter-client transfer is treated like a withdrawal, so enough must be held for Lena. The tempting answer is that her instructions settle it, but they don't cure a shortage.
+Hannah: Good: Lena's instructions aren't enough without enough held for her.
+Will: Now the quick-fire round: one summary for each area, in order.
+Hannah: What's the summary for double entry and reading the balances?
+Will (quick-fire pause): <think>
+Will: Every transaction is entered twice; a debit balance on a client's business column is money owed to the firm, but on the client column it's a breach.
+Hannah: What's the summary for bills and their payment?
+Will (quick-fire pause): <think>
+Will: A bill debits the client's business column; money held pays it only by a transfer after the bill or other written notification, for the specific sum it identifies, covered by what's held for that client.
+Hannah: What's the summary for statements and reconciliation?
+Will (quick-fire pause): <think>
+Will: At least every five weeks, each client account is reconciled, and the adjusted bank balance must agree with the client cash book and the client ledger total.
+Hannah: What's the summary for the basic receipts and payments?
+Will (quick-fire pause): <think>
+Will: Whose money decides the column; money in debits the cash book and credits the ledger, money out the reverse; without enough held for that client, pay from business account.
+Hannah: What's the summary for transfers between client and business account?
+Will (quick-fire pause): <think>
+Will: Costs move only after a bill or written notification; a mixed payment's business part, promptly; a breach, promptly on discovery; but a shortfall or withheld client money, immediately.
+Hannah: What's the summary for transfers between clients?
+Will (quick-fire pause): <think>
+Will: An inter-client transfer is just two ledger entries; like a withdrawal, it needs a proper purpose, the paying client's instructions or the SRA's prior written authorisation, and enough held for that client.
+Hannah: And in one sentence, what decides most of this workshop's questions?
+Will: Most questions turn on two things, whose money it is and whether enough is held for that client, which decide the column, whether money may move and how fast a breach is put right.

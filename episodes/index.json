@@ -7367,6 +7367,134 @@
       "audioUrl": "https://github.com/zacharyselby12-oss/sqe1-listen/releases/download/audio/pp-ws04-rev-v1-d68b4bc7.mp3",
       "siteAudio": "audio/pp-ws04-rev-v1-d68b4bc7.mp3",
       "pubDate": "2026-12-01T08:46:33+00:00"
+    },
+    {
+      "id": "saw-ws02-rev-v1",
+      "unitId": "u-bpp-SAW-02",
+      "title": "SAW WS02 · Revision · 18 min",
+      "guideHash": "97aa8549d5",
+      "script": "scripts/saw-ws02-rev-v1.txt",
+      "scriptHash": "bd2763c14884",
+      "audio": "audio/saw-ws02-rev-v1.mp3",
+      "recap": [
+        "Every transaction is entered twice; a debit balance on a client's business column is money owed to the firm, but on the client column it's a breach.",
+        "A bill debits the client's business column; money held pays it only by a transfer after the bill or other written notification, for the specific sum it identifies, covered by what's held for that client.",
+        "At least every five weeks, each client account is reconciled, and the adjusted bank balance must agree with the client cash book and the client ledger total.",
+        "Whose money decides the column; money in debits the cash book and credits the ledger, money out the reverse; without enough held for that client, pay from business account.",
+        "Costs move only after a bill or written notification; a mixed payment's business part, promptly; a breach, promptly on discovery; but a shortfall or withheld client money, immediately.",
+        "An inter-client transfer is just two ledger entries; like a withdrawal, it needs a proper purpose, the paying client's instructions or the SRA's prior written authorisation, and enough held for that client."
+      ],
+      "map": [
+        "Double-entry book-keeping: records, ledgers and balances",
+        "Bills: the entries, payment and the record of bills",
+        "Five-weekly statements and client account reconciliation",
+        "Basic entries: receipts and payments of client and business money; petty cash",
+        "Transfers between client and business account: costs, mixed payments and breaches",
+        "Transfers between clients"
+      ],
+      "summary": "Most questions turn on two things, whose money it is and whether enough is held for that client, which decide the column, whether money may move and how fast a breach is put right.",
+      "madeAt": "2026-12-01T12:45:23+00:00",
+      "status": "queued",
+      "pilot": false,
+      "approved": false,
+      "checks": "Written (v1) from the guide as applied. Code ok (check_script_v23 0 errors; revcheck covers 31/31, about 18 min); known-error scan: no hits; Opus episode-check and line-by-line check: 8 fixes applied by fixflow, copies synced; code checks and known-error scan clean again; Opus changed-lines verify: pass.",
+      "part": 1,
+      "of": 1,
+      "blocks": [],
+      "spec": "2.2"
+    },
+    {
+      "id": "saw-ws03-rev-v1",
+      "unitId": "u-bpp-SAW-03",
+      "title": "SAW WS03 · Revision · 17 min",
+      "guideHash": "2a0f1963d9",
+      "script": "scripts/saw-ws03-rev-v1.txt",
+      "scriptHash": "4571e7f780a2",
+      "audio": "audio/saw-ws03-rev-v1.mp3",
+      "recap": [
+        "Output VAT goes on profit costs and principal-method disbursements, not agency ones; a fee that doesn't mention VAT is treated as including it.",
+        "The firm takes its costs from client account only after giving a bill or written notification, and only if enough is held for that client.",
+        "A reduction reverses the bill entries, VAT included, and any overpayment is refunded from business account; a bad debt's VAT is written off until the relief conditions are met.",
+        "Reverse a dishonoured cheque's receipt; if money was already paid out against it, the client column's debit is a breach, replaced at once from business account.",
+        "Invoice to the client: agency, passing on the gross cost without adding VAT. Invoice to the firm: principal, reclaiming input VAT and charging output VAT on the net."
+      ],
+      "map": [
+        "Issuing a bill and the VAT on it",
+        "Payment of the bill, and billing a lender client",
+        "Abatement of bills and bad debts",
+        "Dishonoured cheques",
+        "Disbursements and VAT: agency and principal methods"
+      ],
+      "summary": "Costs leave client account only after a bill or other written notification and only if enough is held for that client; and a disbursement invoiced to the client passes on gross, while one invoiced to the firm carries output VAT on the net.",
+      "madeAt": "2026-12-01T12:45:23+00:00",
+      "status": "queued",
+      "pilot": false,
+      "approved": false,
+      "checks": "Written (v1) from the guide as applied. Code ok (check_script_v23 0 errors; revcheck covers 26/26, about 17.6 min); known-error scan: one phrase hit (ke-vat-taxable-person-registered-only) cleared by the Opus ke-triage; Opus episode-check and line-by-line check: 5 fixes applied by fixflow, copies synced; Opus changed-lines verify found one narrow point (bill or other written notification), fixed in targeted round 1 (script-revise), code checks and known-error scan clean, fresh Opus verify: pass.",
+      "part": 1,
+      "of": 1,
+      "blocks": [],
+      "spec": "2.2"
+    },
+    {
+      "id": "saw-ws04-rev-v1",
+      "unitId": "u-bpp-SAW-04",
+      "title": "SAW WS04 · Revision · 12 min",
+      "guideHash": "bf50d3c972",
+      "script": "scripts/saw-ws04-rev-v1.txt",
+      "scriptHash": "cdcb81e7afde",
+      "audio": "audio/saw-ws04-rev-v1.mp3",
+      "recap": [
+        "Unless a different arrangement was agreed in writing after the firm gave enough information for informed consent, it must account for a fair sum of interest.",
+        "A fair sum debits interest payable and first credits the cash book business column if held in client account, or the client ledger business column if paid direct.",
+        "A separate designated client account has its own cash book and client ledger column, so transfers are entered for both accounts, and its interest is the client's."
+      ],
+      "map": [
+        "Interest on client money and who earns it",
+        "Entries for interest on the general client account",
+        "Separate designated client accounts and their entries"
+      ],
+      "summary": "A client's separate designated deposit account earns interest for that client; the general client account earns it for the firm, which must account for a fair sum unless a different arrangement was agreed in writing after it gave enough information for informed consent.",
+      "madeAt": "2026-12-01T12:45:23+00:00",
+      "status": "queued",
+      "pilot": false,
+      "approved": false,
+      "checks": "Written (v1) from the guide as applied (staged r202611302249). Code ok (check_script_v23 0 errors; revcheck covers 11/11, about 12 min; 1 flag: 4 recall pauses for 3 areas, a warm-up included); known-error scan: 0 hits; Opus accuracy check pass (0 problems); Opus line-by-line check pass (70 lines, 0 problems, 0 missing, 0 source errors); no fixes needed. Run r202612011120.",
+      "part": 1,
+      "of": 1,
+      "blocks": [],
+      "spec": "2.2"
+    },
+    {
+      "id": "sap-ws05-rev-v1",
+      "unitId": "u-bpp-SAP-05",
+      "title": "SAP WS05 · Revision · 10 min",
+      "guideHash": "813e8fdbe7",
+      "script": "scripts/sap-ws05-rev-v1.txt",
+      "scriptHash": "1351df1e100b",
+      "audio": "audio/sap-ws05-rev-v1.mp3",
+      "recap": [
+        "A deposit held as stakeholder sits on a separate stakeholder ledger until completion, then moves to the seller's ledger by journal transfer, with no cash book entry.",
+        "Before completion, a mortgage advance is client money held for the lender, and redeeming the seller's mortgage is a proper payment.",
+        "Loans between clients skip the cash book but are treated like withdrawals from the payer, needing a proper purpose or their instructions, and enough held for them.",
+        "In a reconciliation, uncleared lodgements are added to the bank statement balance, and unpresented payments are deducted."
+      ],
+      "map": [
+        "Deposits: stakeholder or agent",
+        "Mortgage advances and redeeming the seller's mortgage",
+        "Private loans between clients",
+        "Reconciliation adjustments"
+      ],
+      "summary": "Money into or out of client account goes through the cash book, but money only moving between ledgers, like a stakeholder deposit on completion or a loan between clients, has no cash book entry.",
+      "madeAt": "2026-12-01T12:45:23+00:00",
+      "status": "queued",
+      "pilot": false,
+      "approved": false,
+      "checks": "Written (v1) from the guide as applied (staged r202611241520). Code ok (check_script_v23 0 errors; revcheck covers 16/16, about 9.5 min, flagged short of the 12-15 aim); no warm-up (no previous workshop guide); known-error scan: 0 hits; Opus accuracy check pass (0 problems); Opus line-by-line check pass (70 lines, 0 problems, 0 missing, 0 source errors); no fixes needed. Run r202612011120.",
+      "part": 1,
+      "of": 1,
+      "blocks": [],
+      "spec": "2.2"
     }
   ],
   "replays": [

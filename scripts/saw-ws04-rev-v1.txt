@@ -1,0 +1,103 @@
+---
+id: saw-ws04-rev-v1
+unit: u-bpp-SAW-04
+guide_hash: bf50d3c972
+made: 2026-12-01T12:45:23+00:00
+kind: revision
+title: SAW WS04 · Revision · 12 min
+map:
+- Interest on client money and who earns it
+- Entries for interest on the general client account
+- Separate designated client accounts and their entries
+recap:
+- Unless a different arrangement was agreed in writing after the firm gave enough information for informed consent, it must account for a fair sum of interest.
+- A fair sum debits interest payable and first credits the cash book business column if held in client account, or the client ledger business column if paid direct.
+- A separate designated client account has its own cash book and client ledger column, so transfers are entered for both accounts, and its interest is the client's.
+summary: A client's separate designated deposit account earns interest for that client; the general client account earns it for the firm, which must account for a fair sum unless a different arrangement was agreed in writing after it gave enough information for informed consent.
+invented:
+- Mrs Patel
+- Lena
+- Omar
+- Priya
+guide_only: []
+---
+
+## Map
+Will: Today's big question is interest on client money: how much the firm must account for, who earns it, and how it's all entered in the accounts. We'll take it in three areas: interest on client money and who earns it; the entries for interest on the general client account; and separate designated client accounts, with their entries.
+Hannah: Before we start, a warm-up on taking costs from client money: the firm holds plenty of client money for Mrs Patel and wants to take its costs from it today, but it hasn't sent her anything yet; can it?
+Will (scenario pause): <think>
+Will: Not yet. Before the firm takes client money for its own costs, it must give the client or paying party a bill of costs or other written notification of the costs. The tempting answer is yes, because plenty is held for her, but holding enough doesn't replace the paperwork: the bill or notification comes first.
+Hannah: Yes: no bill or written notification of the costs, no transfer, however much is held for her.
+
+## Block 1: Interest on client money and who earns it
+Will: Now, interest on client money and who earns it: how much interest must the firm account for? The firm must account to clients, or third parties, for a fair sum of interest on client money it holds for them.
+Hannah: So how does the firm decide what's fair: do the rules give it a rate?
+Will: They don't: the rules set no rate, no de minimis table and no time thresholds. The firm decides what's fair by reference to the amount held, how long it's held and the rate reasonably obtainable, usually set out in an interest policy, which may include a fair de minimis.
+Hannah: And can the firm and the client agree something other than a fair sum?
+Will: They can. The firm and the client, or third party, may agree a different arrangement about interest in writing, provided the firm gives enough information for informed consent. So a signature alone doesn't do it: without that information, the fair sum still applies.
+Hannah: Now, who actually earns the interest on client money: the client, or the firm that holds it?
+Will: That depends on which account holds the money. Money placed in a separate designated deposit account for one client earns interest that belongs to that client, and is credited to it. Money in the general client account earns interest for the firm, which then pays the client a fair sum.
+Hannah: So if the general client account interest is the firm's, can the firm just keep the lot?
+Will: No, and that's the trap in this area: the interest is the firm's, but the client is still owed a fair sum, subject to the same written-arrangement exception.
+Hannah (summing up): Unless a different arrangement was agreed in writing after the firm gave enough information for informed consent, it must account for a fair sum of interest.
+Will: Yes: the fair sum is the default, and only a written arrangement made on that information displaces it.
+
+## Block 2: Entries for interest on the general client account
+Hannah: Before the entries for interest on the general client account, a question on the fair sum: Lena signed terms giving her no interest, but nobody at the firm explained what that meant; is she still owed a fair sum?
+Will (scenario pause): <think>
+Will: She is. A different arrangement about interest only replaces the fair sum if it's in writing and the firm had given her enough information for informed consent. The tempting answer is no, because she signed, but writing without that information isn't enough to displace the fair sum.
+Hannah: Right: her signature only counts with enough information for informed consent, so Lena keeps her fair sum.
+Will: Now, recording interest on the general client account: which entries record the interest, and a fair sum paid to a client? Start with a fair sum the firm pays into client account, to be held for the client. That's two pairs: debit the interest payable ledger and credit the cash book business column; then debit the cash book client column and credit the client ledger client column.
+Hannah: So the money leaves business account and arrives in client account, held for the client?
+Will: Yes: out of business account, into client account, and credited to the client's ledger.
+Hannah: And the interest the bank pays on the general client account itself: where does that go?
+Will: That interest is the firm's money and is paid into business account: debit the cash book business column and credit the interest receivable ledger. The fair sum then paid to the client goes through the interest payable ledger.
+Hannah: And what are the entries when the firm pays the fair sum straight to the client from business account?
+Will: Two pairs again. Debit interest payable and credit the client ledger business column. Then debit that business column again and credit the cash book business column. In one line: onto the client's ledger on the business side, then out through the business cash book.
+Hannah: So when a question describes interest paid to a client, what's the first thing I should ask?
+Will: Ask whether it's to be held for the client in client account, or paid directly to the client. That one fact decides the first credit: held in client account, it's the cash book business column; paid direct, it's the client ledger business column.
+Hannah (summing up): A fair sum debits interest payable and first credits the cash book business column if held in client account, or the client ledger business column if paid direct.
+Will: Right: held in client account or paid direct decides where that first credit goes.
+
+## Block 3: Separate designated client accounts and their entries
+Hannah: Before separate designated client accounts and their entries, a question on paying interest: the firm sends Omar his fair sum straight from business account; where does the first credit go?
+Will (scenario pause): <think>
+Will: To Omar's client ledger business column, against a debit to interest payable; then his business column is debited and the business cash book credited. The tempting answer is the cash book business column first, but that's for a fair sum paid into client account to be held for him.
+Hannah: Yes: paid direct, the first credit lands on Omar's ledger on the business side, not on the business cash book.
+Will: Now, separate designated client accounts and their entries: what is one, and how are its money and interest recorded? A firm may have a general client account, holding money for many clients, and separate designated client accounts: deposit accounts holding one client's money, with interest credited to that client.
+Hannah: And is a designated account still a client account, with all the rules that come with that?
+Will: It is. A separate designated client account is in the firm's name and is a client account, subject to all the client account rules. But a joint account or the client's own account isn't in the firm's sole name and isn't a client account.
+Hannah: So what makes an account a client account in the first place?
+Will: A client account is an account at a branch or head office of a bank or building society in England and Wales. Its name includes the firm's name and the word 'client'.
+Hannah: Now the entries: what happens when money moves from general client account to a client's deposit account?
+Will: Two pairs, because the deposit account is a client account with its own cash book and client ledger column, so the move is entered for both accounts. Out of general client: debit the client ledger's general client column and credit the general client cash book. Into deposit: debit the deposit cash book and credit the client ledger deposit column.
+Hannah: So the money comes out of general client and goes into deposit, with a pair of entries each way?
+Will: Yes: one pair out of general client, and one pair into deposit.
+Hannah: And when the bank credits interest to that deposit account, how is it entered?
+Will: It's the same pair as money arriving in deposit: the deposit cash book is debited, and the client ledger deposit column credited.
+Hannah: What about money paid straight into the designated account, or paid out of it?
+Will: Money paid straight in debits its cash book and credits the client ledger designated-account column. Money paid out does the reverse: debit that column and credit its cash book.
+Hannah: And when that money goes back to the general client account, what's added?
+Will: The transfer back also debits the general client cash book and credits the client ledger client column.
+Hannah: So how do I tell this interest apart from interest on the general client account?
+Will: Ask which account earned it. Interest the bank credits to one client's designated deposit account belongs to that client, and goes to the deposit column. Interest on the general client account is the firm's, paid into business account, and the firm then accounts to the client for a fair sum, unless a different arrangement was agreed in writing after the client was given enough information for informed consent.
+Hannah (summing up): A separate designated client account has its own cash book and client ledger column, so transfers are entered for both accounts, and its interest is the client's.
+Will: Yes: its own cash book and ledger column, so a transfer touches both accounts, and the interest is that client's.
+
+## Recap
+Hannah: Before the quick-fire round, one that mixes two areas: Priya's money moves from general client account into a separate designated deposit account, and the bank credits interest there; whose interest is it, and where is it credited?
+Will (scenario pause): <think>
+Will: It's Priya's, credited to her client ledger deposit column, with the deposit cash book debited. The tempting answer is that it's the firm's, paid into business account, but that's only for interest earned on the general client account.
+Hannah: Yes: in her own designated deposit account, the interest is Priya's, and it goes to her deposit column.
+Will: Now the quick-fire round: one summary for each area, in the order we took them.
+Hannah: What's the summary for interest on client money and who earns it?
+Will (quick-fire pause): <think>
+Will: Unless a different arrangement was agreed in writing after the firm gave enough information for informed consent, it must account for a fair sum of interest.
+Hannah: What's the summary for the entries for interest on the general client account?
+Will (quick-fire pause): <think>
+Will: A fair sum debits interest payable and first credits the cash book business column if held in client account, or the client ledger business column if paid direct.
+Hannah: What's the summary for separate designated client accounts and their entries?
+Will (quick-fire pause): <think>
+Will: A separate designated client account has its own cash book and client ledger column, so transfers are entered for both accounts, and its interest is the client's.
+Hannah: And if you had to put the whole workshop in one sentence, what would decide most of its questions?
+Will: A client's separate designated deposit account earns interest for that client; the general client account earns it for the firm, which must account for a fair sum unless a different arrangement was agreed in writing after it gave enough information for informed consent.

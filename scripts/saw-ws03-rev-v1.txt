@@ -1,0 +1,159 @@
+---
+id: saw-ws03-rev-v1
+unit: u-bpp-SAW-03
+guide_hash: 2a0f1963d9
+made: 2026-12-01T12:45:23+00:00
+kind: revision
+title: SAW WS03 · Revision · 17 min
+map:
+- Issuing a bill and the VAT on it
+- Payment of the bill, and billing a lender client
+- Abatement of bills and bad debts
+- Dishonoured cheques
+- Disbursements and VAT: agency and principal methods
+recap:
+- Output VAT goes on profit costs and principal-method disbursements, not agency ones; a fee that doesn't mention VAT is treated as including it.
+- The firm takes its costs from client account only after giving a bill or written notification, and only if enough is held for that client.
+- A reduction reverses the bill entries, VAT included, and any overpayment is refunded from business account; a bad debt's VAT is written off until the relief conditions are met.
+- Reverse a dishonoured cheque's receipt; if money was already paid out against it, the client column's debit is a breach, replaced at once from business account.
+- Invoice to the client: agency, passing on the gross cost without adding VAT. Invoice to the firm: principal, reclaiming input VAT and charging output VAT on the net.
+summary: Costs leave client account only after a bill or other written notification and only if enough is held for that client; and a disbursement invoiced to the client passes on gross, while one invoiced to the firm carries output VAT on the net.
+invented:
+- Jo
+- Ruth
+- Priya
+- Monday
+- Tuesday
+- Tom
+- last month
+- Leila
+- Mr Hale
+guide_only: []
+---
+## Map
+Will: Today's big question is how a bill, its VAT and its disbursements go through the accounts. There are five areas.
+Hannah: What are the first three areas, then?
+Will: First, issuing a bill and the VAT on it. Then paying that bill, including a lender's bill passed on to a borrower. Then reducing bills and writing off bad debts.
+Hannah: And what are the last two areas?
+Will: Dishonoured cheques, and then disbursements and their VAT, paid as agent or as principal.
+Hannah: Before we start, a warm-up from double entry: Jo's client ledger shows a debit balance on the business column. Is that a breach?
+Will (scenario pause): <think>
+Will: It isn't: a debit on the business column is simply money Jo owes the firm. The tempting answer is a breach, but that's a debit on the client column, which means other clients' money has been used.
+Hannah: Right, the column decides it: a business-column debit is a debt owed to the firm, while a client-column debit is a breach.
+## Block 1: Issuing a bill and the VAT on it
+Will: First, issuing a bill and the VAT on it: what does the bill charge VAT on, and how is it entered?
+Hannah: Which parts of the firm's bill attract output VAT, then?
+Will: Output VAT is charged on the firm's profit costs and on principal-method disbursements, but not on agency-method disbursements. That's the line most questions here turn on, because with an agency disbursement the supply is to the client, not to the firm.
+Hannah: And what rate of VAT should I know?
+Will: The standard rate is 20 per cent. Rates are normally given, but know this one.
+Hannah: What happens when the firm's fee doesn't mention VAT at all?
+Will: Then the fee is treated as including VAT, so the VAT is part of the sum stated. A VAT-registered firm that means to add VAT to its profit costs must make clear that its fees are plus VAT.
+Hannah: How is the bill itself entered in the accounts?
+Will: Debit the client's ledger business column with the profit costs and with the VAT. Then credit the profit costs ledger with the costs, and the HMRC ledger with the VAT.
+Hannah: Does the firm have to keep any other record of its bills?
+Will: Yes: it must keep a readily accessible central record or file of all bills and other written notifications of costs it gives or sends.
+Hannah (summing up): Output VAT goes on profit costs and principal-method disbursements, not agency ones; a fee that doesn't mention VAT is treated as including it.
+Will: Yes: VAT goes on the costs and principal disbursements only, and a fee that's silent about VAT already includes it.
+## Block 2: Payment of the bill, and billing a lender client
+Hannah: Before payment of the bill, a question on issuing it: a VAT-registered firm quotes Ruth a flat fee and never mentions VAT. Can it add VAT on top when it bills her?
+Will (scenario pause): <think>
+Will: It can't: a fee that doesn't mention VAT is treated as including it, so the VAT comes out of the quoted sum. The tempting answer is that VAT always goes on top, but that's only where the firm made clear its fees were plus VAT.
+Hannah: Right: silence on VAT means the quoted fee already includes it.
+Will: Now, payment of the bill, and billing a lender client: how is a delivered bill paid?
+Hannah: Whose money is it when the client pays the bill?
+Will: Money received after a bill or other written notification of costs has been delivered, in payment of the firm's fees and that bill's disbursements, is business money, whether or not those disbursements have been paid yet. It goes into business account. Only money for fees and unpaid disbursements received before the bill is client money.
+Hannah: And how is a direct payment from the client entered?
+Will: Debit the cash book business column and credit the client's ledger business column, as for any business money received for a client. If instead the bill is paid from money the firm holds, it's a transfer from client to business account, four entries, made after the bill is given.
+Hannah: What about a single payment that's part client money and part business money?
+Will: That's a mixed payment, and it must be allocated promptly to the correct account. In practice the whole sum goes into client account, and the business element is transferred out to business account promptly.
+Hannah: Now taking the bill from client account: what must the firm do first?
+Will: Before taking client money for its own costs, the firm must give the client, or the paying party, a bill of costs or other written notification of the costs. That's the rule this area turns on, and holding enough money never replaces it.
+Hannah: And what's the second condition for taking the money?
+Will: Client money may be withdrawn for a client only if sufficient funds are held for that specific client or third party. Otherwise the payment must come from business account, or business money must first be transferred in.
+Hannah: How is that transfer from client to business account entered?
+Will: Four entries, in two pairs. First, debit the client ledger client column and credit the cash book client column. Then debit the cash book business column and credit the client ledger business column.
+Hannah: Last branch: what happens when the firm acts for a lender as well as the borrower, and the borrower must pay the lender's costs?
+Will: The lender's bill, with its profit costs and VAT entered separately, is debited either to the borrower's ledger business column or to a separate lender ledger business column.
+Hannah: And where there's a separate lender ledger, how does the bill reach the borrower?
+Will: The total, costs plus VAT, moves by a business-column transfer: debit the borrower's ledger and credit the lender's ledger, with no cash book entry. The borrower then pays it like their own bill.
+Hannah (summing up): The firm takes its costs from client account only after giving a bill or written notification, and only if enough is held for that client.
+Will: Yes: the bill or other written notification comes first, and enough must be held for that client before the costs come out of client account.
+## Block 3: Abatement of bills and bad debts
+Hannah: Before abatement, a question on paying the bill: the firm holds enough for Priya, transfers its costs from client account on Monday, and posts her bill on Tuesday. Is that transfer allowed?
+Will (scenario pause): <think>
+Will: It isn't: the firm must give the bill or other written notification before it takes client money for its costs. The tempting answer is yes, because enough was held for Priya, but that's only the second condition, and both must be met.
+Hannah: Right: holding enough isn't enough, because the bill has to come first.
+Will: Now, abatement of bills and bad debts: is the firm reducing its bill, or writing off a debt the client hasn't paid?
+Hannah: How does the firm reduce, or abate, a bill?
+Will: It reverses the bill entries for the reduction. Debit the profit costs ledger with the reduction and the HMRC ledger with the VAT on it, and credit the client's ledger business column with the total. A VAT credit note is issued.
+Hannah: And what if the client had already paid the bill before it was reduced?
+Will: Then the overpayment is refunded from business account: debit the client ledger business column and credit the cash book business column. The trap is client account: the bill's payment was business money, so the refund is too.
+Hannah: Now bad debts: when can the firm get back the VAT on a bill the client never pays?
+Will: Three conditions, and all must be met. One, the firm has already accounted for and paid that VAT. Two, it has written the debt off in its accounts.
+Hannah: And what's the third condition for the relief?
+Will: Three, the relief period has passed since the later of the bill date and the payment due date. Until then, the VAT is written off with the costs.
+Hannah: Don't reductions and bad debts get confused in questions?
+Will: They do. Reducing a bill reverses its entries, VAT included, and a credit note is issued. Writing off a bad debt is different: the VAT comes back from HMRC only once the relief conditions are met. Ask: is the firm cutting its bill, or has the client failed to pay?
+Hannah (summing up): A reduction reverses the bill entries, VAT included, and any overpayment is refunded from business account; a bad debt's VAT is written off until the relief conditions are met.
+Will: Yes: a reduction is reversed, an overpayment goes back from business account, and bad debt VAT waits for the relief.
+## Block 4: Dishonoured cheques
+Hannah: Before dishonoured cheques, a question on bad debts: the firm billed Tom last month, with payment due on delivery; he hasn't paid, and the firm has written the debt off, having already paid the VAT on it to HMRC. Can it reclaim that VAT now?
+Will (scenario pause): <think>
+Will: Not yet. It has paid the VAT and written the debt off, but six months must also pass from the later of the bill date and the payment due date, and only a month has gone. The tempting answer is yes, because the VAT is paid and the debt written off, but that's only two of the three conditions.
+Hannah: Right: until six months have run from the later of the bill date and the due date, the VAT stays written off with the costs.
+Will: Now, dishonoured cheques: what must the firm do when a client's cheque bounces?
+Hannah: What's the first thing the firm does with the entries?
+Will: It reverses the receipt: debit the client ledger client column and credit the cash book client column. If money was paid out against that cheque, the client column goes into debit, which is a breach to be corrected at once from business account.
+Hannah: Why is paying out against uncleared funds so risky?
+Will: Because if the cheque or lodgement fails, the payment has used other clients' money. That's a breach, and the money must be replaced immediately.
+Hannah: How is that shortfall actually replaced?
+Will: From the firm's own money, immediately, by a business-to-client transfer. Credit the cash book business column and debit the client ledger business column. Then debit the cash book client column and credit the client ledger client column.
+Hannah (summing up): Reverse a dishonoured cheque's receipt; if money was already paid out against it, the client column's debit is a breach, replaced at once from business account.
+Will: Right: reverse the receipt, and any shortfall is made good from business account straight away.
+## Block 5: Disbursements and VAT: agency and principal methods
+Hannah: Before disbursements, a question on dishonoured cheques: Leila's cheque bounces after the firm has already paid her deposit out against it. Can the firm wait for her replacement cheque?
+Will (scenario pause): <think>
+Will: It can't wait: reversing the receipt leaves Leila's client column in debit, a breach that must be put right at once from business account. The tempting answer is to wait for Leila to pay, but the payment has used other clients' money, so it's replaced immediately.
+Hannah: Yes: the firm tops up the client account from its own money straight away.
+Will: Now, disbursements and VAT, by the agency and principal methods. Two questions: does the supplier charge VAT, and is the supply to the client or to the firm?
+Hannah: Which disbursements carry no VAT at all?
+Will: Several, including stamp duty land tax, Land Registry fees and the probate application fee. These are paid as agent and passed on with no VAT added.
+Hannah: And when does a supplier charge VAT on a disbursement?
+Will: Only where it makes a taxable, non-exempt supply in the course or furtherance of its business, as a taxable person, one who is or must be VAT-registered. An invoice saying plus VAT shows it; a supplier that isn't VAT-registered charges none.
+Hannah: Now the agency method: how does it work?
+Will: In the agency method, the firm pays the disbursement as the client's agent, and the supply is to the client, so the invoice is addressed to the client. The firm doesn't reclaim the VAT, and it passes the cost on at the gross amount without adding its own VAT.
+Hannah: How is an agency disbursement entered?
+Will: Paid from client account, with enough client money held, debit the client ledger client column and credit the cash book client column, at the gross amount, with no VAT ledger entry.
+Hannah: And when would it come from business account instead?
+Will: When no client money, or not enough, is held for the client. Then debit the client's ledger business column and credit the cash book business column.
+Hannah: How does the principal method differ?
+Will: In the principal method, the supply is made to the firm, and the invoice is addressed to the firm. The firm pays the gross amount, reclaims the input VAT, and recharges the net amount to the client as part of its own services, charging output VAT on it in the bill.
+Hannah: Which account pays a principal disbursement, and how is it entered?
+Will: Business account, even if client money is held for the client, because it's the firm's own liability. Three entries. Debit the client ledger business column with the net amount. Debit the HMRC ledger with the input VAT. And credit the cash book business column with the gross amount.
+Hannah: How do I tell the two methods apart in a question?
+Will: Ask who the supply is made to. If the invoice is addressed to the client, it's agency: the cost goes on at gross, with no VAT added. If it's addressed to the firm, it's principal: the firm reclaims the input VAT and bills the net with output VAT.
+Hannah (summing up): Invoice to the client: agency, passing on the gross cost without adding VAT. Invoice to the firm: principal, reclaiming input VAT and charging output VAT on the net.
+Will: Yes: who the invoice is addressed to decides the method, and with it the VAT.
+## Recap
+Hannah: Last question, mixing two areas: a surveyor's invoice for Mr Hale's matter is addressed to the firm, and the firm holds plenty of client money for him. Which account pays it, and why?
+Will (scenario pause): <think>
+Will: Business account. The invoice is to the firm, so it's a principal disbursement, the firm's own liability, paid from business account even though client money is held. The tempting answer is client account, because enough is held for Mr Hale, but holding enough matters only for an agency disbursement.
+Hannah: Right: a principal disbursement is paid from business account, whatever the firm holds for the client.
+Will: Now the quick-fire round: one summary for each area.
+Hannah: What's the summary for issuing a bill and the VAT on it?
+Will (quick-fire pause): <think>
+Will: Output VAT goes on profit costs and principal-method disbursements, not agency ones; a fee that doesn't mention VAT is treated as including it.
+Hannah: What's the summary for paying the bill from client account?
+Will (quick-fire pause): <think>
+Will: The firm takes its costs from client account only after giving a bill or written notification, and only if enough is held for that client.
+Hannah: What's the summary for reducing bills and writing off bad debts?
+Will (quick-fire pause): <think>
+Will: A reduction reverses the bill entries, VAT included, and any overpayment is refunded from business account; a bad debt's VAT is written off until the relief conditions are met.
+Hannah: What's the summary for dishonoured cheques?
+Will (quick-fire pause): <think>
+Will: Reverse a dishonoured cheque's receipt; if money was already paid out against it, the client column's debit is a breach, replaced at once from business account.
+Hannah: What's the summary for disbursements paid as agent or as principal?
+Will (quick-fire pause): <think>
+Will: Invoice to the client: agency, passing on the gross cost without adding VAT. Invoice to the firm: principal, reclaiming input VAT and charging output VAT on the net.
+Hannah: And how would you sum up the whole workshop in one sentence?
+Will: Costs leave client account only after a bill or other written notification and only if enough is held for that client; and a disbursement invoiced to the client passes on gross, while one invoiced to the firm carries output VAT on the net.
