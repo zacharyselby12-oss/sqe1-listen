@@ -1,0 +1,301 @@
+---
+id: wae-ws04-rev-v1
+unit: u-bpp-WAE-04
+guide_hash: 83709ac3bf
+made: 2026-12-02T12:44:16+00:00
+kind: revision
+title: WAE WS04 · Revision · 18 min
+map:
+- First steps: the order of the administration and securing the estate
+- The schedule: valuing assets, debts and lifetime transfers
+- Executors: who can act, how many, and the death of a proving executor
+- Administrators: who is entitled, beneficial interest, capacity and number
+- A PR who will not act: renunciation, intermeddling, power reserved, attorneys and citations
+- Reporting to HMRC and paying IHT before the grant
+- Applying for the grant: the grant, the form and the contents
+- Completing the application: documents and fees
+- Affidavit evidence: execution, alterations, a missing will and destruction
+- PRs and the grant: authority, the three grants and the solicitor's role
+- Assets without a grant and property outside the succession estate
+- Outside the sessions: paying debts, protecting PRs and caveats
+recap:
+- Failing to secure makes PRs personally liable for a loss, unless the court relieves an honest, reasonable PR who ought fairly to be excused.
+- Survivorship takes a joint account, unless the deceased paid in everything and added the other only for convenience; then the estate may take it.
+- The chain of representation runs only through proving executors; once it breaks, it's de bonis non.
+- Someone lower takes alone only once everyone above is cleared off or passed over; on intestacy, a spouse must survive 28 days.
+- Intermeddling bars an executor's renunciation but not power reserved; an administrator can renounce despite intermeddling, but never reserve power.
+- Unless excepted, the IHT account and tax due on delivery come before the grant; an estate policy can't fund it.
+- An executor proving means probate; a valid will without one, administration with the will annexed; a total intestacy, letters of administration.
+- Lodge the original will and codicils; a lost original's copy needs a district judge's or registrar's order.
+- Unattested alterations are presumed made after execution, and a missing will the testator held is presumed revoked, both rebuttably.
+- Executors draw authority from the will at death, administrators only from the grant; the client is the PRs.
+- Property outside the estate needs no grant; inside it, small payments up to £5,000 per asset may be made without one.
+- With the will silent, a solvent estate's unsecured debts fall on specific gifts only as a last resort.
+summary: The grant goes to whoever ranks first once those above are cleared off or passed over, comes after the IHT account and the tax due on delivery unless the estate is excepted, and covers only the succession estate.
+invented:
+- Ivy
+- five years later
+- Farid
+- Hal
+- Jo
+- Kit
+- Lena
+- a week later
+- Mo
+- Nell
+- Pat
+- Xena
+- Wes
+- Yara
+- Zane
+- Abe
+- Raj
+- Ann
+- Ben
+- Cy
+guide_only:
+- P:WE-9-01 (the six steps of an administration, in order)
+- P:WE-11.1.1-01 (the duty to collect in and administer, with examples of securing assets; the episode says only that PRs must secure and insure at once)
+- P:WE-11.1.5-01 (funeral expenses before legacies, their rank in an insolvent estate and the IHT deduction; taught in WS01)
+- P:WE-10.4-01 (open market value at death; taught in WS03)
+- P:WE-10.4-05 (deductible liabilities; taught in WS03)
+- P:WE-3.1.1-02 (a minor executor, and administration for the minor's use and benefit)
+- P:WE-3.1.1-03 (a grant for the use and benefit of an executor who lacks capacity, in rule 35's order)
+- P:WE-5.2-01 (a former spouse treated as having died; taught in WS02)
+- P:WE-3.1.1-04 (at most four PRs for the same property; the rest have power reserved or renounce)
+- D4.0 (one of two proving executors dies: the survivor continues alone)
+- P:WE-10.2.1-01 (the rule 20 order, class by class)
+- P:WE-10.2.1-02 (a non-executor with a will takes letters with the will annexed)
+- P:WE-10.2.1-03 (clearing off in full: joining as co-administrator, and the application stating how each prior person is cleared off; the episode says the rule and passing over)
+- P:WE-10.2.1-04 (vested before contingent, and the adult and living preferences)
+- P:WE-10.2.1-05 (people equally entitled: a grant without notice, and disputes)
+- P:WE-10.2.2-01 (the rule 22 order, class by class)
+- P:WE-10.2.2-06 (the Treasury Solicitor, and creditors)
+- D6.5 (an entitled person's PR, and the living preferred)
+- D6.2 (a spouse's application waits for the 28 days)
+- P:WE-10.2.2-05 (adopted children, children of unmarried parents and stepchildren)
+- P:WE-10.2.1-06 (grants for minors and people lacking capacity, and their limits)
+- P:WE-10.2.1-07 (the number of administrators: at most four, and two where a minority or life interest arises)
+- P:WE-10.2.2-07 (a minor's interest on intestacy and two administrators)
+- P:WE-3.2-01 (how to renounce, and keeping gifts)
+- P:WE-3.2-04 (retracting a renunciation)
+- P:WE-3.2-05 (renouncing in one capacity only, and all executors renouncing)
+- P:WE-3.2-02 (intermeddling in full, with citation to take probate; the episode says the rule and what is not intermeddling)
+- P:WE-3.3-02 (the notice rules for power reserved in detail)
+- P:WE-3.3-03 (double probate)
+- P:WE-3.3-04 (power reserved for more than four executors and for firms)
+- P:WE-3.3-05 (a reserved executor renouncing later)
+- P:WE-3.2-06 (renunciation and reservation contrasted)
+- P:WE-3.1.2-05 (passing over, and removing a PR)
+- P:WE-10.3-04 (IHT first in full, with HMRC's code; the episode says the rule)
+- P:WE-10.6-01 (the IHT due date, and paying on delivery before reaching the assets; taught in WS03)
+- D10.0 (lifetime gifts count towards both excepted-estate tests)
+- P:WE-14.2-02 (the death calculation steps; taught in WS03)
+- P:WE-10.6-02 (the Direct Payment Scheme and government stock)
+- P:WE-10.6-03 (other sources of funds for the tax)
+- P:WE-10.3-02 (the application route and the statement of truth's contents)
+- D11.0 (who signs the legal statement; not an oath)
+- P:WE-10.3-03 (the original will in full, with public inspection; the episode says the rule on lodging and copies)
+- D11.1 (lodging renunciations)
+- P:WE-10.3-05 (the matters needing evidence under the rules)
+- P:WE-2.4-11 (an affidavit of due execution)
+- P:WE-2.2-03 (evidence of knowledge and approval)
+- P:WE-4.1-06 (when an alteration needs no evidence, and validation by codicil)
+- P:WE-4.1-01 (an alteration after execution needs executing like a will)
+- P:WE-4.1-04 (obliterated words: revoked and proved as a blank, unless conditional revocation applies)
+- P:WE-4.1-05 (conditional revocation of obliterated words)
+- P:WE-5.1.3-07 (proving a lost will's contents, and conditional revocation by destruction)
+- P:WE-5.1.3-01 (revocation by destruction: the act and the intention)
+- P:WE-5.1.3-02 (destruction must be actual, not symbolic)
+- P:WE-5.1.3-03 (destroying part of a will)
+- P:WE-5.1.3-04 (intention and capacity to revoke by destruction)
+- P:WE-5.1.3-05 (destruction by another person)
+- P:WE-10.1-01 (when a grant is needed, and what it covers)
+- D14.9 (declining to advise a beneficiary on a 1975 Act claim)
+- P:WE-3.1.2-03 (a professional executor's charges)
+- D15.0 (probate on a partial intestacy)
+- P:WE-10.1-03 (the small payments bodies and bank balances)
+- P:WE-10.1-04 (chattels pass by delivery)
+- P:WE-1-01 (what the succession estate is)
+- P:WE-10.1-02 (property outside the estate in full, with the survivor's death certificate; the episode says the rule and its four kinds)
+- P:WE-8.1-04 (joint tenancy and tenancy in common land, and two trustees)
+- D16.3 (a policy in trust and a policy payable to the estate)
+- P:WE-8.2-05 (joint-lives policies and policies on another's life)
+- D2.1 (a charged debt and a contrary intention)
+- P:WE-11.1.5-05 (the order in an insolvent estate)
+- D2.6 (advertising, and waiting 2 months)
+- D2.7 (the advertisement protects the PRs only)
+- D2.11 (a Benjamin order)
+- P:WE-8.2-04 (a policy held as security for a mortgage; not yet checked)
+- P:WE-10.3-07 (caveats)
+- add:1 (7 years: lifetime transfers the PRs must identify)
+- add:7 (2 months: waiting after advertising)
+- add:8 (4: PRs for the same property)
+- add:9 (6 months: IHT due date; taught in WS03)
+- add:10 (12 months: delegation by a PR after the grant)
+- add:11 (6 months: citation of an intermeddling executor)
+---
+## Map
+Will: The big question: what comes before the grant, who takes it, and what needs none? Twelve areas, in five groups: before the application; who takes the grant; IHT and the application; the grant and the assets; and, outside the sessions, debts.
+Hannah: A warm-up from inheritance tax: Ivy's gift was within her nil rate band, and she died five years later. Does taper relief help?
+Will (scenario pause): <think>
+Will: No: taper cuts the tax, not the value, and there's no tax to cut. The tempting answer is that taper shrinks the gift.
+Hannah: Right: no tax on the gift, so nothing for taper.
+## Block 1: First steps: the order of the administration and securing the estate
+Will: Now the first steps: PRs must secure and insure the assets at once. The deciding rule: if an asset is lost or damaged through that failure, they're personally liable to the estate. But the court may relieve a PR who acted honestly and reasonably and ought fairly to be excused.
+Hannah (summing up): Failing to secure makes PRs personally liable for a loss, unless the court relieves an honest, reasonable PR who ought fairly to be excused.
+Will: Yes: the PRs carry the loss unless relieved.
+## Block 2: The schedule: valuing assets, debts and lifetime transfers
+Hannah: Before valuing the assets, a question on securing. Farid, his late aunt's executor, leaves her empty house uninsured, and it burns down. Who bears the loss?
+Will (scenario pause): <think>
+Will: Farid, personally. The tempting answer is the estate, but only the court's relief could shift it there.
+Hannah: Yes: the loss is Farid's unless the court relieves him.
+Will: Now joint accounts. Where the depositor meant the survivor to benefit, the balance passes by survivorship, outside the estate, with no grant. But if the deceased provided all the money and added the other only for convenience, the survivor may hold it on resulting trust for the estate.
+Hannah (summing up): Survivorship takes a joint account, unless the deceased paid in everything and added the other only for convenience; then the estate may take it.
+Will: Right: intended benefit means survivorship; all the money from the deceased, added only for convenience, means the estate.
+## Block 3: Executors: who can act, how many, and the death of a proving executor
+Hannah: Before executors, a question on joint accounts. Hal paid in all the money and added his daughter to his account only to pay bills, and left all to his son. Who takes the balance?
+Will (scenario pause): <think>
+Will: The son, through the estate. The tempting answer is the daughter by survivorship, but Hal never meant her to benefit.
+Hannah: Yes: convenience sends it to the estate.
+Will: Now a proving executor's death. If the sole or last proving executor dies, the deciding rule is the chain of representation: their executor, on proving their will, becomes executor of the original testator too, without a new grant.
+Hannah: What breaks the chain?
+Will: An intestacy, failure to appoint an executor, or failure to obtain probate. A temporary grant of administration doesn't, where probate follows. The chain never passes through an administrator; once broken, it's a grant de bonis non.
+Hannah: And if a sole executor dies before proving?
+Will: That's the trap: with no grant ever made, it's administration with the will annexed, not de bonis non, and the executorship doesn't pass.
+Hannah (summing up): The chain of representation runs only through proving executors; once it breaks, it's de bonis non.
+Will: Correct: proving executors, all the way along.
+## Block 4: Administrators: who is entitled, beneficial interest, capacity and number
+Hannah: Before administrators, a question on executors. Jo's sole executor, Kit, proved her will, then died intestate before finishing. Who completes Jo's estate?
+Will (scenario pause): <think>
+Will: Whoever takes a grant de bonis non. The tempting answer is Kit's administrator, but the chain never runs through one.
+Hannah: Right: intestacy ends the chain.
+Will: Now administrators. The deciding rule: someone lower takes the grant alone only once everyone with a prior right is cleared off: dead, renounced, cited without appearing, or otherwise unable. The exception is where the court passes over a prior right.
+Hannah: What must a spouse do to take on intestacy?
+Will: Survive the intestate by 28 days. Otherwise they're treated as predeceasing, so the next class with an interest has priority. The trap: a spouse who fails takes nothing, so their PR has no claim.
+Hannah (summing up): Someone lower takes alone only once everyone above is cleared off or passed over; on intestacy, a spouse must survive 28 days.
+Will: Spot on: clear off those above, and survive the 28 days.
+## Block 5: A PR who will not act: renunciation, intermeddling, power reserved, attorneys and citations
+Hannah: Before renunciation, a question on administrators. Lena dies intestate; her husband dies a week later; their adult son survives. Who takes the grant?
+Will (scenario pause): <think>
+Will: The son: the husband didn't survive 28 days, so took nothing. The tempting answer, the husband's PR, has no interest to claim.
+Hannah: Yes: dying too soon left the husband no interest.
+Will: Now a PR who won't act. The deciding rule: an executor can't renounce after intermeddling, meaning acts showing an intention to act as executor, like collecting debts or selling assets. Merely arranging the funeral or securing property isn't intermeddling.
+Hannah: What's the alternative to renouncing?
+Will: Power reserved: where some executors prove and others don't want to act now, those proving take the grant with power reserved to the others, who can apply later. They must be given notice, and the application must say so, unless a district judge or registrar dispenses with it.
+Hannah: Can someone entitled to administration have power reserved?
+Will: Never; but unlike an executor, they can renounce despite intermeddling, at any time before the grant.
+Hannah (summing up): Intermeddling bars an executor's renunciation but not power reserved; an administrator can renounce despite intermeddling, but never reserve power.
+Will: Right: intermeddling binds executors only.
+## Block 6: Reporting to HMRC and paying IHT before the grant
+Hannah: Before IHT, a question on a PR who won't act. Co-executor Mo sold estate shares but wants out, keeping the option to act later; Nell proves. What can Mo do?
+Will (scenario pause): <think>
+Will: Have power reserved. The tempting answer is renouncing, but selling shares is intermeddling, which bars it.
+Hannah: Correct: Mo has power reserved while Nell proves.
+Will: Now IHT before the grant. The deciding rule: unless the estate is excepted, the PRs must submit the IHT400 and pay the IHT on non-instalment property, and any instalments due, before applying.
+Hannah: And what does an excepted estate file instead?
+Will: No IHT400: its figures go in the probate application. A low-value estate's gross value is within the IHT threshold. An exempt one's gross value is at most £3 million. Its net value, after only spouse and charity exemptions, must be within the nil rate band. Both tests count lifetime gifts of the 7 years before death. The trap: low-value is gross, not net. And a life policy payable to the estate can't fund the tax: the insurer pays only PRs with a grant.
+Hannah (summing up): Unless excepted, the IHT account and tax due on delivery come before the grant; an estate policy can't fund it.
+Will: Yes: unless excepted, the account and the tax due on delivery come first, and the estate policy waits.
+## Block 7: Applying for the grant: the grant, the form and the contents
+Hannah: Before applying for the grant, a question on IHT. Pat and his wife are long-term UK residents; he made no lifetime gifts and leaves her his whole estate, over the threshold but under £3 million. Does his PR need an IHT400?
+Will (scenario pause): <think>
+Will: No: the spouse exemption makes it exempt excepted. The tempting full account forgets that the threshold only rules out low-value.
+Hannah: Right: exempt excepted, though not low-value.
+Will: Now which grant, the deciding rule: probate where an executor proves, even on a partial intestacy; administration with the will annexed where there's a valid will but no proving executor; and letters of administration on a total intestacy.
+Hannah (summing up): An executor proving means probate; a valid will without one, administration with the will annexed; a total intestacy, letters of administration.
+Will: True: the will and a proving executor decide the grant.
+## Block 8: Completing the application: documents and fees
+Hannah: Before the documents, a question on choosing the grant. Xena's will names her brother as executor, but he died before her. Which grant issues?
+Will (scenario pause): <think>
+Will: Administration with the will annexed. The tempting answer, probate, needs a proving executor.
+Hannah: That's right: with no proving executor, the will is annexed.
+Will: Now the documents, and the deciding rule: lodge the original will and any codicils, not a photocopy. If the original is lost or unavailable, a copy or reconstruction is proved only by a district judge's or registrar's order, on evidence that it existed after the death or rebutting the presumption of revocation.
+Hannah (summing up): Lodge the original will and codicils; a lost original's copy needs a district judge's or registrar's order.
+Will: Yes: the original goes in, or a copy by order.
+## Block 9: Affidavit evidence: execution, alterations, a missing will and destruction
+Hannah: Before affidavit evidence, a question on documents. Wes's original will is lost; his solicitor has a copy. Can the executor simply lodge it?
+Will (scenario pause): <think>
+Will: Not on its own. The tempting answer is yes, but a copy is proved only by a district judge's or registrar's order.
+Hannah: Yes: the copy needs that order first.
+Will: Now alterations, the deciding rule: an unattested alteration is presumed made after execution. That's rebuttable by evidence it was made before, and then it's valid as part of the will.
+Hannah: What if an invalid alteration covers the original words?
+Will: If they're still apparent, readable by natural means like a magnifying glass, without physical interference or chemical means, probate is granted with them.
+Hannah: And a will that can't be found?
+Will: If one last known to be in the testator's possession can't be found at death, or is found torn or mutilated, it's presumed destroyed by them to revoke it. That's rebuttable, and it doesn't arise where someone else, like a solicitor, held it.
+Hannah (summing up): Unattested alterations are presumed made after execution, and a missing will the testator held is presumed revoked, both rebuttably.
+Will: Correct: both presumptions yield to evidence.
+## Block 10: PRs and the grant: authority, the three grants and the solicitor's role
+Hannah: Before authority, a question on alterations. A legacy in Yara's will is crossed out, with a bigger sum written above, unsigned; the original is still legible, and nothing shows when the change was made. What does the legatee take?
+Will (scenario pause): <think>
+Will: The original legacy, since the change is presumed late. The tempting answer is the bigger figure, but an unexecuted later change has no effect.
+Hannah: Yes: the legible original stands.
+Will: Now authority, the deciding rule: an executor's authority comes from the will at death, so they can act before the grant; an administrator's comes only from the grant, so a claim started before it is a nullity.
+Hannah: Who is the solicitor's client in an administration?
+Will: The PRs jointly, not the beneficiaries: confidentiality is owed to the PRs, and beneficiaries get information through them, though residuary beneficiaries can see the estate accounts.
+Hannah (summing up): Executors draw authority from the will at death, administrators only from the grant; the client is the PRs.
+Will: Right: will for executors, grant for administrators.
+## Block 11: Assets without a grant and property outside the succession estate
+Hannah: Before assets without a grant, a question on authority. Zane, entitled to administer his mother's estate, sues her debtor before any grant. Is that valid?
+Will (scenario pause): <think>
+Will: No, it's a nullity. The tempting answer is yes, as an executor could, but an administrator's authority comes only from the grant.
+Hannah: Yes: without a grant, Zane had no authority.
+Will: Now assets without a grant. The deciding rule: property passing outside the estate needs no grant. The four main kinds are a joint tenancy share, a life policy written in trust, nominated or discretionary pension death benefits, and trust property.
+Hannah: Within the estate, what needs no grant?
+Will: Small payments: listed bodies, like National Savings or a friendly society, may pay up to £5,000 per asset without one. Above it, a grant is needed for the whole sum.
+Hannah (summing up): Property outside the estate needs no grant; inside it, small payments up to £5,000 per asset may be made without one.
+Will: Yes: outside, no grant; inside, a listed small payment up to £5,000 per asset may be made without one.
+## Block 12: Outside the sessions: paying debts, protecting PRs and caveats
+Hannah: Before debts, a question mixing IHT and assets. Abe had a policy payable to his estate and one in trust for his daughter. Which can fund pre-grant IHT?
+Will (scenario pause): <think>
+Will: The trust policy, which is outside the estate. The tempting answer is the estate policy, but its insurer pays only PRs with a grant.
+Hannah: Yes: the trust policy, not the estate's.
+Will: Now paying debts. The deciding rule: follow the will; otherwise, a solvent estate's unsecured debts come from undisposed-of property, then residue after a fund for pecuniary legacies, then property given to pay debts.
+Hannah: And after those three?
+Will: Property charged with debts, then the pecuniary legacy fund, and last, specific gifts, rateably.
+Hannah (summing up): With the will silent, a solvent estate's unsecured debts fall on specific gifts only as a last resort.
+Will: Right: for unsecured debts, specific gifts go last.
+## Recap
+Hannah: Last question, on debts. Raj's solvent estate has unsecured debts more than his residue but less than his residue and cash legacy together; he left his car to Ann, cash to Ben and residue to Cy. Who bears the debts?
+Will (scenario pause): <think>
+Will: Cy's residue first, then Ben's legacy, and Ann keeps the car. The tempting answer is that all three abate rateably, but that isn't the order.
+Hannah: Yes: residue, then legacy, specific gifts last.
+Will: Now the quick-fire round.
+Hannah: What's the summary for securing the estate?
+Will (quick-fire pause): <think>
+Will: Failing to secure makes PRs personally liable for a loss, unless the court relieves an honest, reasonable PR who ought fairly to be excused.
+Hannah: What's the summary for joint bank accounts?
+Will (quick-fire pause): <think>
+Will: Survivorship takes a joint account, unless the deceased paid in everything and added the other only for convenience; then the estate may take it.
+Hannah: What's the summary for a proving executor's death?
+Will (quick-fire pause): <think>
+Will: The chain of representation runs only through proving executors; once it breaks, it's de bonis non.
+Hannah: What's the summary for who's entitled to administer?
+Will (quick-fire pause): <think>
+Will: Someone lower takes alone only once everyone above is cleared off or passed over; on intestacy, a spouse must survive 28 days.
+Hannah: What's the summary for a PR who won't act?
+Will (quick-fire pause): <think>
+Will: Intermeddling bars an executor's renunciation but not power reserved; an administrator can renounce despite intermeddling, but never reserve power.
+Hannah: What's the summary for IHT before the grant?
+Will (quick-fire pause): <think>
+Will: Unless excepted, the IHT account and tax due on delivery come before the grant; an estate policy can't fund it.
+Hannah: What's the summary for choosing the grant?
+Will (quick-fire pause): <think>
+Will: An executor proving means probate; a valid will without one, administration with the will annexed; a total intestacy, letters of administration.
+Hannah: What's the summary for lodging the will?
+Will (quick-fire pause): <think>
+Will: Lodge the original will and codicils; a lost original's copy needs a district judge's or registrar's order.
+Hannah: What's the summary for affidavit evidence?
+Will (quick-fire pause): <think>
+Will: Unattested alterations are presumed made after execution, and a missing will the testator held is presumed revoked, both rebuttably.
+Hannah: What's the summary for a PR's authority and the client?
+Will (quick-fire pause): <think>
+Will: Executors draw authority from the will at death, administrators only from the grant; the client is the PRs.
+Hannah: What's the summary for assets without a grant?
+Will (quick-fire pause): <think>
+Will: Property outside the estate needs no grant; inside it, small payments up to £5,000 per asset may be made without one.
+Hannah: What's the summary for paying debts?
+Will (quick-fire pause): <think>
+Will: With the will silent, a solvent estate's unsecured debts fall on specific gifts only as a last resort.
+Hannah: And in one sentence, what decides most of the workshop?
+Will: The grant goes to whoever ranks first once those above are cleared off or passed over, comes after the IHT account and the tax due on delivery unless the estate is excepted, and covers only the succession estate.

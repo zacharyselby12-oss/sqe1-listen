@@ -1,0 +1,292 @@
+---
+id: wae-ws05-rev-v1
+unit: u-bpp-WAE-05
+guide_hash: 9b413b89e8
+made: 2026-12-02T12:44:16+00:00
+kind: revision
+title: WAE WS05 · Revision · 18 min
+map:
+- Collecting in the assets
+- Payment of debts and expenses: burden, order, secured debts, marshalling
+- Choice of assets for sale
+- Income tax and CGT: the deceased's final position, the estate in administration, tax efficiency
+- Distributions to beneficiaries: order, timing, abatement, appropriation, receipts
+- Estate accounts and after-discovered assets
+- Duties of personal representatives
+- Powers of personal representatives
+- PRs' liability for breach of duty (devastavit) and removal
+- Protection of PRs against personal liability
+recap:
+- Recover debts by reasonable means and set a beneficiary's debt off against his share; only the PRs instruct the firm.
+- Charged property bears its own debt unless a will, deed or other document shows a contrary intention about the charge; insolvency follows the statutory order.
+- Sell under the will or the statutory order, weighing tax, speed and wishes; appropriating with the beneficiary's consent instead of selling can save CGT.
+- PRs pay basic-rate income tax on all estate income unless its total for the tax year is £500 or less; a beneficiary who takes an asset takes over its probate value.
+- Wait for the 1975 Act protection before distributing, and pay a minor's gift only against a good receipt, never to the minor direct unless the will allows it.
+- Approval releases the PRs from further liability to account, but a later asset goes under the same grant, with any corrective IHT account within 6 months of discovery.
+- Unauthorised self-dealing can be set aside however fair the price, and an unauthorised profit is accounted for in full.
+- Charging needs a will power, the court, or, for a professional who isn't the sole PR, every co-PR's written agreement; land needs all the proving PRs or a court order.
+- A PR answers for their own breach, including failing to monitor a co-PR, but not for market falls after acting reasonably.
+- A section twenty-seven notice covers only unknown claimants, and a Benjamin order a known beneficiary who can't be found.
+summary: PRs are personally liable for loss their breach causes, so they pay debts from the right property, distribute only after the protective waits and searches, and pay only those entitled.
+invented:
+- Sam
+guide_only:
+- P:WE-11.1.1-01 (area 1: left to the guide for length)
+- P:WE-11.1.3-01 (area 1: left to the guide for length)
+- D2.5 (area 1: left to the guide for length)
+- P:WE-11.1.3-04 (area 1: left to the guide for length)
+- P:WE-11.1.4-01 (area 1: left to the guide for length)
+- D2.0 (area 1: left to the guide for length)
+- D2.1 (area 1: left to the guide for length)
+- P:WE-11.1.5-01 (area 2: left to the guide for length)
+- P:WE-11.1.5-02 (area 2: left to the guide for length)
+- D3.7 (area 2: left to the guide for length)
+- D0.2 (area 2: left to the guide for length)
+- P:WE-9-05 (area 2: left to the guide for length)
+- P:WE-11.1.5-05 (area 2: left to the guide for length)
+- D3.3 (area 2: left to the guide for length)
+- D3.0 (area 2: left to the guide for length)
+- D3.8 (area 2: left to the guide for length)
+- P:WE-11.3-02 (area 3: left to the guide for length)
+- P:WE-11.3-04 (area 3: left to the guide for length)
+- P:WE-13-01 (area 4: left to the guide for length)
+- P:WE-15.1-01 (area 4: left to the guide for length)
+- D4.6 (area 4: left to the guide for length)
+- P:WE-15.1-03 (area 4: left to the guide for length)
+- P:WE-15.1-02 (area 4: left to the guide for length)
+- P:WE-11.1.3-02 (area 4: left to the guide for length)
+- P:NEW-WE-A-B-06 (area 4: left to the guide for length)
+- P:NEW-WE-A-B-05 (area 4: left to the guide for length)
+- P:WE-15.1-07 (area 4: left to the guide for length)
+- D5.0 (area 4: left to the guide for length)
+- P:WE-15.1-08 (area 4: left to the guide for length)
+- D5.2 (area 4: left to the guide for length)
+- D12.14 (area 4: left to the guide for length)
+- D5.3 (area 4: left to the guide for length)
+- P:WE-15.2-04 (area 4: left to the guide for length)
+- P:WE-15.2-02 (area 4: left to the guide for length)
+- P:WE-11.1.6-01 (area 5: left to the guide for length)
+- P:WE-11.1.7-04 (area 5: left to the guide for length)
+- P:WE-11.1.6-03 (area 5: left to the guide for length)
+- P:WE-11.4-02 (area 5: left to the guide for length)
+- P:WE-6.1-07 (area 5: left to the guide for length)
+- P:WE-11.4-01 (area 5: left to the guide for length)
+- D7.5 (area 5: left to the guide for length)
+- P:WE-12.1-01 (area 5: left to the guide for length)
+- P:WE-11.1.4-04 (area 5: left to the guide for length)
+- P:WE-6.1-03 (area 5: left to the guide for length)
+- P:WE-11.3-03 (area 5: left to the guide for length)
+- P:WE-11.1.6-04 (area 5: left to the guide for length)
+- P:WE-11.1.7-01 (area 6: left to the guide for length)
+- P:WE-11.1.7-03 (area 6: left to the guide for length)
+- P:WE-11.4-05 (area 6: left to the guide for length)
+- P:WE-9-01 (area 7: left to the guide for length)
+- P:WE-10.6-01 (area 7: left to the guide for length)
+- P:WE-10.7.1-02 (area 7: left to the guide for length)
+- P:WE-11.1.7-02 (area 7: left to the guide for length)
+- P:WE-11.1.1-02 (area 7: left to the guide for length)
+- P:WE-11.1.2-04 (area 7: left to the guide for length)
+- D10.2 (area 7: left to the guide for length)
+- D11.0 (area 7: left to the guide for length)
+- D11.1 (area 7: left to the guide for length)
+- P:WE-9-02 (area 7: left to the guide for length)
+- P:WE-9-03 (area 7: left to the guide for length)
+- P:WE-9-04 (area 7: left to the guide for length)
+- P:WE-9-06 (area 7: left to the guide for length)
+- P:NEW-BLP-B-WE-C-06 (area 7: left to the guide for length)
+- P:WE-7.1-10 (area 8: left to the guide for length)
+- P:WE-11.1.2-01 (area 8: left to the guide for length)
+- D12.0 (area 8: left to the guide for length)
+- D12.1 (area 8: left to the guide for length)
+- P:WE-3.1.2-03 (area 8: left to the guide for length)
+- D13.2 (area 8: left to the guide for length)
+- P:WE-11.1.2-02 (area 8: left to the guide for length)
+- D12.5 (area 8: left to the guide for length)
+- P:WE-7.2-05 (area 8: left to the guide for length)
+- D20.1 (area 8: left to the guide for length)
+- P:WE-11.1.1-04 (area 9: left to the guide for length)
+- D16.2 (area 9: left to the guide for length)
+- D14.2 (area 9: left to the guide for length)
+- D15.0 (area 9: left to the guide for length)
+- D15.1 (area 9: left to the guide for length)
+- P:WE-3.2-03 (area 9: left to the guide for length)
+- P:WE-11.2.4-05 (area 9: left to the guide for length)
+- P:WE-11.1.4-03 (area 10: left to the guide for length)
+- P:WE-11.2.1-01 (area 10: left to the guide for length)
+- P:WE-11.2.1-02 (area 10: left to the guide for length)
+- P:WE-11.2.4-01 (area 10: left to the guide for length)
+- P:WE-11.2.1-04 (area 10: left to the guide for length)
+- P:WE-11.2.2-04 (area 10: left to the guide for length)
+- P:WE-11.2.2-03 (area 10: left to the guide for length)
+- P:WE-11.2.3-01 (area 10: left to the guide for length)
+- P:WE-11.2.3-02 (area 10: left to the guide for length)
+- P:WE-11.2.3-03 (area 10: left to the guide for length)
+- P:WE-11.2.3-04 (area 10: left to the guide for length)
+- P:WE-11.2.4-02 (area 10: left to the guide for length)
+- D17.1 (area 10: left to the guide for length)
+- D16.6 (area 10: left to the guide for length)
+- D17.2 (area 10: left to the guide for length)
+- add:9 (area 8: left to the guide for length)
+- add:10 (area 4: left to the guide for length)
+- add:14 (area 4: left to the guide for length)
+- add:15 (area 4: left to the guide for length)
+- add:16 (area 4: left to the guide for length)
+- add:17 (area 3: left to the guide for length)
+- add:20 (area 10: left to the guide for length)
+---
+## Map
+Will: What do PRs do after the grant, and how do they stay safe? Ten areas, in four groups: getting in the estate and paying what it owes; tax during the administration; distributing and closing the estate; and the PRs' duties, powers, liability and protection.
+Hannah: First, a warm-up from applying for a grant. An executor arranges the funeral and locks up the house. Can she still renounce, or has she intermeddled?
+Will (scenario pause): <think>
+Will: She can: securing property or arranging the funeral isn't intermeddling. The tempting answer is that any act ties her in, but only acts showing an intention to act as executor do.
+Hannah: Good: caretaking leaves her free.
+## Block 1: Collecting in the assets
+Will: Now, collecting in the assets. Debts owed to the estate must be recovered by reasonable means, and a beneficiary's own debt may be set off against his entitlement. But a debt the will releases is a gift to the debtor.
+Hannah: Which of the deceased's own claims survive him?
+Will: Causes of action subsisting at death survive for or against the estate, except defamation. But a bereavement damages claim doesn't survive, and the estate can't recover exemplary damages, or loss of income for any period after death.
+Hannah: Who instructs the firm about the estate's money?
+Will: The PRs, because they're the client, so a beneficiary is a third party, unless the firm acts for him separately.
+Hannah (summing up): Recover debts by reasonable means and set a beneficiary's debt off against his share; only the PRs instruct the firm.
+Will: Yes: set-off, and the PRs as client.
+## Block 2: Payment of debts and expenses: burden, order, secured debts, marshalling
+Hannah: Before payment of debts, a question on collecting in. A residuary beneficiary asks the firm for an interim payment. Can it pay on her say-so?
+Will (scenario pause): <think>
+Will: No: only on the PRs' instructions. The tempting answer is that the money is hers anyway, but she's a third party.
+Hannah: Agreed: the PRs instruct, never the beneficiary.
+Will: Now payment of debts and expenses. An estate is solvent if the assets pay all expenses, debts and liabilities in full; whether the legacies can be paid is irrelevant. If it's insolvent, secured creditors may rely on their security, and the rest is paid in the statutory order of debts.
+Hannah: In a solvent estate, who bears a mortgage on a house left to someone?
+Will: A debt charged on property is borne primarily by that property, unless the deceased signified a contrary intention by will, deed or other document. A general direction to pay debts from residue isn't enough, unless it refers, expressly or by necessary implication, to the charge.
+Hannah (summing up): Charged property bears its own debt unless a will, deed or other document shows a contrary intention about the charge; insolvency follows the statutory order.
+Will: Yes: the charge follows its property.
+## Block 3: Choice of assets for sale
+Hannah: Before choosing assets for sale, a question on debts. A mortgaged flat goes to Sam, and the will says debts come from residue. Who bears the mortgage?
+Will (scenario pause): <think>
+Will: Sam takes the flat subject to it. The tempting answer is residue, but a general debts direction doesn't refer to the charge.
+Hannah: Got it: the words must aim at the mortgage.
+Will: Now the choice of assets for sale. PRs can sell any estate asset to raise money, and a sole PR can give a valid receipt for the proceeds of land, unlike a sole trustee. They follow the will, or otherwise the statutory order. Within a category, they weigh three things: tax, ease and speed of sale, and the beneficiaries' wishes.
+Hannah: Is selling always the best route?
+Will: No: appropriating an asset to a beneficiary, with consent, instead of selling can save CGT, as he sells using his own exemption and rate.
+Hannah (summing up): Sell under the will or the statutory order, weighing tax, speed and wishes; appropriating with the beneficiary's consent instead of selling can save CGT.
+Will: Yes: the order first, then tax, and consent to appropriate.
+## Block 4: Income tax and CGT: the deceased's final position, the estate in administration, tax efficiency
+Hannah: Before income tax and CGT, a question mixing both. Shares stand above probate value, and neither the PRs nor the basic-rate beneficiary has any exemption left. Should the PRs sell, or transfer them?
+Will (scenario pause): <think>
+Will: Transfer them, so he sells at his lower rate. The tempting answer is to sell, but then the PRs' higher rate applies.
+Hannah: Nice: with no exemptions left, the lower rate wins.
+Will: Now income tax and CGT. Bank interest credited after death is all estate income, with no apportionment.
+Hannah: How are the PRs taxed on estate income?
+Will: At basic rates, with no allowances and never a higher rate. But there's a cliff edge. The limit is £500 of total income in a tax year, ignoring ISA income. At or below it, the PRs pay no income tax, and beneficiaries aren't taxed on distributions of it. Above it, all of it is taxable, not just the excess.
+Hannah: And if they transfer an asset instead of selling it?
+Will: The transfer isn't a disposal, and the beneficiary is treated as acquiring it at the date of death at its probate value. So his later gain runs from probate value, not the value at transfer. But if the PRs sell and distribute cash, the gain is theirs.
+Hannah (summing up): PRs pay basic-rate income tax on all estate income unless its total for the tax year is £500 or less; a beneficiary who takes an asset takes over its probate value.
+Will: Yes: the cliff edge, and probate value.
+## Block 5: Distributions to beneficiaries: order, timing, abatement, appropriation, receipts
+Hannah: Before distributions to beneficiaries, a question on estate income. Interest is credited just after the death. Is it the deceased's income, or the estate's?
+Will (scenario pause): <think>
+Will: The estate's, all of it. The tempting answer is to apportion it at the death, but there's no apportionment.
+Hannah: Neat: the crediting date decides.
+Will: Now distributions to beneficiaries. PRs can't be compelled to distribute before one year from death. Unpaid pecuniary legacies then carry interest, unless the will says otherwise.
+Hannah: How do 1975 Act claims affect the timing?
+Will: A claim must be made within 6 months of the first grant. A later claim needs the court's permission. PRs who distribute after that are protected if a late claim is allowed, but not against an in-time claim, issued but not yet served.
+Hannah: How long can service of that claim take?
+Will: Up to 4 months after issue, so the ideal wait is 10 months after the grant.
+Hannah: Who gives a good receipt for a minor's gift?
+Will: Not the minor. Unless the will allows payment to the minor or a parent, the PRs pay a parent or guardian, appoint trustees for the share, or hold the gift on trust until 18. Paying the minor direct doesn't discharge them.
+Hannah (summing up): Wait for the 1975 Act protection before distributing, and pay a minor's gift only against a good receipt, never to the minor direct unless the will allows it.
+Will: Right: wait, then pay against a good receipt, and the minor only if the will allows.
+## Block 6: Estate accounts and after-discovered assets
+Hannah: Before estate accounts, a question on receipts. Finn, aged 16, is left a legacy, and the will has no receipts clause. Can the PRs pay him direct?
+Will (scenario pause): <think>
+Will: No: a minor can't give a good receipt. The tempting answer is that sixteen is old enough, but only a will clause allowing receipt at 16 makes it so.
+Hannah: Clear: without the clause, his signature discharges nobody.
+Will: Now estate accounts and after-discovered assets. They go for approval by the residuary beneficiaries, and their signing releases the PRs from further liability to account. But the duty to administer goes on: a new asset is administered under the existing grant, with no fresh grant.
+Hannah: And if the IHT account proves wrong?
+Will: If it's defective in a material respect, they deliver a corrective account within 6 months of the discovery, and pay any extra IHT or claim a repayment.
+Hannah: What about an excepted estate, for a death on or after 1 January 2022?
+Will: HMRC has 60 days from the grant to require an account. Without that notice, the PRs are automatically discharged from further IHT, unless information was false or incomplete, or later property takes the estate outside the conditions. Then they deliver an account within 6 months of discovering it.
+Hannah (summing up): Approval releases the PRs from further liability to account, but a later asset goes under the same grant, with any corrective IHT account within 6 months of discovery.
+Will: Yes: accounts close, the duty doesn't.
+## Block 7: Duties of personal representatives
+Hannah: Before PRs' duties, a question on excepted estates. HMRC sent no notice, but the PRs then find property taking the estate outside the conditions. Are they still discharged?
+Will (scenario pause): <think>
+Will: No, so they must deliver an account. The tempting answer is that the automatic discharge is final, but it's conditional.
+Hannah: Clear: later property reopens it.
+Will: Now the duties of personal representatives. An executor can take protective steps before the grant, but a would-be administrator has no authority until the grant.
+Hannah: What do the fiduciary rules forbid?
+Will: A PR who buys estate property is self-dealing: any beneficiary can set the sale aside, however fair the price. Buying a beneficiary's own interest is fair-dealing, and it stands with full disclosure and a fair price. And an unauthorised profit from the position is accounted for in full: good faith is no defence.
+Hannah: Can either purchase ever stand?
+Will: Either purchase stands, though, if the will, the court or the fully informed consent of all the beneficiaries authorised it.
+Hannah (summing up): Unauthorised self-dealing can be set aside however fair the price, and an unauthorised profit is accounted for in full.
+Will: Yes: no unauthorised self-dealing, and no unauthorised profit.
+## Block 8: Powers of personal representatives
+Hannah: Before PRs' powers, a question on fiduciary rules. An executor shows her brother the full figures, then buys his residuary share at an independent valuation. Can their sister undo it?
+Will (scenario pause): <think>
+Will: No: that's fair-dealing, saved by disclosure and a fair price. The tempting answer is self-dealing, but she bought his interest.
+Hannah: Agreed: buying his interest openly and at value survives.
+Will: Now the powers of personal representatives. To charge, a sole professional or lay PR needs an express power in the will, or the court's inherent jurisdiction. An unpaid lay PR recovers only expenses properly incurred, never pay for their time, even if they turned down paid work.
+Hannah: With two PRs, can one of them act alone?
+Will: For personal property, yes: any one can sell or give a receipt, as their authority is joint and several, though shares registered in their joint names need them all. For land, all the proving PRs must join in, or get a court order.
+Hannah (summing up): Charging needs a will power, the court, or, for a professional who isn't the sole PR, every co-PR's written agreement; land needs all the proving PRs or a court order.
+Will: Yes: authority to charge, and everyone, or the court, for land.
+## Block 9: PRs' liability for breach of duty (devastavit) and removal
+Hannah: Before liability for breach, a question on charging. A solicitor is sole executor with no charging clause, and spends forty hours and £200 on travel. What can he take?
+Will (scenario pause): <think>
+Will: Only the £200 of travel. The tempting answer is a reasonable fee, but statutory remuneration needs a co-PR's written agreement, which a sole PR can't have.
+Hannah: That's it: expenses back, time unpaid.
+Will: Now PRs' liability for breach of duty, devastavit, and removal. For the deceased's own debts, liability is limited to the estate's assets. But a PR who lets assets lose value through unreasonable delay or neglect is liable for devastavit, though not for falls from market movement where he acted reasonably.
+Hannah: Is a PR liable for a co-PR's breach?
+Will: Only where they made no reasonable effort to monitor the co-PR; otherwise, each is liable for their own breach.
+Hannah: And how long do claimants have to sue?
+Will: For a share of the estate, 12 years from when the right accrued. For an honest breach of trust, it's 6 years from accrual, normally the breach. There's no time limit for fraud, or for recovering property the PR has kept. For a future interest, time runs only once it falls into possession.
+Hannah (summing up): A PR answers for their own breach, including failing to monitor a co-PR, but not for market falls after acting reasonably.
+Will: Yes: own breach, not the market.
+## Block 10: Protection of PRs against personal liability
+Hannah: Before protection of PRs, a question on limitation. A fund is held for A for life and then for B, an adult. It is lost by negligence, and A dies years later. When does B's time start?
+Will (scenario pause): <think>
+Will: At A's death, when B's interest falls into possession. The tempting answer is six years from the breach, but a future interest's time can't run before possession.
+Hannah: Clear: possession starts the clock.
+Will: Now protection of PRs against personal liability. A section twenty-seven notice protects them against claimants they don't know about. It must allow at least 2 months for claims. But it never covers claims the PRs know about, even if the claimant doesn't respond to the advert, so a forgotten known claim isn't protected.
+Hannah: Can a late claimant still reach the property?
+Will: Yes: he can follow it into any recipient except a purchaser, including a PR who took as beneficiary.
+Hannah: What about a beneficiary they know of but can't find?
+Will: Section twenty-seven doesn't cover him, but after full enquiries, with no reasonable prospect of finding him without disproportionate cost or delay, a Benjamin order lets them distribute as if he were dead, which protects them. If he reappears, he can recover from the beneficiaries who received his share, but not from the PRs.
+Hannah (summing up): A section twenty-seven notice covers only unknown claimants, and a Benjamin order a known beneficiary who can't be found.
+Will: Yes: unknowns by notice, the missing by order.
+## Recap
+Hannah: Last, a question on protection. After a proper notice and the wait, the PRs distribute, and then a creditor they never knew of appears. Can he sue the PRs, or must he follow the property?
+Will (scenario pause): <think>
+Will: He follows the property into the recipients' hands. The tempting answer is to sue the PRs, but the notice protects them against claims they had no notice of.
+Hannah: That's the point: the PRs are safe, but the property isn't.
+Will: Yes: safe PRs, traceable property. Now the quick-fire round.
+Hannah: What's the summary for collecting in?
+Will (quick-fire pause): <think>
+Will: Recover debts by reasonable means and set a beneficiary's debt off against his share; only the PRs instruct the firm.
+Hannah: What's the summary for paying debts?
+Will (quick-fire pause): <think>
+Will: Charged property bears its own debt unless a will, deed or other document shows a contrary intention about the charge; insolvency follows the statutory order.
+Hannah: What's the summary for choosing what to sell?
+Will (quick-fire pause): <think>
+Will: Sell under the will or the statutory order, weighing tax, speed and wishes; appropriating with the beneficiary's consent instead of selling can save CGT.
+Hannah: What's the summary for income tax and CGT?
+Will (quick-fire pause): <think>
+Will: PRs pay basic-rate income tax on all estate income unless its total for the tax year is £500 or less; a beneficiary who takes an asset takes over its probate value.
+Hannah: What's the summary for distributions?
+Will (quick-fire pause): <think>
+Will: Wait for the 1975 Act protection before distributing, and pay a minor's gift only against a good receipt, never to the minor direct unless the will allows it.
+Hannah: What's the summary for estate accounts?
+Will (quick-fire pause): <think>
+Will: Approval releases the PRs from further liability to account, but a later asset goes under the same grant, with any corrective IHT account within 6 months of discovery.
+Hannah: What's the summary for the PRs' duties?
+Will (quick-fire pause): <think>
+Will: Unauthorised self-dealing can be set aside however fair the price, and an unauthorised profit is accounted for in full.
+Hannah: What's the summary for the PRs' powers?
+Will (quick-fire pause): <think>
+Will: Charging needs a will power, the court, or, for a professional who isn't the sole PR, every co-PR's written agreement; land needs all the proving PRs or a court order.
+Hannah: What's the summary for liability for breach?
+Will (quick-fire pause): <think>
+Will: A PR answers for their own breach, including failing to monitor a co-PR, but not for market falls after acting reasonably.
+Hannah: What's the summary for protecting the PRs?
+Will (quick-fire pause): <think>
+Will: A section twenty-seven notice covers only unknown claimants, and a Benjamin order a known beneficiary who can't be found.
+Hannah: And the whole workshop in one sentence: what decides most of its questions?
+Will: PRs are personally liable for loss their breach causes, so they pay debts from the right property, distribute only after the protective waits and searches, and pay only those entitled.
