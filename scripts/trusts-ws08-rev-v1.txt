@@ -1,0 +1,248 @@
+---
+id: trusts-ws08-rev-v1
+unit: u-bpp-Trusts-08
+guide_hash: 26279300a0
+made: 2026-12-02T08:46:10+00:00
+kind: revision
+title: Trusts WS08 · Revision · 24 min
+map:
+- Formalities for declaring a trust
+- Constitution and the rule in Milroy v Lord
+- Exceptions to Milroy v Lord
+- Automatic resulting trusts
+- Presumed resulting trusts and the presumption of advancement
+- Common intention constructive trusts: scope and express declarations
+- Joint names cases
+- Sole name cases
+- Quantifying the shares and imputation
+recap:
+- A lifetime trust of personal property needs no formality; a lifetime trust of land needs signed writing, or it's unenforceable, not void.
+- A valid self-declaration, with signed writing for land, constitutes the trust at once; otherwise volunteers can't enforce it until legal title reaches the trustee, barring an exception.
+- Equity won't help a volunteer unless an exception applies: for example, the transferor did everything in his power, or the donee became executor with the donor's present intention of an immediate gift of specific property continuing unchanged until death.
+- A failed express trust results to the settlor whatever he intended; a surplus results to contributors only if the purpose was the gift's reason.
+- Outside the home, advancement presumes a gift from a father, or anyone in a parent's place, to a child; from a husband to his wife; or from a fiance to his fiancee. Actual intention at the time rebuts it.
+- Signed writing declaring the beneficial interests is conclusive whatever the contributions, unless it's set aside, rectified, varied or affected by proprietary estoppel.
+- In joint names, shares are equal unless a different common intention is proved from the whole course of dealing, which is unusual.
+- In sole name, the non-owner needs an actual common intention, express or inferred but never imputed, and detrimental reliance on it.
+- Shares follow any actual intention about size; failing that, the court imputes a fair share, which needn't match contributions.
+summary: Most questions turn on whether legal title reached the trustee, whether actual intention rebuts a presumption, and whether an actual common intention, relied on detrimentally, gives an interest in a sole-name home.
+invented:
+- Nell
+- Olu
+- Priya
+- Tom
+- Grace
+- Dev
+- Ben
+- Cara
+- Dan
+- Eve
+- Fay
+- Gus
+- Ivy
+- Hal
+guide_only:
+- P:TR-1.3-09 (fortuitous vesting: not yet checked, so not in the checked guide text)
+- P:TR-1.4.2-05 (administrator under an intestacy, and why it is doubted: not yet checked; the checked line on Re James is said)
+- P:TR-4.1-06 (contract payments, anonymous and identifiable donations: not yet checked, so not in the checked guide text)
+- P:TR-1.4.1-03 (when the transferor of registered land has done everything in his power: left for the reading, for time)
+- P:TR-4.2-11 (where the resulting trust is still used: left for the reading, for time; the sole name look-alike line touches it)
+- P:TR-4.2-04 (voluntary transfers of land and the statute's effect: left for the reading, for time)
+- P:TR-5.1.3-02 (Rosset and the later widening to indirect contributions: left for the reading, for time)
+- P:TR-5.1.2-08 (an express agreement on the size of the shares, and later variation: left for the reading, for time)
+---
+## Map
+Will: Today's question: when is property held on trust, and for whom? Nine areas in three groups. First, declaring and constituting a trust: formalities, constitution, and the exceptions to Milroy v Lord.
+Hannah: What are the other two groups?
+Will: Resulting trusts, automatic and presumed; then common intention constructive trusts: express declarations, joint names, sole name, and quantifying shares.
+Hannah: First, a warm-up on purpose trusts: Nell leaves money on trust to promote tidy gardens, a non-charitable purpose. Is the trust valid?
+Will (scenario pause): <think>
+Will: Generally not: the beneficiary principle needs a beneficiary to enforce it, and an abstract purpose has none. A clear purpose is tempting, but nobody could enforce it.
+Hannah: That's it: no beneficiary to enforce it, so it's generally void.
+## Block 1: Formalities for declaring a trust
+Will: First, formalities for declaring a trust. A lifetime trust of personal property, like money, shares or chattels, needs no formality: it can be oral, or inferred from conduct.
+Hannah: And a lifetime trust of land?
+Will: A declaration of trust of land, or an interest in land, must be manifested and proved by writing signed by the settlor. Without it the trust is unenforceable, not void: it exists, but can't be enforced. Resulting, implied and constructive trusts are exempt from the writing requirements.
+Hannah: And a trust created by will?
+Will: The Wills Act, a different regime: in writing, signed by the testator. He signs before two or more witnesses. They're present at the same time, and each then signs or acknowledges in his presence.
+Hannah (summing up): A lifetime trust of personal property needs no formality; a lifetime trust of land needs signed writing, or it's unenforceable, not void.
+Will: Yes: for land, unenforceable, never void.
+## Block 2: Constitution and the rule in Milroy v Lord
+Hannah: Before constitution, a question on formalities: Olu orally declares himself trustee of his cottage for his sister. Can she enforce it?
+Will (scenario pause): <think>
+Will: No: land needs writing signed by Olu, so it's unenforceable, not void. An oral declaration is tempting, but that works only for a lifetime trust of personal property.
+Hannah: Right: a cottage is land, so without Olu's signed writing it's unenforceable.
+Will: Now constitution and the rule in Milroy v Lord. A trust is completely constituted only when the property is vested in the trustee; until then, volunteers, who gave no consideration, can't enforce it.
+Hannah: How does the property become vested?
+Will: A settlor who declares himself trustee constitutes it at once on a valid declaration, with signed writing for land, because he already holds legal title. A third-party trustee must receive legal title by the method the property requires: "I hold these shares for you" works at once; "I'll give them to a friend for you" waits for the transfer.
+Hannah: Which method does each kind of property need?
+Will: Four. Land by deed, plus registration if registered. Certificated shares by a completed stock transfer form and entry in the company's register. Chattels by delivery or deed of gift. An equitable interest by signed writing.
+Hannah: Can a constituted trust be revoked?
+Will: Only if the settlor reserved a power of revocation; otherwise it's irrevocable, and volunteer beneficiaries can enforce it.
+Hannah: And what happens when the transfer fails?
+Will: Equity won't perfect an imperfect gift: a failed transfer to a trustee or donee isn't treated as a declaration of trust by the owner. Nor will equity assist a volunteer: he can't compel the settlor to complete an incompletely constituted trust, or a gift.
+Hannah: What about a covenant to settle?
+Will: A volunteer can't enforce it in equity, and the trustees won't be directed to sue at law for damages for him. But the spouses and their issue are within the marriage consideration, so they aren't volunteers, and can enforce a marriage settlement covenant.
+Hannah: Is there any route at law?
+Will: Possibly, for covenants made on or after 11 May 2000. Under the Contracts (Rights of Third Parties) Act, a named beneficiary may sue at law where the covenant purports to confer a benefit on him.
+Hannah: And a trust of a hoped-for inheritance?
+Will: That's future property: no trust until it's acquired, only a promise a volunteer can't enforce.
+Hannah (summing up): A valid self-declaration, with signed writing for land, constitutes the trust at once; otherwise volunteers can't enforce it until legal title reaches the trustee, barring an exception.
+Will: Yes: it turns on who holds legal title as trustee.
+## Block 3: Exceptions to Milroy v Lord
+Hannah: Before the exceptions to Milroy v Lord, a question on covenants: Priya covenants with trustees to settle shares on her nephew, a volunteer, then refuses. Must the trustees sue for him?
+Will (scenario pause): <think>
+Will: No: he can't enforce it in equity, and the trustees won't be directed to sue for damages for him. Suing through the trustees is tempting, but won't be ordered.
+Hannah: True: the nephew gave nothing, so equity won't help him.
+Will: Now the exceptions to Milroy v Lord. The specification names three: Re Rose, Strong v Bird, and Choithram v Pagarani. Proprietary estoppel can also give a volunteer a remedy.
+Hannah: What does the rule in Re Rose say?
+Will: A gift, or a transfer to trustees, is complete in equity once the transferor has done everything in his power to transfer legal title. The transferee takes the beneficial interest; the transferor holds legal title on constructive trust until registration.
+Hannah: With shares, when has he done everything in his power?
+Will: Once he has executed the stock transfer form and delivered it with the certificate to the transferee or the company; the company's registration is outside his control.
+Hannah: And what if a step is left undone?
+Will: That's the deciding rule. If something remains for the transferor himself to do, say he still holds the signed form, the gift fails and equity won't assist. But a third party's outstanding step, like directors' approval or registration, doesn't stop the rule, because it's outside his power.
+Hannah: Can unconscionability rescue such a gift?
+Will: Sometimes, under Pennington v Waine: even where the transferor hasn't done everything in his power, the gift may be complete where going back on it would be unconscionable. There the signed form wasn't delivered, but the donee was told of the gift, agreed to become a director in reliance, and was told he need do nothing more.
+Hannah: Is that applied broadly?
+Will: No, narrowly: intention to give isn't enough alone. It failed in Zeital v Kaye, where a blank, undated transfer form was handed over but never the share certificate.
+Hannah: And what is the rule in Strong v Bird?
+Will: An imperfect lifetime gift is perfected when the intended donee becomes the donor's executor, because legal title then vests in him on the donor's death. One of several executors is enough; Re James extended it to an administrator, though that's doubted.
+Hannah: What intention must the donor have had?
+Will: A present intention to make an immediate gift of specific property, not a future gift by will. It must continue unchanged until death: selling, using or leaving the property to another breaks it, and the rule fails.
+Hannah (summing up): Equity won't help a volunteer unless an exception applies: for example, the transferor did everything in his power, or the donee became executor with the donor's present intention of an immediate gift of specific property continuing unchanged until death.
+Will: Yes: and unconscionability, under Pennington v Waine, can sometimes save a gift too, but only narrowly.
+## Block 4: Automatic resulting trusts
+Hannah: Before automatic resulting trusts, a question on the exceptions: Tom signs a share transfer form for his niece, keeps it in his desk, and dies. Is the gift complete?
+Will (scenario pause): <think>
+Will: No: delivering it was still Tom's own step, so Re Rose fails. Signing is tempting, but wasn't everything in his power.
+Hannah: Yes: the undelivered form was still his to hand over.
+Will: Now automatic resulting trusts. One arises when an express trust fails wholly or partly, for example for uncertainty of objects, breach of the beneficiary principle, or a contingent interest failing with no gift over. The trustee then holds for the settlor, or his estate; so certain property with uncertain objects goes on resulting trust for him.
+Hannah: When else does it arise, and does it depend on his intention?
+Will: It also arises where the settlor hasn't disposed of the whole beneficial interest, for example an asset held with no beneficiary named for it. It doesn't depend on intention: it arises because the interest has nowhere else to go, even if he meant to part with everything, though in Westdeutsche, Lord Browne-Wilkinson suggested an abandoned interest passes as bona vacantia. The interest returns to the settlor, or after his death passes under his will or intestacy.
+Hannah: And a surplus once a fund's purpose is achieved or fails?
+Will: Where the purpose was the reason for the gift, the surplus is held on resulting trust for the identifiable contributors, in proportion: say a fund for two named people, after both die. Where it was only the donor's motive for an absolute gift, the beneficiary takes it absolutely: say a widow's fund for her daughter's education, once that ends.
+Hannah: And a dissolved unincorporated association's surplus?
+Will: Normally the members at dissolution take it in equal shares, subject to the rules, under the contract-holding theory, not past contributors on resulting trust.
+Hannah: What is a Quistclose trust?
+Will: Money lent for a stated purpose only, not at the borrower's free disposal, is held on trust for the lender if the purpose fails, say where the borrower becomes insolvent first, so the lender isn't left an unsecured creditor.
+Hannah (summing up): A failed express trust results to the settlor whatever he intended; a surplus results to contributors only if the purpose was the gift's reason.
+Will: Right: the interest goes home because it has nowhere else to go.
+## Block 5: Presumed resulting trusts and the presumption of advancement
+Hannah: Before presumed resulting trusts, a question on failure: Grace gives money to trustees for her "good friends", which is too uncertain, meaning to part with it all. Who gets it?
+Will (scenario pause): <think>
+Will: Grace, on an automatic resulting trust, because the trust failed for uncertainty. Her intention to part with it is tempting, but irrelevant.
+Hannah: Got it: nowhere else to go, so back to Grace.
+Will: Now presumed resulting trusts and the presumption of advancement. First ask whether it's a shared family home, because there the common intention constructive trust applies instead.
+Hannah: Outside the home, what's the purchase money rule?
+Will: If A pays all or part of the price of property put into B's name, or into joint names, B is presumed to hold on resulting trust for A, in proportion to A's contribution.
+Hannah: Do later mortgage repayments count?
+Will: No: only contributions to the price at the time of acquisition count: the price, the deposit, or taking on liability under the mortgage loan used to buy.
+Hannah: And what about a transfer for nothing?
+Will: A voluntary transfer of personal property, like shares or money, into another's name raises a presumption of resulting trust for the transferor.
+Hannah: How is the presumption rebutted?
+Will: By evidence of the transferor's actual intention at the time, say a gift or a loan; a loan gives only a personal claim for repayment, not a share.
+Hannah: And the presumption of advancement?
+Will: A transfer or purchase is presumed a gift in three relationships: father to child, including someone standing in place of a parent; husband to wife; and fiance to fiancee.
+Hannah: Who isn't covered by it?
+Will: That's the deciding rule: a wife's transfer to her husband, and unmarried cohabitants; mother to child is unsettled, though recent cases suggest it applies. So a husband's shares put in his wife's name are presumed a gift; a wife's put in his name are presumed held on resulting trust for her, unless evidence shows she meant a gift.
+Hannah: How strong is advancement today?
+Will: Weak: relatively slight evidence that no gift was intended rebuts it, say convenience. The Equality Act provision that would abolish it isn't in force, so it still applies.
+Hannah: And what about illegality?
+Will: Someone who put property in another's name for an illegal purpose, like defrauding creditors, is no longer barred merely because he must rely on it. Under Patel v Mirza the court weighs the purpose of the rule broken, other relevant public policies and proportionality, so the trust is usually enforced.
+Hannah (summing up): Outside the home, advancement presumes a gift from a father, or anyone in a parent's place, to a child; from a husband to his wife; or from a fiance to his fiancee. Actual intention at the time rebuts it.
+Will: Right: presumptions start the inquiry, and actual intention ends it.
+## Block 6: Common intention constructive trusts: scope and express declarations
+Hannah: Before common intention constructive trusts, a question on purchase money: Dev's sister buys an investment flat in her name; Dev later pays some mortgage instalments. Does Dev get a resulting trust share?
+Will (scenario pause): <think>
+Will: No: only contributions at acquisition count, not later repayments. Paying something is tempting, but it came too late.
+Hannah: Agreed: Dev paid too late for a resulting trust.
+Will: Now common intention constructive trusts: scope and express declarations. They cover cohabitants, and married couples where divorce powers don't apply, for example against a third party; on divorce the court instead uses its wide powers to redistribute property under the Matrimonial Causes Act.
+Hannah: What if the shares were declared in writing?
+Will: That's the deciding rule: a declaration of the beneficial interests in signed writing, say in the TR1 transfer or a deed of trust, is conclusive, and contributions are then irrelevant. Four things get round it: it's set aside, rectified, later varied by agreement, or affected by proprietary estoppel. Setting aside can be for fraud, mistake or undue influence.
+Hannah: And a declaration of beneficial joint tenancy?
+Will: On severance each takes an equal share, regardless of contributions. But saying only that the survivor can give a valid receipt for capital money isn't a declaration of the beneficial interests.
+Hannah (summing up): Signed writing declaring the beneficial interests is conclusive whatever the contributions, unless it's set aside, rectified, varied or affected by proprietary estoppel.
+Will: Yes: declared shares beat contributions.
+## Block 7: Joint names cases
+Hannah: Before joint names cases, a question on declarations: Ben and Cara's transfer declares equal shares, but Ben paid most of the price. Can he claim more?
+Will (scenario pause): <think>
+Will: No: the declaration is conclusive and his contributions are irrelevant, unless it's set aside, rectified, varied or affected by estoppel. Contribution shares are tempting, but already decided.
+Hannah: Neat: the transfer fixed equal shares, whatever Ben paid.
+Will: Now joint names cases with no declaration. Equity follows the law, so the parties are beneficial joint tenants in equal shares, and whoever claims unequal shares must prove a different common intention.
+Hannah: Is that starting point often displaced?
+Will: No, displacing it is unusual. The court looks at the whole course of dealing in relation to the property, including discussions when buying, the reasons for joint names, and how they financed it and arranged their finances.
+Hannah: Can their intention change later?
+Will: Yes, over time: for example after separation, when one party alone pays the mortgage and outgoings.
+Hannah (summing up): In joint names, shares are equal unless a different common intention is proved from the whole course of dealing, which is unusual.
+Will: Right: equal by default, with the burden on whoever says otherwise.
+## Block 8: Sole name cases
+Hannah: Before sole name cases, a question on joint names: Dan and Eve, a couple, buy their home in joint names with no declaration, and Eve paid more of the deposit. What are their shares?
+Will (scenario pause): <think>
+Will: Equal, unless Eve proves a different common intention from the whole course of dealing, which is unusual. Deposit shares are tempting, but that's resulting trust thinking.
+Hannah: That's the trap: the bigger deposit alone won't do it.
+Will: Now sole name cases. The legal owner starts with the whole beneficial interest. The non-owner must first prove a common intention that they should have a beneficial interest, and that they relied on it to their detriment.
+Hannah: Can that intention be imputed?
+Will: That's the deciding rule: no. At the acquisition stage it must be actual, express or inferred from conduct.
+Hannah: What makes an express agreement?
+Will: Without a written declaration, an agreement, arrangement or understanding to share beneficially, based on actual discussions however imprecise, can found the trust if the claimant relies on it to their detriment. An excuse for keeping them off the legal title, like "you are too young", is evidence of a common intention that they share.
+Hannah: Does any talk about the house count?
+Will: No: it must be about sharing ownership. "The house is ours, half each" counts; general assurances, or decorating and supervising building work without an agreement to share, don't.
+Hannah: What counts as detrimental reliance?
+Will: Conduct the claimant wouldn't reasonably have undertaken unless they believed they had an interest. It needn't be paying towards the price: heavy building work counts, or paying household expenses so the other can pay the mortgage.
+Hannah: Without any agreement, what is intention inferred from?
+Will: Most readily from direct contributions to the price or deposit, or to mortgage instalments.
+Hannah: What are indirect contributions?
+Will: Payments that free the owner to pay the mortgage, like household bills, food or utilities. They may support an inferred common intention, and count towards quantification.
+Hannah: And what about looking after the home and children?
+Will: That's the other deciding rule: that, or minor decorating, doesn't by itself give a non-owner an interest in a house in the other's sole name.
+Hannah: Do payments after the purchase count here?
+Will: Yes: unlike under a resulting trust, mortgage instalments or substantial improvements after purchase can count. So a shared home uses the constructive trust, an investment the resulting trust, unless actual intentions point to the constructive trust. And a direct contribution can both prove the intention and be the detrimental reliance.
+Hannah (summing up): In sole name, the non-owner needs an actual common intention, express or inferred but never imputed, and detrimental reliance on it.
+Will: Yes: and homemaking alone won't give an interest.
+## Block 9: Quantifying the shares and imputation
+Hannah: Before quantifying the shares, a question on sole name cases: Fay has long kept house and raised the children in Gus's sole-name home, with no talk of ownership. Can the court impute her a fair share?
+Will (scenario pause): <think>
+Will: No: homemaking alone gives no interest, and an interest needs actual intention with reliance, never imputed. Imputing is tempting, but it's only for size.
+Hannah: Clear: homemaking alone gives no interest; actual intention first, fairness only for size.
+Will: Now quantifying the shares and imputation. First look for an actual common intention, express or inferred, about the size of the shares. If none is found, the court may impute fair shares on the whole course of dealing, but only for quantification, never for whether there's any interest.
+Hannah: Does that apply in sole name cases too?
+Will: Yes: once the claimant has an interest, its size is decided the same way, with a fair share imputed if no actual intention about shares is found.
+Hannah: Must the shares match what each party paid?
+Will: That's the deciding rule: no. Quantification isn't a resulting trust calculation, so shares need not match financial contributions.
+Hannah (summing up): Shares follow any actual intention about size; failing that, the court imputes a fair share, which needn't match contributions.
+Will: Yes: actual intention first, then a fair imputed share.
+## Recap
+Hannah: One last question, mixing two areas: Ivy proved an interest in the home she shares with Hal, in his sole name, partly by paying towards the deposit, but they never discussed size. Is her share just what she paid?
+Will (scenario pause): <think>
+Will: Not necessarily: the court first looks for an actual intention about size, inferred from conduct if never discussed, and only failing that imputes a fair share on the whole course of dealing. A share by payment is tempting, but that's resulting trust thinking, and that presumption doesn't apply to a shared home.
+Hannah: Right: her payment counts in the whole course of dealing, but it doesn't fix her share.
+Will: Now the quick-fire round: one summary for each area.
+Hannah: What's the summary for the formalities of declaring a trust?
+Will (quick-fire pause): <think>
+Will: A lifetime trust of personal property needs no formality; a lifetime trust of land needs signed writing, or it's unenforceable, not void.
+Hannah: What's the summary for constitution and Milroy v Lord?
+Will (quick-fire pause): <think>
+Will: A valid self-declaration, with signed writing for land, constitutes the trust at once; otherwise volunteers can't enforce it until legal title reaches the trustee, barring an exception.
+Hannah: What's the summary for the exceptions that perfect a gift?
+Will (quick-fire pause): <think>
+Will: Equity won't help a volunteer unless an exception applies: for example, the transferor did everything in his power, or the donee became executor with the donor's present intention of an immediate gift of specific property continuing unchanged until death.
+Hannah: What's the summary for automatic resulting trusts?
+Will (quick-fire pause): <think>
+Will: A failed express trust results to the settlor whatever he intended; a surplus results to contributors only if the purpose was the gift's reason.
+Hannah: What's the summary for presumed resulting trusts and advancement?
+Will (quick-fire pause): <think>
+Will: Outside the home, advancement presumes a gift from a father, or anyone in a parent's place, to a child; from a husband to his wife; or from a fiance to his fiancee. Actual intention at the time rebuts it.
+Hannah: What's the summary for express declarations of the shares?
+Will (quick-fire pause): <think>
+Will: Signed writing declaring the beneficial interests is conclusive whatever the contributions, unless it's set aside, rectified, varied or affected by proprietary estoppel.
+Hannah: What's the summary for a home in joint names?
+Will (quick-fire pause): <think>
+Will: In joint names, shares are equal unless a different common intention is proved from the whole course of dealing, which is unusual.
+Hannah: What's the summary for a home in one partner's sole name?
+Will (quick-fire pause): <think>
+Will: In sole name, the non-owner needs an actual common intention, express or inferred but never imputed, and detrimental reliance on it.
+Hannah: What's the summary for quantifying the shares?
+Will (quick-fire pause): <think>
+Will: Shares follow any actual intention about size; failing that, the court imputes a fair share, which needn't match contributions.
+Hannah: And in one sentence, what decides most of this workshop's questions?
+Will: Most questions turn on whether legal title reached the trustee, whether actual intention rebuts a presumption, and whether an actual common intention, relied on detrimentally, gives an interest in a sole-name home.

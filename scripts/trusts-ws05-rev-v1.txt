@@ -1,0 +1,138 @@
+---
+id: trusts-ws05-rev-v1
+unit: u-bpp-Trusts-05
+guide_hash: e9e13114d8
+made: 2026-12-02T08:46:09+00:00
+kind: revision
+title: Trusts WS05 · Revision · 17 min
+map:
+- Equitable remedies; personal and proprietary claims
+- Following, tracing and claiming; the conditions for tracing
+- Mixed funds: the trustee's own money
+- Mixed funds: innocent contributors
+- Claiming the asset; defences and loss of the right to trace
+recap:
+- Equitable remedies are discretionary, and adequate damages usually rule out specific performance or an injunction; a proprietary claim adds priority on insolvency and any rise in value.
+- Common law tracing is lost once money is mixed in a bank account; equitable tracing can follow through mixed funds but needs an equitable proprietary interest.
+- The trustee's own money is presumed spent first, but if a withdrawal bought a surviving asset and the rest was later dissipated, the beneficiary can claim that asset.
+- Where innocent contributors' money is mixed in a current bank account, Clayton's Case may apply, taking the first money in as the first out, but proportionate sharing readily displaces it where impractical or unjust.
+- Tracing is generally lost once property is dissipated, paid into an overdrawn account or used to pay an unsecured debt, unless a coordinated scheme allows backwards tracing.
+summary: Equity can trace through mixed funds to identifiable property, given an equitable proprietary interest, unless tracing is inequitable or against a bona fide purchaser for value without notice, giving a proprietary claim with priority on insolvency and any rise in value.
+invented:
+- Priya
+- Owen
+- Jake
+- Leo
+guide_only: []
+---
+## Map
+Will: Today's big question: when will equity grant a remedy, and how does a beneficiary find and claim trust money that's gone astray? Five areas: equitable remedies and proprietary claims; then following and tracing; mixed funds with the trustee's own money; mixed funds with innocent contributors; and finally claiming the asset and losing the right to trace.
+Hannah: Before we start, a warm-up from fiduciaries. Priya, a trustee, takes a secret commission and buys shares with it; the shares double in value, then she goes bankrupt. What can the trust claim, and does her bankruptcy matter?
+Will (scenario pause): <think>
+Will: A secret commission is held on constructive trust for the principal, so the claim is proprietary: the trust can claim the shares, rise in value included, with priority on her insolvency. The tempting answer is a personal account of profits, but that's only a money claim, without the growth or priority.
+Hannah: Yes: constructive trust, so a proprietary claim, growth and priority included.
+
+## Block 1: Equitable remedies; personal and proprietary claims
+Will: Now, equitable remedies: when will equity grant one? Equitable remedies are discretionary: that covers specific performance and injunctions, rescission and rectification, and an account of profits. That's unlike common law damages, which are available as of right once a wrong and loss are proved.
+Hannah: So when does that discretion usually say no to specific performance or an injunction?
+Will: Specific performance and injunctions won't usually be granted where damages would be an adequate remedy.
+Hannah: And even where damages wouldn't do, what can stop the court granting an equitable remedy?
+Will: Six bars, in two groups of three. First, the claimant himself: his own unconscionable conduct, the clean hands bar; unreasonable delay, called laches; or being a volunteer. Second, the effect of an order: hardship; futility; or the intervention of third-party rights, such as a bona fide purchaser.
+Hannah: Now specific performance itself. Where is it available, and where isn't it?
+Will: It's available where damages are inadequate, for example contracts for land or unique goods. But it isn't ordered for obligations needing constant supervision, such as keeping a business open, or in favour of a volunteer.
+Hannah: What about a contract of personal service, like a job?
+Will: That's generally not specifically enforced, and no court may compel an employee to work. Exceptionally, an order amounting to specific performance may be made against an employer, on three conditions. One, damages are inadequate. Two, it's otherwise just. Three, the employer still has sufficient confidence in the employee.
+Hannah: When will the court grant an injunction before trial?
+Will: An interim injunction may be granted if there's a serious question to be tried and the balance of convenience favours it. The court first asks whether damages would adequately compensate the claimant: if so, normally no injunction. It also asks whether the cross-undertaking would adequately protect the defendant.
+Hannah: And can the court give money instead of the order, or as well as it?
+Will: It can: the court may award damages in addition to or in substitution for an injunction or specific performance, which is damages in lieu. The Shelfer criteria are a guide, not a fixed test.
+Hannah: Rescission undoes a voidable transaction. What bars that?
+Will: Four things. Affirmation. Undue delay. Impossibility of substantial restitution. And the acquisition of rights by a bona fide third-party purchaser.
+Hannah: Last branch: why would a beneficiary care whether a claim is personal or proprietary?
+Will: A personal remedy, such as equitable compensation, an account of profits or the personal liability of strangers, gives a money claim against the defendant's general assets. A proprietary remedy, a share of or a charge over identified property, gives priority on insolvency and the benefit of any increase in value.
+Hannah (summing up): Equitable remedies are discretionary, and adequate damages usually rule out specific performance or an injunction; a proprietary claim adds priority on insolvency and any rise in value.
+Will: Yes: discretion first, and a proprietary claim for priority and growth.
+
+## Block 2: Following, tracing and claiming; the conditions for tracing
+Hannah: Before following and tracing, a question on remedies. Owen contracts to buy a house, then lets years go by without explanation before suing for specific performance. Does he get it as of right, since it's land?
+Will (scenario pause): <think>
+Will: He doesn't: equitable remedies are discretionary, and unreasonable delay, laches, can bar specific performance. The tempting answer is that land always gets specific performance, but land only shows that damages would be inadequate; a bar can still defeat it.
+Hannah: Land makes damages inadequate, but his delay can still defeat a discretionary remedy.
+Will: Now, following, tracing and claiming: what are they, and when does equity allow tracing? Tracing isn't itself a claim or a remedy. It's the process of identifying trust property and its substitutes, and once the property is identified, the beneficiary can bring a proprietary claim to it.
+Hannah: So how is following different from tracing?
+Will: Following tracks the same asset as it moves from hand to hand; tracing identifies a new asset as the substitute for the old one. For example, a trustee gives a trust painting to his brother, and you follow the painting; he sells it and buys shares instead, and you trace into the shares.
+Hannah: What does tracing in equity require?
+Will: Three conditions. One, an initial fiduciary relationship or equitable proprietary interest. Two, identifiable property. Three, tracing mustn't be inequitable. It's available against anyone except a bona fide purchaser of the legal estate for value without notice, who defeats an equitable tracing claim.
+Hannah: And how does tracing at common law compare with tracing in equity?
+Will: Common law tracing works only through clean substitutions, and mixing the money in a bank account ends it. Equitable tracing can follow the money through mixed funds, but only with an equitable proprietary interest, for example under a trust or a fiduciary relationship. So once trust money lands in a mixed bank account, only equity can follow it.
+Hannah: What about tracing into something the trustee bought before he took the money?
+Will: That's backwards tracing: into an asset acquired before the trust money was misapplied, for example by using it to pay off a debt incurred to buy the asset. It's possible only where there's coordination between the depletion of the trust fund and the acquisition of the asset, so the transaction can be viewed as a whole.
+Hannah (summing up): Common law tracing is lost once money is mixed in a bank account; equitable tracing can follow through mixed funds but needs an equitable proprietary interest.
+Will: Yes: mixing ends the common law route; equity needs the proprietary interest.
+
+## Block 3: Mixed funds: the trustee's own money
+Hannah: Before mixed funds with the trustee's own money, a question on tracing. A trustee pays trust money into his own bank account, which already holds his savings, then buys a car from the account. Can the beneficiary trace into the car at common law, or does she need equity?
+Will (scenario pause): <think>
+Will: She needs equity. The money was mixed in a bank account before the car was bought, so common law tracing had gone; equity can follow money through a mixed fund, because the trust gives her an equitable proprietary interest, but whether she can claim the car itself turns on the mixed-fund rules that come next. The tempting answer is that the car is a clean substitute, but the mixing came first.
+Hannah: Once it was mixed, only equity could follow it, and the trust supplies her interest; whether she gets the car depends on how a mixed fund is treated.
+Will: Now, mixed funds with the trustee's own money: which money did he spend? The starting point is Re Hallett. Where a trustee mixes trust money with his own in a bank account and withdraws money, he's presumed to spend his own money first.
+Hannah: When would that presumption work against the beneficiary?
+Will: When he buys something and then spends the rest: that's Re Oatway. If the trustee's withdrawal bought an asset that still exists, and the money left in the account is later dissipated, he can't say the dissipated money was the trust's. The beneficiary can claim the asset, or a share proportionate to the trust money used, taking any rise in value. Her claim has priority over the trustee's.
+Hannah: And what's the contrast, where nothing was bought?
+Will: Say the account holds equal amounts of trust money and his own, and he withdraws half and spends it on a holiday, leaving the rest. He's presumed to have spent his own money first, so the trust money is treated as still in the account.
+Hannah: What if he bought the asset while there was still enough left in the account to cover the trust money?
+Will: That's unsettled: one case allowed the beneficiary to claim the asset, and another refused. And his bankruptcy doesn't weaken the beneficiary: a proprietary claim to identified trust property takes priority over the trustee's unsecured creditors.
+Hannah: How much can the beneficiary claim from the account itself?
+Will: The claim to a mixed account is limited to the lowest intermediate balance in the account after the trust money was paid in. Later payments in by the trustee aren't treated as repaying the trust unless he intended them to.
+Hannah (summing up): The trustee's own money is presumed spent first, but if a withdrawal bought a surviving asset and the rest was later dissipated, the beneficiary can claim that asset.
+Will: Yes: the presumption can't leave him holding a surviving asset after dissipating the rest.
+
+## Block 4: Mixed funds: innocent contributors
+Hannah: Before mixed funds with innocent contributors, a question on the trustee's own money. Jake, a trustee, mixes trust money with his own in his bank account and withdraws some to buy a painting; then he spends everything left on a cruise. The painting still exists: can the beneficiary claim it, and who comes first?
+Will (scenario pause): <think>
+Will: She can: Jake can't say the dissipated money was the trust's, so she can claim the painting, or a proportionate share of it with any rise in value, ahead of him. The tempting answer is that his own money is presumed spent first, so the painting was his; but not once he's dissipated the rest.
+Hannah: Because he spent the rest, she can claim the painting, ahead of Jake.
+Will: Now, mixed funds with innocent contributors: how is the fund shared? Where the funds of two trusts, or trust money and an innocent volunteer's money, are mixed in a current bank account, the old first-in, first-out rule in Clayton's Case may apply. But it's readily displaced, where it would be impractical or unjust, in favour of proportionate sharing, called pari passu.
+Hannah: What's the practical difference between those two?
+Will: Under Clayton's Case, the first money paid in is the first paid out, so withdrawals come from whichever trust paid in earliest. Shared pari passu, the money left is divided in proportion to what each contributed.
+Hannah: And what about an innocent volunteer who mixes trust money with their own?
+Will: The volunteer shares rateably with the beneficiaries. But tracing is refused where it would be inequitable, for example where the volunteer spent the money altering or improving their own land.
+Hannah (summing up): Where innocent contributors' money is mixed in a current bank account, Clayton's Case may apply, taking the first money in as the first out, but proportionate sharing readily displaces it where impractical or unjust.
+Will: Yes: in a current account, Clayton's Case is the old default, readily swapped for proportionate sharing where impractical or unjust.
+
+## Block 5: Claiming the asset; defences and loss of the right to trace
+Hannah: Before claiming the asset and losing the right to trace, a question that mixes two areas. A trustee pays money from two trusts into one current account, then loses part of it. Does the rule that a trustee spends his own money first decide which trust bears the loss?
+Will (scenario pause): <think>
+Will: It doesn't: that presumption applies only where trust money is mixed with the trustee's own. Here the money is two trusts', so Clayton's Case may apply, though the court readily displaces it, where impractical or unjust, with proportionate sharing. The tempting answer is the own-money-first rule, but the deciding question is whose money was mixed.
+Hannah: The deciding fact is whose money was mixed: the presumption is only for the trustee's own money, not another trust's.
+Will: Now, claiming the asset, and when the right to trace is lost. Where trust property is exchanged for an unmixed substitute, the beneficiary may claim the substitute itself, including any increase in value, or an equitable charge over it. But where a trustee mixes trust money with his own to buy an asset, the beneficiary may elect between a proportionate share of the asset, including growth, and an equitable charge over it to secure repayment.
+Hannah: And when is the right to trace lost?
+Will: Tracing is generally lost where the property is dissipated, for example spent on a holiday or meals; where it's paid into an overdrawn account; or where it's used to pay off an unsecured debt. The exception is a coordinated scheme linking the depletion of the trust fund to the acquisition of an asset: that's backwards tracing.
+Hannah: So what if the trust money paid off a mortgage rather than an unsecured debt?
+Will: Then subrogation may help: where trust money discharged a mortgage, the beneficiary may take over the secured creditor's security.
+Hannah (summing up): Tracing is generally lost once property is dissipated, paid into an overdrawn account or used to pay an unsecured debt, unless a coordinated scheme allows backwards tracing.
+Will: Yes: those three generally end the trail, and only coordination lets it run backwards.
+
+## Recap
+Hannah: One last question, on losing the right to trace. Leo, a trustee, uses trust money to clear an unsecured loan he took out months earlier to buy a boat, with no plan linking the two. Can the beneficiary trace into the boat?
+Will (scenario pause): <think>
+Will: Not into the boat. Trust money used to pay off an unsecured debt is generally lost to tracing. The tempting answer is backwards tracing, but that needs coordination between the depletion of the trust fund and the buying of the boat, so the transaction can be viewed as a whole, and there was none.
+Hannah: Paying an unsecured debt generally ends tracing, and without coordination there's no backwards route to Leo's boat.
+Will: Now the quick-fire round: one summary for each area, in order.
+Hannah: What's the summary for equitable remedies and personal or proprietary claims?
+Will (quick-fire pause): <think>
+Will: Equitable remedies are discretionary, and adequate damages usually rule out specific performance or an injunction; a proprietary claim adds priority on insolvency and any rise in value.
+Hannah: What's the summary for following and tracing, and when equity lets you trace?
+Will (quick-fire pause): <think>
+Will: Common law tracing is lost once money is mixed in a bank account; equitable tracing can follow through mixed funds but needs an equitable proprietary interest.
+Hannah: What's the summary for mixed funds holding the trustee's own money?
+Will (quick-fire pause): <think>
+Will: The trustee's own money is presumed spent first, but if a withdrawal bought a surviving asset and the rest was later dissipated, the beneficiary can claim that asset.
+Hannah: What's the summary for mixed funds with innocent contributors?
+Will (quick-fire pause): <think>
+Will: Where innocent contributors' money is mixed in a current bank account, Clayton's Case may apply, taking the first money in as the first out, but proportionate sharing readily displaces it where impractical or unjust.
+Hannah: What's the summary for claiming the asset and losing the right to trace?
+Will (quick-fire pause): <think>
+Will: Tracing is generally lost once property is dissipated, paid into an overdrawn account or used to pay an unsecured debt, unless a coordinated scheme allows backwards tracing.
+Hannah: And in one sentence, what decides most of this workshop's questions?
+Will: Equity can trace through mixed funds to identifiable property, given an equitable proprietary interest, unless tracing is inequitable or against a bona fide purchaser for value without notice, giving a proprietary claim with priority on insolvency and any rise in value.

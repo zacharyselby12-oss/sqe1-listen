@@ -1,0 +1,195 @@
+---
+id: wae-ws01-rev-v1
+unit: u-bpp-WAE-01
+guide_hash: b1541548dc
+made: 2026-12-02T08:46:10+00:00
+kind: revision
+title: WAE WS01 · Revision · 18 min
+map:
+- Testacy, intestacy and the succession estate
+- Property passing outside the succession estate
+- Debts and funeral expenses
+- The surviving spouse: entitlement, statutory legacy and personal chattels
+- Issue and the statutory trusts
+- No spouse or issue: other relatives and bona vacantia
+- Personal representatives: power of sale, appropriation and the home
+recap:
+- Only the succession estate passes by will or intestacy; on a partial intestacy, the spouse needn't account for the will's benefits, nor children for lifetime gifts.
+- Anything passing by trust, nomination, survivorship or donatio mortis causa is outside the succession estate; everything else is in.
+- Debts and funeral, testamentary and administration expenses come out first; only the residue is distributed on intestacy.
+- A spouse or civil partner surviving 28 days takes everything without issue; with issue, the chattels plus the legacy in force at death (now £322,000) with interest and half the residue.
+- Issue share equally, a predeceased child's issue taking its share; shares vest at 18 or earlier marriage or civil partnership, and failed shares stay in the class.
+- With no spouse or issue, the first class with a member, or a dead member's issue where it takes on statutory trusts, takes all; parents and grandparents absolutely; failing all, the Crown.
+- A spouse can require appropriation of the home they lived in at death, if in the estate, by electing in writing within 12 months of the first grant, which the court can extend if the limit operates unfairly.
+summary: Only the succession estate, after debts and expenses, passes on intestacy: a spouse surviving 28 days takes all, or with issue the chattels, legacy and half the residue; otherwise the first class of relatives with a taker takes all.
+invented:
+- Nia
+- Ola
+- Pat
+- Sam
+- Rhys
+- Tia
+- Vic
+- Ffion
+- 16
+- £622,000
+- £400,000
+- £360,000
+- £430,000
+guide_only:
+- P:WE-8.4-04 (the IHT exemption when a qualifying life tenant's fund passes to their spouse, civil partner or charity: tax detail)
+- P:WE-8.4-03 (a relevant property trust is in no beneficiary's estate, taxed under its own regime: tax detail)
+- P:WE-8.3-04 (a spouse's or dependant's pension is outside the estate; arrears of the deceased's own pension are an estate asset)
+- P:WE-7.2-05 (the PRs' powers of maintenance and advancement over a minor's share)
+- D1.10 (who can apply to the court for an order on sale or occupation: co-ownership disputes)
+- D2.7 (adult beneficiaries together absolutely entitled can end a trust: trusts detail)
+- D2.8 (a sole adult beneficiary with a postponed vested interest can call for the capital at 18: trusts detail)
+---
+## Map
+Will: Today's question: who takes a dead person's property without a will, or beyond what the will disposes of? Seven areas, in two parts. First, finding the succession estate: what's in it, what passes outside it, and the debts paid first. Then who takes on intestacy, and how the PRs distribute: the surviving spouse, the issue, other relatives and bona vacantia, and the PRs' powers over the home.
+
+## Block 1: Testacy, intestacy and the succession estate
+Hannah: Let's start with testacy, intestacy and the succession estate. What does a will actually govern?
+Will: Only the succession estate: assets in the deceased's sole name, and their beneficial share as a tenant in common. Where there's no valid will, or it doesn't dispose of everything, the intestacy rules govern it instead. Property passing by survivorship, under a trust or a policy in trust, or as a discretionary pension death benefit or dependant's pension, passes outside it.
+Hannah: And what happens on a partial intestacy?
+Will: The will applies first, and the intestacy rules take the undisposed property, subject to the will. A surviving spouse needn't bring benefits under the will into account against the statutory legacy, and children needn't account for lifetime gifts.
+Hannah (summing up): Only the succession estate passes by will or intestacy; on a partial intestacy, the spouse needn't account for the will's benefits, nor children for lifetime gifts.
+Will: Yes: the succession estate is all either can touch.
+
+## Block 2: Property passing outside the succession estate
+Hannah: Before property passing outside the estate, a question on partial intestacy. Nia's will leaves her husband only her car, and she has children. Must he set the car against his statutory legacy?
+Will (scenario pause): <think>
+Will: No: he takes the full legacy from the undisposed property. The tempting answer is to deduct the car, but a spouse needn't account for benefits under the will.
+Hannah: Good: the car comes on top of the full legacy.
+Will: Now property outside the succession estate. Ask of each asset whether it passes by trust, nomination, survivorship or donatio mortis causa; if so, it's outside.
+Hannah: What does a donatio mortis causa need?
+Will: Three conditions. The gift is made in contemplation of impending death from a particular cause, not death some day. It's conditional on that death, so the property reverts if the donor survives. And the donor parts with dominion, by delivering the thing, or the means of control or documents essential to title.
+Hannah: When does a pension death benefit fall outside the estate?
+Will: When the scheme trustees pay the lump sum at their discretion, like a death-in-service benefit: it passes under neither will nor intestacy, needs no grant, and currently isn't in the estate for IHT. But one payable to the estate as of right is in the estate for succession and IHT.
+Hannah: Does the member's expression of wish bind the trustees?
+Will: No: it only guides them. It isn't testamentary, so it needs no Wills Act formalities and a later will doesn't change it, and a will can't dispose of discretionary pension benefits.
+Hannah: How do life policies split?
+Will: A policy on the deceased's own life for their own benefit pays the PRs: it's in the estate, passes under the will or intestacy, needs a grant and counts for IHT. A policy written in trust, or assigned, for named beneficiaries is paid on the death certificate: no grant, outside the will, and not in the estate for IHT.
+Hannah: And what does a statutory nomination do?
+Will: Money nominated in a friendly society or industrial and provident society account goes to the nominee, outside the will. The most that can be nominated is £5,000. Don't confuse it with a pension expression of wish: only the statutory nomination binds.
+Hannah: Now joint property. What happens to a joint tenant's share on death?
+Will: A beneficial joint tenant's share passes by survivorship, outside the will or intestacy, and the PRs don't administer it. A tenant in common's share passes under the will or intestacy, through the PRs. Words of severance, like "in equal shares", or a Form A restriction, point to a tenancy in common; otherwise a joint tenancy needs the four unities. The legal title is always a joint tenancy, of at most four owners.
+Hannah: Can the legal joint tenancy be severed too?
+Will: No: the legal title can't be severed; severance works only on the beneficial joint tenancy, making the severer's share a tenancy in common.
+Hannah: How does severance work?
+Will: Never by will. A written notice is unilateral and severs once delivered to the address, even unread. One of three joint tenants who severs holds a third in common; the other two hold two-thirds jointly. A joint tenant who kills another gets no survivorship: the joint tenancy is treated as severed.
+Hannah: Finally, trusts. What happens to a life tenant's trust property when they die?
+Will: It passes under that trust, say to the remaindermen, not under their will or intestacy, and the trustees, not the PRs, deal with it. But a remainder vested in interest is the remainderman's: if they die before the life tenant, it passes under their own will or intestacy. It doesn't lapse; only a remainder contingent on surviving the life tenant fails.
+Hannah: And what does a discretionary object have?
+Will: Only a hope, and the right to be considered and to proper administration, so nothing passes to their estate when they die.
+Hannah (summing up): Anything passing by trust, nomination, survivorship or donatio mortis causa is outside the succession estate; everything else is in.
+Will: Yes: one question for every asset.
+
+## Block 3: Debts and funeral expenses
+Hannah: Before debts and funeral expenses, a question mixing wills and joint property. Ola and Pat are beneficial joint tenants of their house, and Pat's will leaves his half to his sister. Who owns it when Pat dies?
+Will (scenario pause): <think>
+Will: Ola, by survivorship. The tempting answer is the sister, but a will can't sever: survivorship operates at the moment of death.
+Hannah: That's it: the house never reaches Pat's succession estate.
+Will: Now debts. The PRs first pay the funeral, testamentary and administration expenses, debts and other liabilities, so the intestacy rules take only the residue. In an insolvent estate, reasonable expenses rank ahead of preferential and ordinary debts.
+Hannah: Which funeral costs are deductible for IHT?
+Will: Reasonable ones, including a headstone and refreshments for mourners, but not a memorial; and not a funeral that was pre-paid.
+Hannah (summing up): Debts and funeral, testamentary and administration expenses come out first; only the residue is distributed on intestacy.
+Will: Yes: pay first, then distribute what's left.
+
+## Block 4: The surviving spouse: entitlement, statutory legacy and personal chattels
+Hannah: Before the surviving spouse, a question on debts. Sam's estate is insolvent. Who's paid first: his ordinary creditors, or his reasonable funeral costs?
+Will (scenario pause): <think>
+Will: The funeral costs. The tempting answer is the creditors, but reasonable funeral expenses rank ahead of preferential and ordinary debts.
+Hannah: Well done: reasonable funeral costs come before preferential and ordinary debts.
+Will: Now the surviving spouse: someone legally married to, or in a civil partnership with, the intestate at death. So a separated spouse takes in full, but one divorced by final order takes nothing, as does a cohabitant, whose remedy is a 1975 Act claim.
+Hannah: And what does a judicial separation do?
+Will: With one, or a civil partners' separation order, in force and the separation continuing, the spouse is treated as having predeceased.
+Hannah: Must the spouse survive for any time?
+Will: Yes: 28 days, or the estate passes as though there were no spouse. That period applies only to a spouse or civil partner, never to a child.
+Hannah: So what does the spouse take?
+Will: With no issue, the whole estate absolutely; parents and siblings take nothing. With issue, all absolutely: the personal chattels, the statutory legacy with interest, and half the residue. The issue take the other half on the statutory trusts. It isn't a life interest in that half: that was only for deaths before October 2014.
+Hannah: How much is the statutory legacy?
+Will: It's £322,000, free of tax and costs.
+Hannah: And which deaths does that figure apply to?
+Will: Deaths on or after 26 July 2023. It carries simple interest from death until payment, at the Bank of England base rate in force at the end of the day of death.
+Hannah: What happens when the estate is small?
+Will: If the estate after the chattels is worth no more than the legacy, the spouse takes everything, even though there are issue. Otherwise only what's left after the chattels and the legacy is halved.
+Hannah: And what counts as personal chattels?
+Will: Tangible movable property, minus three things: money or securities for money, property used at death solely or mainly for business, and property held at death solely as an investment.
+Hannah (summing up): A spouse or civil partner surviving 28 days takes everything without issue; with issue, the chattels plus the legacy in force at death (now £322,000) with interest and half the residue.
+Will: Yes: survival first, then issue decides the share, and the death's date fixes the legacy.
+
+## Block 5: Issue and the statutory trusts
+Hannah: Before issue and the statutory trusts, a sum on the spouse. Rhys dies intestate in 2026. His wife outlives him by more than 28 days. He leaves two adult children and £622,000 after debts, plus chattels. What does his wife take?
+Will (calculation pause): <think>
+Will: The chattels, the £322,000 legacy with interest, and £150,000. The tempting answer halves the whole estate, but the legacy comes off first.
+Hannah: Yes: only the balance after the legacy is halved.
+Will: Now the issue. With no spouse, they take the whole estate on the statutory trusts. A stepchild never adopted isn't issue, though they may claim under the 1975 Act as a child of the family.
+Hannah: How do the issue share?
+Will: The class is fixed at the intestate's death and takes equally. A grandchild takes only if their parent predeceased, disclaimed or forfeited, sharing that parent's share with siblings, again contingent on 18 or marrying. One who disclaims or forfeits is treated as dying immediately before the intestate.
+Hannah: When does a share vest?
+Will: At 18, or on earlier marriage or civil partnership; until then it's contingent. But a child need only survive the intestate: an adult child who survives by a day takes absolutely, and it passes under the child's own estate.
+Hannah: And if a minor dies first?
+Will: If they die before 18 unmarried and without issue, their share is treated as never having existed and goes to the rest of the class, not their estate. Where no share vests, the estate passes as though there were no issue.
+Hannah: Does a minor beneficiary change who can administer the estate?
+Will: Yes: administration needs a trust corporation or at least two individuals, unless the court thinks a sole administrator expedient in all the circumstances.
+Hannah (summing up): Issue share equally, a predeceased child's issue taking its share; shares vest at 18 or earlier marriage or civil partnership, and failed shares stay in the class.
+Will: Yes: equal shares, substitution, and nothing vests before 18, marriage or civil partnership.
+
+## Block 6: No spouse or issue: other relatives and bona vacantia
+Hannah: Before other relatives, a question on the statutory trusts. Widowed Tia dies intestate, leaving an adult son and a daughter aged 15. The daughter dies a year later, aged 16, unmarried and childless. Where does her share go?
+Will (scenario pause): <think>
+Will: To her brother: her share never vested, so it passes to the rest of the class. The tempting answer is her own estate, but only a vested share goes there.
+Hannah: Exactly so: a failed contingent share stays in the class.
+Will: Now other relatives. The first class in the statutory order with a member, or a member's issue where it takes on statutory trusts, takes everything.
+Hannah: So what's the order after the issue?
+Will: Parents equally, then whole-blood siblings, then half-blood ones. Then grandparents equally, then whole-blood uncles and aunts, then half-blood ones. Siblings, uncles and aunts take on statutory trusts, so a dead one's issue, like nephews or cousins, take their share. Last, the Crown or the Duchy of Lancaster or Cornwall takes as bona vacantia, and may in its discretion provide for dependants or others the intestate might reasonably have provided for.
+Hannah: If one parent has died, does anyone take that parent's place?
+Will: No: parents and grandparents take absolutely, so the survivor takes everything. Whole-blood siblings, or their issue, exclude half-blood siblings. And parents never share with issue or a spouse: they take only where there's neither.
+Hannah (summing up): With no spouse or issue, the first class with a member, or a dead member's issue where it takes on statutory trusts, takes all; parents and grandparents absolutely; failing all, the Crown.
+Will: Yes: find the first class with someone to take, and stop.
+
+## Block 7: Personal representatives: power of sale, appropriation and the home
+Hannah: Before the personal representatives, a question on the order of relatives. Vic dies intestate, single and childless, survived only by a half-brother and a grandmother. Who inherits?
+Will (scenario pause): <think>
+Will: The half-brother. The tempting answer is the grandmother, but half-blood siblings rank above grandparents.
+Hannah: Right: a half-sibling outranks a grandparent.
+Will: Now the personal representatives and the home. The PRs hold the estate on trust with a power to sell. They appropriate assets towards a share with the beneficiary's consent, or a parent's or guardian's for a minor, valued at the date of appropriation, not death.
+Hannah: Can the spouse insist on keeping the home?
+Will: Yes, if the home they lived in at the death is in the estate, not passing by survivorship. The spouse can require the PRs to appropriate it, paying equality money if it's worth more. They must elect in writing within 12 months of the first grant.
+Hannah: Isn't the time limit six months?
+Will: No: six months is the 1975 Act limit. The court can extend the spouse's time if it would operate unfairly. And this is the spouse's right to require, not the PRs' discretion with consent.
+Hannah: And what if the couple held the home as joint tenants?
+Will: Then there's no election: it applies only where the intestate's interest is in the estate. But a spouse who takes the home by survivorship still takes the full statutory legacy.
+Hannah (summing up): A spouse can require appropriation of the home they lived in at death, if in the estate, by electing in writing within 12 months of the first grant, which the court can extend if the limit operates unfairly.
+Will: Yes: the home is the spouse's right if claimed in time, not the PRs' choice.
+
+## Recap
+Hannah: Last, a sum on the home. Ffion's husband dies intestate as sole owner of the home where she lives; her entitlement is £400,000. Eight months after the first grant she elects in writing to take the home, worth £360,000 at death and £430,000 when appropriated. What must she pay?
+Will (calculation pause): <think>
+Will: £30,000 of equality money: her election was in time, and the home is valued at appropriation. The tempting answer is nothing, using its value at death.
+Hannah: Yes: the appropriation value counts, so she pays for the rise.
+Will: Now the quick-fire round.
+Hannah: What's the summary for what a will or the intestacy rules govern?
+Will (quick-fire pause): <think>
+Will: Only the succession estate passes by will or intestacy; on a partial intestacy, the spouse needn't account for the will's benefits, nor children for lifetime gifts.
+Hannah: What's the summary for property passing outside the estate?
+Will (quick-fire pause): <think>
+Will: Anything passing by trust, nomination, survivorship or donatio mortis causa is outside the succession estate; everything else is in.
+Hannah: What's the summary for debts and funeral expenses?
+Will (quick-fire pause): <think>
+Will: Debts and funeral, testamentary and administration expenses come out first; only the residue is distributed on intestacy.
+Hannah: What's the summary for the surviving spouse?
+Will (quick-fire pause): <think>
+Will: A spouse or civil partner surviving 28 days takes everything without issue; with issue, the chattels plus the legacy in force at death (now £322,000) with interest and half the residue.
+Hannah: What's the summary for the issue and the statutory trusts?
+Will (quick-fire pause): <think>
+Will: Issue share equally, a predeceased child's issue taking its share; shares vest at 18 or earlier marriage or civil partnership, and failed shares stay in the class.
+Hannah: What's the summary for other relatives and bona vacantia?
+Will (quick-fire pause): <think>
+Will: With no spouse or issue, the first class with a member, or a dead member's issue where it takes on statutory trusts, takes all; parents and grandparents absolutely; failing all, the Crown.
+Hannah: What's the summary for the personal representatives and the home?
+Will (quick-fire pause): <think>
+Will: A spouse can require appropriation of the home they lived in at death, if in the estate, by electing in writing within 12 months of the first grant, which the court can extend if the limit operates unfairly.
+Hannah: And what decides most of this workshop's questions, in one sentence?
+Will: Only the succession estate, after debts and expenses, passes on intestacy: a spouse surviving 28 days takes all, or with issue the chattels, legacy and half the residue; otherwise the first class of relatives with a taker takes all.

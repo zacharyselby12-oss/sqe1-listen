@@ -1,0 +1,178 @@
+---
+id: trusts-ws06-rev-v1
+unit: u-bpp-Trusts-06
+guide_hash: 2b0cdcc009
+made: 2026-12-02T08:46:09+00:00
+kind: revision
+title: Trusts WS06 · Revision · 19 min
+map:
+- Declaring a trust of land: signed writing
+- Without the writing: late writing and trusts exempt from writing
+- Failure of formalities: the statute is not an instrument of fraud
+- Constitution: vesting the trust property in the trustees
+- Declaring oneself trustee or transferring: Milroy v Lord and Choithram v Pagarani
+- Exceptions: the rule in Re Rose and the unconscionability extension
+- Fortuitous vesting, the rule in Strong v Bird, and donationes mortis causa
+- Workshop task: trusts and powers in a will
+recap:
+- A lifetime trust of land needs the settlor's own signed writing, then or later; without it, it's unenforceable, not void.
+- Resulting, implied and constructive trusts need no writing; late signed writing proves an express trust as existing from the oral declaration.
+- Land transferred on an oral trust can't be kept beneficially by pleading the missing writing; an owner's oral self-declaration of land is unenforceable, not void.
+- Until the property vests in the trustees, volunteers can't enforce the trust, barring an exception; once it does, it's irrevocable unless a power of revocation was reserved.
+- A failed transfer isn't saved as a declaration of trust; a settlor's present gift to a trust he's a trustee of is complete in equity.
+- A gift is complete in equity once the transferor has done everything in his power to transfer; failing that, it may be where going back would be unconscionable.
+- Strong v Bird perfects an imperfect lifetime gift when the donee becomes the donor's executor, if an immediate gift of specific property was intended, unchanged until death.
+- A life tenant is entitled to the income only, not the capital; a discretionary object has no proprietary interest, only a hope of benefit.
+summary: A lifetime trust of land needs the settlor's signed writing unless it's resulting, implied or constructive; and volunteers can enforce a trust only once the property is vested in the trustees, unless an exception applies.
+invented:
+- Ann
+- Dev
+- Ella
+- Finn
+- Gita
+- Hari
+- Jai
+- Kay
+- Leo
+- Max
+guide_only:
+- P:TR-1.3-09 (fortuitous vesting: not yet in the checked guide's lines)
+- P:TR-1.4.2-05 (the reason an administrator is doubted: not yet in the checked guide's lines)
+- P:TR-1.4.2-08 (Strong v Bird completing a trust: not yet in the checked guide's lines)
+---
+## Map
+Will: Formalities and constitution: when does a trust of land need signed writing, and when can a beneficiary who paid nothing enforce a trust? Eight areas, in three groups: three on the formalities for trusts of land; four on constitution and its exceptions; and a workshop task on trusts in a will.
+Hannah: First, a warm-up on tracing: a trustee mixes trust money with his own, buys shares with a withdrawal, then dissipates the rest. Can the beneficiary claim the shares?
+Will (scenario pause): <think>
+Will: Yes, in priority to him: he can't say the dissipated money was the trust's. The tempting answer is the presumption that he spends his own money first; it can't make the dissipated money the trust's.
+Hannah: Right: the surviving asset is caught.
+## Block 1: Declaring a trust of land: signed writing
+Will: First, declaring a trust of land: when must it be in signed writing? A lifetime trust of personal property needs no formality: it can be oral or inferred from conduct. But a declaration of trust of land, or an interest in land, must be manifested and proved by writing signed by the settlor; without it, the trust is unenforceable, not void.
+Hannah: Must the writing come at the same time as the declaration?
+Will: No: it's evidential, so writing produced later makes the trust enforceable. But the settlor must sign it himself; an agent's signature isn't enough. Any signed writing will do, provided it shows both his intention to create the trust and its terms. So ask who signed, not when.
+Hannah: And does a trust created by will follow the same rule?
+Will: No: it's a different regime, the Wills Act. The will must be in writing and signed by the testator in the presence of witnesses. There must be two or more witnesses. They must be present at the same time, and each then signs or acknowledges in the testator's presence.
+Hannah (summing up): A lifetime trust of land needs the settlor's own signed writing, then or later; without it, it's unenforceable, not void.
+Will: Yes: the settlor's own signature, whenever it comes.
+## Block 2: Without the writing: late writing and trusts exempt from writing
+Hannah: Before late writing, a question on signed writing: Ann orally declares a trust of her cottage, and months later her solicitor signs a note of it for her. Is it enforceable?
+Will (scenario pause): <think>
+Will: Not yet: late writing is fine, but Ann must sign it herself. The tempting answer blames the timing; the problem is the agent's signature.
+Hannah: That's it: only Ann's own signature will do.
+Will: Now, without the writing. Late signed writing proves the trust as having existed from the oral declaration; but whether the beneficiary can sue for the trustee's defaults before the writing, such as income he kept, was left open.
+Hannah: Which trusts of land need no writing at all?
+Will: Three kinds: resulting, implied and constructive trusts are exempt.
+Hannah (summing up): Resulting, implied and constructive trusts need no writing; late signed writing proves an express trust as existing from the oral declaration.
+Will: Right: three exempt kinds, and writing that reaches back.
+## Block 3: Failure of formalities: the statute is not an instrument of fraud
+Hannah: Before the statute as an instrument of fraud, one on late writing: Dev orally declares himself trustee of his flat for his niece, keeps the rent, then signs a note. Can she be sure of that rent?
+Will (scenario pause): <think>
+Will: No: the trust is proved from the declaration, but whether she can sue for rent kept before the writing was left open. The tempting answer is a confident yes.
+Hannah: Good: proved from the declaration, with the rent still open.
+Will: Now, failure of formalities: equity won't let the statute be used as an instrument of fraud. If land is transferred on an oral understanding that the transferee will hold it on trust, he can't rely on the lack of writing to keep it beneficially.
+Hannah: And what about an owner who keeps his land and declares the trust orally?
+Will: His trust is unenforceable, though not void.
+Hannah (summing up): Land transferred on an oral trust can't be kept beneficially by pleading the missing writing; an owner's oral self-declaration of land is unenforceable, not void.
+Will: Spot on: the transferee can't hide behind the statute.
+## Block 4: Constitution: vesting the trust property in the trustees
+Hannah: Before constitution, one on the instrument of fraud: Ella transfers her field to Finn on his oral, unsigned promise to hold it on trust for her son. Can Finn keep it for himself?
+Will (scenario pause): <think>
+Will: No: it was transferred to him on an oral trust, so the missing writing won't let him keep it beneficially. The tempting answer, unenforceable, fits an owner who keeps the land.
+Hannah: Yes: Ella parted with the field.
+Will: Now constitution: vesting the trust property in the trustees. A trust is completely constituted only when the property is vested in the trustees; until then, intended beneficiaries who are volunteers, having given no consideration, can't enforce it.
+Hannah: And once it's constituted, can the settlor change his mind?
+Will: Not unless he reserved a power of revocation: it's irrevocable, and volunteer beneficiaries can enforce it.
+Hannah: With a third-party trustee, how must each kind of property be transferred?
+Will: Four methods. Land by deed and, for registered land, registration. Certificated shares by a completed stock transfer form and entry in the company's register. Chattels by delivery or deed of gift. And an equitable interest by signed writing.
+Hannah (summing up): Until the property vests in the trustees, volunteers can't enforce the trust, barring an exception; once it does, it's irrevocable unless a power of revocation was reserved.
+Will: Correct: vesting first, then no going back without a reserved power.
+## Block 5: Declaring oneself trustee or transferring: Milroy v Lord and Choithram v Pagarani
+Hannah: Before declaring yourself trustee, one on vesting: Gita names Hari trustee of her shares for her nephew, but never completes a stock transfer form. Can the nephew, a volunteer, enforce it?
+Will (scenario pause): <think>
+Will: No: the shares never vested in Hari, so the trust isn't constituted. The tempting answer leans on Gita's clear intention; intention doesn't vest shares.
+Hannah: That's the trap: no vesting, nothing to enforce.
+Will: Now, declaring oneself trustee or transferring. A settlor who declares himself trustee constitutes the trust at once on a valid declaration, with signed writing for land; no transfer is needed, because he already holds the legal title.
+Hannah: Can a failed transfer be saved by treating it as a declaration?
+Will: Never: equity won't perfect an imperfect gift, so a failed transfer to a trustee or donee isn't treated as a declaration that the owner holds on trust, however clear his intention. And equity won't assist a volunteer: someone who gave no consideration can't compel the settlor to complete an incompletely constituted trust or a gift.
+Hannah: Can a gift ever work without the property reaching all the trustees?
+Will: Yes, under Choithram v Pagarani: a settlor's present gift of property to a trust of which he is one of the trustees is complete in equity, though not transferred to the others; he holds it as one trustee and can't resile.
+Hannah: What are the conditions for that?
+Will: Two: words of present, immediate gift to an existing trust, there set up in the same composite transaction; and the legal title already vested in the settlor as one of the trustees. Once made, the gift can't be revoked. Words of outright gift to a trust are read as a gift to its trustees on its trusts; equity won't strive officiously to defeat a gift.
+Hannah: And what must happen to the property afterwards?
+Will: The settlor, and after his death his personal representatives, must transfer it into all the trustees' names. Unlike Milroy v Lord, where a failed transfer to a third-party trustee isn't saved as a declaration of trust, vesting in one trustee suffices here, because the settlor is himself a trustee. And unlike Re Rose, he needn't have done everything in his power, because a trustee already holds the property.
+Hannah (summing up): A failed transfer isn't saved as a declaration of trust; a settlor's present gift to a trust he's a trustee of is complete in equity.
+Will: Yes: a settlor who is a trustee completes the gift by his words.
+## Block 6: Exceptions: the rule in Re Rose and the unconscionability extension
+Hannah: Before Re Rose, one on the settlor as trustee: Jai sets up a foundation with himself among the trustees, declares he gives it all his wealth, but transfers nothing. Is the gift complete?
+Will (scenario pause): <think>
+Will: Yes, in equity: a present gift to a trust of which he's a trustee, holding the legal title, so he can't go back on it. The tempting answer is Milroy v Lord, but that's a third-party trustee.
+Hannah: Right: Jai is himself a trustee, so it binds him.
+Will: Now the exceptions: Re Rose and the unconscionability extension. Equity won't assist a volunteer, but there are three named exceptions: Re Rose, Strong v Bird and Choithram v Pagarani; proprietary estoppel can also give a volunteer a remedy. Under Re Rose, a gift, or a transfer to trustees, is complete in equity once the transferor has done everything in his power to transfer the legal title. The transferee takes the beneficial interest, and the transferor holds the legal title on constructive trust until registration.
+Hannah: What counts as everything in his power for shares, and for registered land?
+Will: For shares, executing the stock transfer form and delivering it with the share certificate to the transferee or the company; registration by the company is outside his control. For registered land, executing the transfer and delivering it, with anything else needed for registration, to the transferee or the Land Registry, so the transferee can apply to register without further help from him.
+Hannah: And if a step is still outstanding, does the gift fail?
+Will: A third party's outstanding step, such as directors' approval of a share transfer or registration, doesn't stop the rule, because it's outside his power. But if something remains for the transferor himself to do, the gift fails and equity won't assist the volunteer. That covers a form he hasn't signed or still holds, and the wrong method of transfer.
+Hannah: From when is the gift complete, and can he revoke it?
+Will: From the date of the last act within his power, not registration; that date decides questions such as whether the property formed part of the donor's estate. Once the rule applies, he can't revoke: he holds the legal title on trust for the transferee and mustn't obstruct registration.
+Hannah: And where he hasn't done everything in his power?
+Will: Under Pennington v Waine, the gift may still be complete in equity where it would be unconscionable for the donor to go back on it. There the signed share transfer form wasn't delivered, but the donee had been told of the gift, agreed to become a director in reliance on it, and been told he need do nothing more. It's applied narrowly: an intention to give isn't enough on its own, and it didn't save a gift where the donor handed over a blank, undated transfer form but never supplied the share certificate.
+Hannah (summing up): A gift is complete in equity once the transferor has done everything in his power to transfer; failing that, it may be where going back would be unconscionable.
+Will: Yes: his own steps done, or, applied narrowly, unconscionability.
+## Block 7: Fortuitous vesting, the rule in Strong v Bird, and donationes mortis causa
+Hannah: Before Strong v Bird, one on Re Rose: Kay signs a stock transfer form for her nephew, sends it with the certificate to the company, and dies before he's registered. Are the shares in her estate?
+Will (scenario pause): <think>
+Will: No: registration was the company's step, so she'd done everything in her power, and the gift was complete in equity when she sent them. The tempting answer says legal title hadn't passed; equity dates the gift from her last act.
+Hannah: That's right: her last act, not registration, decides it.
+Will: Now the donor's death, and the rule in Strong v Bird: an imperfect lifetime gift is perfected when the intended donee becomes the donor's executor, because the legal title vests in the donee on the donor's death.
+Hannah: What must the donor have intended?
+Will: A present intention to make an immediate gift of specific property; an intention to give in the future, for example by his will, isn't enough.
+Hannah: And how long must that intention last?
+Will: Unchanged until his death: dealing with the property inconsistently with the gift, by selling it, using it or leaving it to another, breaks the continuity and the rule fails. The donee must also become the executor, and so acquire the legal title, though one of several executors is enough. Re James extended the rule to an administrator, but that's doubted.
+Hannah: And when the rule applies, who keeps the property?
+Will: The donee-executor keeps it beneficially, against the residuary beneficiaries. It also releases a debt: if a creditor intended to forgive a debt and the debtor becomes the creditor's executor, the debt is extinguished.
+Hannah (summing up): Strong v Bird perfects an imperfect lifetime gift when the donee becomes the donor's executor, if an immediate gift of specific property was intended, unchanged until death.
+Will: Right: immediate, unchanged, and the donee as executor.
+## Block 8: Workshop task: trusts and powers in a will
+Hannah: Before the workshop task, one mixing Re Rose and Strong v Bird: Leo tells his nephew his shares are his now and signs a transfer form, but keeps it. He makes the nephew executor and dies without changing his mind. Does the nephew keep them?
+Will (scenario pause): <think>
+Will: Yes, under Strong v Bird: an immediate gift of specific shares, intended unchanged until death, and the nephew became executor. The tempting answer is that keeping the form defeats the gift; it defeats Re Rose, not Strong v Bird.
+Hannah: Yes: Re Rose fails, but becoming executor perfects the gift.
+Will: Finally, the workshop task: trusts and powers in a will. A life tenant is entitled to the income only, not the capital; the remainderman is entitled to the capital when the life interest ends; and the trustees must act even-handedly between them.
+Hannah: How is that different from an object of a discretionary trust?
+Will: An object has no proprietary interest in the fund, only a hope of benefit: he can't demand payment or assign an entitlement, but can require the trustees to consider exercising their discretion properly, and go to court if they don't.
+Hannah: Can the trustees hold income back instead of paying it out?
+Will: Under a non-exhaustive discretionary trust, yes: it allows them to accumulate income instead of distributing it. An exhaustive one requires them to distribute all the income.
+Hannah (summing up): A life tenant is entitled to the income only, not the capital; a discretionary object has no proprietary interest, only a hope of benefit.
+Will: Spot on: the life tenant is entitled, the object can only hope.
+## Recap
+Hannah: Last, one on the will: Max's will leaves a fund's income on discretionary trust for his grandchildren, and one demands a fixed share. Can she insist?
+Will (scenario pause): <think>
+Will: No: as an object she has only a hope of benefit, though she can make the trustees consider exercising their discretion properly. The tempting answer treats her as a life tenant, entitled to income, which she isn't.
+Hannah: Correct: a hope, not an entitlement.
+Will: Now the quick-fire round, one line an area.
+Hannah: What's the summary for signed writing?
+Will (quick-fire pause): <think>
+Will: A lifetime trust of land needs the settlor's own signed writing, then or later; without it, it's unenforceable, not void.
+Hannah: What's the summary for trusts without the writing?
+Will (quick-fire pause): <think>
+Will: Resulting, implied and constructive trusts need no writing; late signed writing proves an express trust as existing from the oral declaration.
+Hannah: What's the summary for the statute as an instrument of fraud?
+Will (quick-fire pause): <think>
+Will: Land transferred on an oral trust can't be kept beneficially by pleading the missing writing; an owner's oral self-declaration of land is unenforceable, not void.
+Hannah: What's the summary for constitution and vesting?
+Will (quick-fire pause): <think>
+Will: Until the property vests in the trustees, volunteers can't enforce the trust, barring an exception; once it does, it's irrevocable unless a power of revocation was reserved.
+Hannah: What's the summary for declaring yourself trustee?
+Will (quick-fire pause): <think>
+Will: A failed transfer isn't saved as a declaration of trust; a settlor's present gift to a trust he's a trustee of is complete in equity.
+Hannah: What's the summary for Re Rose and unconscionability?
+Will (quick-fire pause): <think>
+Will: A gift is complete in equity once the transferor has done everything in his power to transfer; failing that, it may be where going back would be unconscionable.
+Hannah: What's the summary for Strong v Bird?
+Will (quick-fire pause): <think>
+Will: Strong v Bird perfects an imperfect lifetime gift when the donee becomes the donor's executor, if an immediate gift of specific property was intended, unchanged until death.
+Hannah: What's the summary for the workshop task?
+Will (quick-fire pause): <think>
+Will: A life tenant is entitled to the income only, not the capital; a discretionary object has no proprietary interest, only a hope of benefit.
+Hannah: And what's the whole workshop in one sentence?
+Will: A lifetime trust of land needs the settlor's signed writing unless it's resulting, implied or constructive; and volunteers can enforce a trust only once the property is vested in the trustees, unless an exception applies.

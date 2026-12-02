@@ -1,0 +1,174 @@
+---
+id: trusts-ws07-rev-v1
+unit: u-bpp-Trusts-07
+guide_hash: 1e9da27e12
+made: 2026-12-02T08:46:09+00:00
+kind: revision
+title: Trusts WS07 · Revision · 18 min
+map:
+- Introduction to purpose trusts; charitable status: benefits and requirements
+- Heads of charity and key charitable purposes
+- Wholly and exclusively charitable; political purposes
+- Public benefit
+- The cy-pres doctrine
+- Non-charitable purpose trusts: the Endacott exceptions, enforcement and failure
+- Perpetuity
+recap:
+- A non-charitable purpose trust is generally void; a charitable trust is valid if exclusively charitable, within a head, and for the public benefit.
+- Fit the purpose within a head, then apply its limits: those in need needn't be poor, but must have a need the trust relieves.
+- Every purpose must be charitable, so 'charitable or benevolent' fails, though merely incidental purposes don't matter; a mainly political trust isn't charitable.
+- Public benefit is never presumed, and a personal nexus means no section of the public, except for relief of poverty.
+- Failure at the outset needs a general charitable intention for cy-pres; failure after the trust took effect needs none, on the statutory occasions.
+- A purpose trust directly and tangibly benefiting ascertainable individuals is valid, if its objects are certain and it's limited to the perpetuity period.
+- A non-charitable purpose trust is void unless it can't outlast the common law perpetuity period; the 125-year period isn't for purpose trusts.
+summary: A purpose trust is generally void because no beneficiary can enforce it, unless it's charitable: exclusively charitable, within a head and for the public benefit; a non-charitable one that survives must not outlast the common law perpetuity period.
+invented:
+- Priya
+- Tom
+- Kate
+- Ruth
+- Sam
+guide_only:
+- P:TR-3-12
+---
+## Map
+Will: Today's question: when can a trust for a purpose, rather than for people, be valid? Seven areas, in three parts. First, purpose trusts and charitable status.
+Hannah: What's in the middle part, on charitable purposes, public benefit and cy-pres?
+Will: Four areas: the heads of charity; exclusively charitable and political purposes; public benefit; and cy-pres.
+Hannah: And what about the last part, on non-charitable purpose trusts and perpetuity?
+Will: Two areas: when a non-charitable purpose gift still works, and how long a trust can last.
+Hannah: First, a warm-up on constitution. Priya signs a stock transfer form giving her shares to her nephew, and posts it with the certificate to the company. She dies before he's registered. Is the gift complete?
+Will (scenario pause): <think>
+Will: Yes, in equity: she'd done everything in her power to transfer the legal title, and registration was the company's step. The tempting answer, that equity won't assist a volunteer, bites only where something remains for the transferor herself to do.
+Hannah: So nothing was left for Priya herself to do, and that completes the gift.
+## Block 1: Introduction to purpose trusts; charitable status: benefits and requirements
+Will: Yes. Now, purpose trusts and charitable status: why is a purpose trust usually void, and when is a charitable one valid? Under the beneficiary principle, a non-charitable purpose trust is generally void: there must be a beneficiary to enforce it, and a trust for an abstract purpose has none.
+Hannah: Then why doesn't that sink a charitable trust?
+Will: Because the Attorney-General and the Charity Commission enforce charitable trusts, so they're exempt from the beneficiary principle. They also needn't satisfy the certainty of objects tests, as long as the purposes are exclusively charitable. And they can last forever.
+Hannah: And what does a trust need to be charitable?
+Will: Three requirements. One, its purposes are exclusively charitable. Two, they fall within one or more of the descriptions of purposes in the Charities Act. There are 13. Three, they're for the public benefit.
+Hannah (summing up): A non-charitable purpose trust is generally void; a charitable trust is valid if exclusively charitable, within a head, and for the public benefit.
+Will: Yes: void without a beneficiary, valid with all three requirements.
+## Block 2: Heads of charity and key charitable purposes
+Hannah: Before the heads of charity, a question on the beneficiary principle. Tom's will leaves money on trust to keep his vintage cars polished, which isn't charitable. Can anyone enforce it?
+Will (scenario pause): <think>
+Will: No one, so it's generally void: an abstract purpose has no beneficiary. The tempting answer, the Attorney-General, enforces charitable trusts only.
+Hannah: Right: no beneficiary and no charity, so nobody can make the trustees act.
+Will: Yes. Now, the heads of charity: which purposes are charitable, and what does each require? Fit the purpose within a head, then apply that head's limits. The Act lists 13.
+Hannah: Which are the first four heads?
+Will: The first four are the prevention or relief of poverty; the advancement of education; religion; and health or the saving of lives.
+Hannah: Which four come next?
+Will: The next four are citizenship or community development; the arts, culture, heritage or science; amateur sport; and human rights, conflict resolution or reconciliation, and religious or racial harmony or equality and diversity.
+Hannah: And which two follow those?
+Will: There are two: environmental protection or improvement, and the relief of those in need.
+Hannah: And how does the list finish?
+Will: With three more: animal welfare; the efficiency of the armed forces, or of the police, fire and rescue or ambulance services; and any other purpose recognised as charitable or analogous.
+Hannah: Is education only formal teaching?
+Will: No. It includes training, and research that adds to communicable knowledge. It also covers museums and libraries, and bodies ancillary to an educational institution, like a students' union. But merely increasing knowledge, with no educational value, isn't charitable.
+Hannah: And how wide is religion?
+Will: It includes a religion with more than one god, or with no belief in a god, so it isn't confined to those recognising a supreme deity. But the trust must advance the religion, by promoting it, spreading its message or sustaining belief. And public benefit must be shown, so a gift to a cloistered contemplative order fails.
+Hannah: Which sports and games count as charitable?
+Will: Those that promote health by involving physical or mental skill or exertion, so chess or bridge can qualify. But target shooting doesn't: its health benefits don't come from the activity itself.
+Hannah: Does relief of those in need just mean the poor?
+Will: No. It's relief of those in need because of youth or age, ill-health or disability, or financial hardship or other disadvantage, including by providing accommodation or care. They needn't be poor, but they must have a need the trust relieves.
+Hannah (summing up): Fit the purpose within a head, then apply its limits: those in need needn't be poor, but must have a need the trust relieves.
+Will: Yes: head first, then its limits, and need isn't the same as poverty.
+## Block 3: Wholly and exclusively charitable; political purposes
+Hannah: Before exclusively charitable purposes, a question on the heads. A trust provides sheltered flats for elderly people, whatever their means. Can that be charitable?
+Will (scenario pause): <think>
+Will: Yes: relieving those in need because of age includes providing accommodation, and the residents have a need the flats relieve. The tempting answer, that they must be poor, mixes it up with the poverty head.
+Hannah: Right: a need linked to age is enough, without any poverty.
+Will: Yes. Now, wholly and exclusively charitable purposes, and political ones: must every purpose be charitable, and can a charity campaign? The purposes must be exclusively charitable. So a gift for "charitable or benevolent" purposes fails, because benevolent purposes needn't be charitable. But "charitable and benevolent" is valid. And a non-charitable purpose that's merely incidental or ancillary doesn't prevent charitable status.
+Hannah: And can a charity campaign to change the law?
+Will: A trust is not charitable when its main purpose is political: changing the law or government policy, or supporting a party. But campaigning ancillary to a charitable purpose is allowed. So a health charity may campaign for a law serving its work, but a trust set up mainly to get that law passed isn't charitable.
+Hannah (summing up): Every purpose must be charitable, so 'charitable or benevolent' fails, though merely incidental purposes don't matter; a mainly political trust isn't charitable.
+Will: Yes: every purpose charitable, and politics only as a means.
+## Block 4: Public benefit
+Hannah: Before public benefit, a question mixing two areas. A trust's main purpose is to make the government change its policy on animal testing. Animal welfare is a head, so is it charitable?
+Will (scenario pause): <think>
+Will: No: its main purpose is political. The tempting answer is yes, because animal welfare is a head, but campaigning is allowed only as ancillary to a charitable purpose.
+Hannah: So the head can't save it when campaigning is the whole point.
+Will: Yes. Now, public benefit: how is it shown, and when is a class too private? It isn't presumed for any head, and it has two aspects. The purpose must be beneficial: an identifiable benefit, with any detriment or harm not outweighing it. And it must benefit the public or a sufficient section of it.
+Hannah: When is a class of people not a section of the public?
+Will: When it's defined by a personal nexus: a relationship to named individuals, or employment by a particular company. So an educational trust for employees' children isn't charitable. The exception is relief of poverty.
+Hannah: How does that poverty exception work?
+Will: A trust to relieve poverty among a settlor's relatives or a company's employees can be charitable despite the personal nexus. But a gift to relieve the poverty of named individuals is a private trust.
+Hannah: And how do fee-charging charities, like private schools, show public benefit?
+Will: Only if the poor aren't wholly excluded and receive more than a minimal or token benefit. The trustees decide how to provide it.
+Hannah (summing up): Public benefit is never presumed, and a personal nexus means no section of the public, except for relief of poverty.
+Will: Yes: nothing is presumed, and only poverty escapes the personal nexus.
+## Block 5: The cy-pres doctrine
+Hannah: Before cy-pres, a question on public benefit. Kate sets up a trust to relieve poverty among her relatives. Does the family link stop it being charitable?
+Will (scenario pause): <think>
+Will: No, it can be charitable: relatives are a personal nexus, but relief of poverty is the exception. The tempting answer is that the family link defeats it, which would be right for an educational trust.
+Hannah: Right: poverty is the one purpose where a family class still works.
+Will: Yes, only poverty. Now, the cy-pres doctrine: when a charitable trust fails, when is its property applied cy-pres? Where the conditions are met, instead of going back on resulting trust, and the conditions depend on when it failed.
+Hannah: What happens when it fails at the outset?
+Will: Then the property is applied cy-pres only if the donor had a general charitable intention.
+Hannah: And what about a trust that fails after taking effect?
+Will: Then it's applied cy-pres without need for a general intention, on the occasions in the Charities Act, such as a surplus or a purpose that becomes impossible. By contrast, a legacy to a named charity that closed before the testator died fails at the outset, so it needs a general charitable intention.
+Hannah: What's the trap in the occasion about an area or a class?
+Will: It isn't enough that the area or class is no longer relevant. The occasion covers an area that has ceased to be a unit for some other purpose, or an area or class that has ceased to be suitable or practical in administering the gift.
+Hannah: And how is suitability judged?
+Will: Having regard to the spirit of the gift, and the social and economic circumstances prevailing at the time of the proposed alteration.
+Hannah (summing up): Failure at the outset needs a general charitable intention for cy-pres; failure after the trust took effect needs none, on the statutory occasions.
+Will: Yes: timing decides whether intention matters.
+## Block 6: Non-charitable purpose trusts: the Endacott exceptions, enforcement and failure
+Hannah: Before non-charitable purpose trusts, a question on cy-pres. A charitable trust built a village hall, and money is left over. Does the surplus need a general charitable intention to go cy-pres?
+Will (scenario pause): <think>
+Will: No: the trust failed after taking effect, so the surplus goes cy-pres on the statutory occasions without one. Looking for a general intention is the trap: that's only for failure at the outset.
+Hannah: Right: a surplus is a later failure, so no intention is needed.
+Will: Yes, none. Now, non-charitable purpose trusts: the Endacott exceptions, enforcement and failure. When can such a gift still work, and who takes if it fails? Besides the anomalous exceptions, ask whether it's a trust for persons.
+Hannah: What makes something a trust for persons?
+Will: Under the Re Denley principle, a trust expressed as a purpose that directly and tangibly benefits ascertainable individuals, is valid as a trust for persons. The objects must be certain, and it must be limited to the perpetuity period. Contrast an abstract purpose: no beneficiary can enforce it, so it's generally void.
+Hannah: And what about a gift to a club?
+Will: A gift to an unincorporated association, like a club, is usually saved by treating it as a gift to the members on the terms of its rules: a contract-holding gift, not a purpose trust.
+Hannah: And if a non-charitable purpose trust fails, where does the property go?
+Will: It's held on resulting trust for the settlor or his estate.
+Hannah (summing up): A purpose trust directly and tangibly benefiting ascertainable individuals is valid, if its objects are certain and it's limited to the perpetuity period.
+Will: Yes: a direct and tangible benefit to ascertainable individuals makes it a trust for persons.
+## Block 7: Perpetuity
+Hannah: Before perpetuity, a question on trusts for persons. Ruth's will leaves land as a playing field for a named hotel's clearly defined staff, limited to the perpetuity period. Is it void?
+Will (scenario pause): <think>
+Will: No: it directly and tangibly benefits ascertainable individuals, so it's a valid trust for persons. The tempting answer, void under the beneficiary principle, catches only abstract purposes.
+Hannah: Right: the staff benefit directly, so it isn't an abstract purpose.
+Will: Yes. Now, perpetuity: how long can a trust last, and which rule applies? There are two. Remoteness of vesting covers interests under trusts for persons, and gifts to a charity that are to vest on a future event. Inalienability limits how long a non-charitable purpose trust can last.
+Hannah: Where do charitable trusts stand on those rules?
+Will: They aren't subject to inalienability, so they can last indefinitely. But a gift to a charity that's to vest on a future event must vest within the perpetuity period, applying wait and see. That period is 125 years.
+Hannah: Does that catch every future gift to a charity?
+Will: Not every one. It applies under an instrument taking effect on or after 6 April 2010, except a will made before that date. And a gift over from one charity to another, where the property is vested in another charity immediately before the event, is outside it.
+Hannah: How long can a non-charitable purpose trust last?
+Will: Including the anomalous exceptions, it's void unless it's limited so that it cannot outlast the common law period. That period is a human life in being plus 21 years.
+Hannah: And what's the period where no life is chosen?
+Will: Then it's 21 years, and an animal's life can't be used. The statutory period doesn't apply to purpose trusts, so one is void from the outset unless it must end within the common law period.
+Hannah (summing up): A non-charitable purpose trust is void unless it can't outlast the common law perpetuity period; the 125-year period isn't for purpose trusts.
+Will: Yes: purpose trusts take the common law period instead.
+## Recap
+Hannah: Before the summaries, a last question on perpetuity. Sam's will leaves money to look after his horse for the rest of the horse's life. Can the horse's life measure the perpetuity period?
+Will (scenario pause): <think>
+Will: No: an animal's life can't be used, so a trust for the rest of the horse's life isn't limited to the common law period, and it's void. The tempting answer is yes, as if any life would do; and the statutory 125-year period doesn't save it, because it doesn't apply to purpose trusts.
+Hannah: Right: the horse's life can't measure it, and the statutory period doesn't save it, so the trust is void.
+Will: Yes: only a human life can measure it.
+Hannah: What's the summary for purpose trusts and charitable status?
+Will (quick-fire pause): <think>
+Will: A non-charitable purpose trust is generally void; a charitable trust is valid if exclusively charitable, within a head, and for the public benefit.
+Hannah: What's the summary for the heads of charity?
+Will (quick-fire pause): <think>
+Will: Fit the purpose within a head, then apply its limits: those in need needn't be poor, but must have a need the trust relieves.
+Hannah: What's the summary for exclusively charitable and political purposes?
+Will (quick-fire pause): <think>
+Will: Every purpose must be charitable, so 'charitable or benevolent' fails, though merely incidental purposes don't matter; a mainly political trust isn't charitable.
+Hannah: What's the summary for public benefit?
+Will (quick-fire pause): <think>
+Will: Public benefit is never presumed, and a personal nexus means no section of the public, except for relief of poverty.
+Hannah: What's the summary for cy-pres?
+Will (quick-fire pause): <think>
+Will: Failure at the outset needs a general charitable intention for cy-pres; failure after the trust took effect needs none, on the statutory occasions.
+Hannah: What's the summary for non-charitable purpose trusts?
+Will (quick-fire pause): <think>
+Will: A purpose trust directly and tangibly benefiting ascertainable individuals is valid, if its objects are certain and it's limited to the perpetuity period.
+Hannah: What's the summary for perpetuity?
+Will (quick-fire pause): <think>
+Will: A non-charitable purpose trust is void unless it can't outlast the common law perpetuity period; the 125-year period isn't for purpose trusts.
+Hannah: And what decides most of this workshop's questions, in one sentence?
+Will: A purpose trust is generally void because no beneficiary can enforce it, unless it's charitable: exclusively charitable, within a head and for the public benefit; a non-charitable one that survives must not outlast the common law perpetuity period.

@@ -1,0 +1,169 @@
+---
+id: trusts-ws02-rev-v1
+unit: u-bpp-Trusts-02
+guide_hash: cea5ac6573
+made: 2026-12-02T08:46:09+00:00
+kind: revision
+title: Trusts WS02 · Revision · 18 min
+map:
+- Certainty of objects
+- Beneficiaries: proprietary and personal rights
+- Fixed and discretionary trusts, and powers of appointment
+- Vested and contingent interests
+- Capital and income
+- The rule in Saunders v Vautier
+recap:
+- A fixed trust needs a complete list; a discretionary trust, a conceptually certain, workable class; uncertain objects leave certain property on resulting trust for the settlor.
+- A fixed beneficiary owns a share he can sell; a discretionary object has only a hope; while the trust continues, compensation goes into the fund.
+- Must distribute means a discretionary trust; may choose not to appoint means a mere power, and unappointed property passes under any gift in default, otherwise on resulting trust.
+- A vested interest survives the beneficiary's death before possession; a contingent one fails if he dies before meeting the condition; the wording decides which.
+- From 18, a contingent beneficiary whose interest carries the intermediate income has a right to its income, subject to any prior interest or contrary intention.
+- Adult beneficiaries of full capacity, together absolutely entitled and all agreeing, can end the trust and take the property, whatever the settlor intended.
+summary: Wording decides most questions: must distribute means a discretionary trust, may choose not to a mere power, a remaining condition a contingent interest; but beneficiaries all adult, of full capacity, together absolutely entitled and agreeing can end the trust.
+invented:
+- the testator, his sister and his nephew (warm-up)
+- Priya
+- Tom
+- the settlor's nieces and his sister
+- Leo, aged 19
+- Sam, aged 19
+- Ruth and her two sisters
+guide_only:
+- P:TR-1.1.2-04 (evidential uncertainty: on the coverage list, but not in the guide's text)
+- P:NEW-TR-01 (unworkability and a mere power: on the coverage list, but not in the guide's text)
+- P:TR-2.2-04 and add:3 (a sole vested beneficiary at 18, despite postponed payment or a direction to accumulate: its core is said once, as P:TR-2.1-09)
+---
+## Map
+Will: Today's big question: who gets what under a trust? Six areas in two groups: certainty of objects alone, then five on beneficial entitlement.
+Hannah: Which five areas make up beneficial entitlement?
+Will: Two on what a beneficiary has: his rights, then trusts and powers. Then three on timing and money: vested and contingent interests; capital and income; and the rule in Saunders v Vautier.
+Hannah: First, a warm-up on certainty of intention: a will leaves a house to a sister "in full confidence that she will look after my nephew". Is there a trust for the nephew?
+Will (scenario pause): <think>
+Will: No: "in full confidence" is precatory, a moral obligation only, so the sister takes absolutely. Naming the nephew is the trap: a trust arises only where the context shows a binding obligation.
+Hannah: Got it: words of confidence alone create only a moral duty, unless the context shows a binding obligation.
+## Block 1: Certainty of objects
+Will: Now, certainty of objects: which test applies, and when does a class fail?
+Hannah: What's the test for a fixed trust?
+Will: The complete list test: the trustees must be able to draw up a complete list of every beneficiary. Each beneficiary takes a defined share, so a class that is conceptually uncertain or cannot be fully listed makes the trust fail.
+Hannah: And for a discretionary trust, where the trustees choose who benefits?
+Will: The "is or is not" test. The trust is valid if it can be said with certainty of any given person that he is or is not a member of the class; a complete list is not needed.
+Hannah: That sounds easier. What's the catch?
+Will: The class must be conceptually certain, defined in words with a clear meaning. So "relatives" and "dependants" pass, but vague terms such as "friends" or "people with a moral claim" fail for a discretionary trust. The trap: the easier test saves you the list, not the meaning.
+Hannah: Can a conceptually certain class still fail?
+Will: Yes. A discretionary trust fails for administrative unworkability if the class is so wide it cannot form anything like a class, even when it is conceptually certain.
+Hannah: What must discretionary trustees actually do?
+Will: Consider whether and how to exercise their discretion, survey the range of objects and consider individual appointments. If they fail to distribute, the court may appoint new trustees, direct representative beneficiaries to prepare a scheme, or itself direct distribution.
+Hannah: And when the objects are uncertain?
+Will: If the trust property is certain but the beneficial interests or objects are uncertain, the trustee holds the property on resulting trust for the settlor, or his estate.
+Hannah (summing up): A fixed trust needs a complete list; a discretionary trust, a conceptually certain, workable class; uncertain objects leave certain property on resulting trust for the settlor.
+Will: Yes: a list, a clear and workable class, or a resulting trust.
+## Block 2: Beneficiaries: proprietary and personal rights
+Hannah: Before beneficiaries' rights, a question on certainty of objects. Priya transfers shares to trustees on discretionary trust for her old friends. Who ends up with them?
+Will (scenario pause): <think>
+Will: Priya, on resulting trust: "friends" isn't conceptually certain, so the trust fails, though the shares are certain. The tempting answer is that no complete list is needed; true, but the class still needs a clear meaning.
+Hannah: Clear: no clear concept, no trust, and the shares go back to Priya.
+Will: Now, beneficiaries' proprietary and personal rights: what can a beneficiary own and enforce?
+Hannah: What does a beneficiary under a fixed trust hold, and what can any beneficiary enforce?
+Will: A fixed beneficiary has a defined proprietary interest in the trust property, which he can sell, give away or mortgage, and which binds the trustees. And every beneficiary can require the trust to be duly administered and sue the trustees for breach of trust. But while the trust continues, the trustee must restore the trust fund, so compensation is paid into the fund, not to the claimant beneficiary.
+Hannah: Does the object of a discretionary trust own anything?
+Will: No proprietary interest in the fund, only a hope of benefit. He cannot demand payment or assign an entitlement, but can require the trustees to consider exercising their discretion properly, and can go to court if they don't.
+Hannah (summing up): A fixed beneficiary owns a share he can sell; a discretionary object has only a hope; while the trust continues, compensation goes into the fund.
+Will: Yes: a share to sell, or only a hope.
+## Block 3: Fixed and discretionary trusts, and powers of appointment
+Hannah: Before fixed and discretionary trusts, a question on beneficiaries' rights. Tom, an object of a discretionary trust, demands his share. Must the trustees pay him?
+Will (scenario pause): <think>
+Will: They needn't: Tom has only a hope of benefit, so he can't demand payment; treating him as a fixed beneficiary is the trap. He can only require the trustees to consider exercising their discretion properly, and go to court if they don't.
+Hannah: Agreed: a right to be considered, not to be paid.
+Will: Now, fixed and discretionary trusts, and powers of appointment: who decides each share, and must it be exercised?
+Hannah: Who fixes the shares in a fixed interest trust?
+Will: The trust instrument fixes each beneficiary's share or interest, so the trustees have no discretion over who takes or how much.
+Hannah: And how does a discretionary trust differ?
+Will: The trustees must distribute, or consider distributing, but choose which members of the class benefit and in what amounts. No object has a fixed share, only a hope of benefit plus the right to be considered and to ensure proper administration.
+Hannah: How do you tell a discretionary trust from a mere power?
+Will: By construction. If the trustees must distribute, it's a discretionary trust. If they may choose not to appoint, it's a mere power, and unappointed property passes under any gift in default, otherwise on resulting trust. A gift in default suggests, but does not prove, a power. And the is or is not test applies to both.
+Hannah: What duties come with a power held by a trustee?
+Will: That's a fiduciary power. It need not be exercised, but the trustee must consider from time to time whether to exercise it and, when he does, must take relevant matters into account and act within its terms and for its proper purpose.
+Hannah: And a power held by someone who isn't a trustee?
+Will: That personal power need not even be considered, but any exercise must still be within its terms and not for an improper purpose, a fraud on the power.
+Hannah: Can the objects of either power force an appointment?
+Will: They cannot compel its exercise, but can challenge an appointment outside the power or a fraud on it. The objects of a fiduciary power can also go to court over a breach of these duties, for example to have the trustee removed or an appointment made in breach set aside.
+Hannah (summing up): Must distribute means a discretionary trust; may choose not to appoint means a mere power, and unappointed property passes under any gift in default, otherwise on resulting trust.
+Will: Yes: duty means trust, freedom means power.
+## Block 4: Vested and contingent interests
+Hannah: Before vested and contingent interests, a question on trusts and powers. Trustees "may" appoint among the settlor's nieces, with a gift in default to his sister, and never appoint. Who takes?
+Will (scenario pause): <think>
+Will: The sister: the trustees may choose not to appoint, so it's a mere power, and the gift in default takes. A court-ordered distribution is the trap, but that's only for a discretionary trust.
+Hannah: Neat: a power, so the gift in default takes.
+Will: Now, vested and contingent interests: what if the beneficiary dies first?
+Hannah: What are the two kinds of vested interest?
+Will: An interest is vested in possession when the beneficiary is entitled to enjoy it now. It's vested in interest when the beneficiary is identified and no condition remains, but enjoyment is postponed until a prior interest ends, like the remainderman in "to A for life, then to B". A vested interest is not lost if the beneficiary dies before it falls into possession: it passes under his will or intestacy.
+Hannah: What makes an interest contingent?
+Will: It depends on a condition that may never be met, for example "to C if she reaches 25". Until it is met, the beneficiary has no right to the capital.
+Hannah: And if he dies before meeting the condition?
+Will: His interest fails. The property passes under any gift over; otherwise, under a lifetime trust it is held on resulting trust for the settlor, and under a will it falls into residue or, if the failed gift was itself of residue, passes on intestacy.
+Hannah: How do you tell from the wording which kind you have?
+Will: The wording decides. A gift "to D, to be paid to him at 25", or one giving D all the income meanwhile, is vested with payment postponed; a gift "to D if, or when, or at, he reaches 25" is contingent.
+Hannah: And when can D call for the vested gift?
+Will: If he is of full mental capacity and solely and absolutely entitled, with no gift over or divesting condition, he can call for it at 18 under Saunders v Vautier.
+Hannah (summing up): A vested interest survives the beneficiary's death before possession; a contingent one fails if he dies before meeting the condition; the wording decides which.
+Will: Yes: survival for a vested interest, failure for an unmet condition.
+## Block 5: Capital and income
+Hannah: Before capital and income, a question mixing two areas. A fund is held "for Leo, to be paid to him at 25", with no gift over or divesting condition. Leo is 19, with full capacity. Can he have it now?
+Will (scenario pause): <think>
+Will: Yes: that wording makes his interest vested with payment postponed, and he's solely and absolutely entitled, so he can call for it at 18 under Saunders v Vautier. Waiting is the trap; that's for a contingent gift.
+Hannah: Nicely put: vested, so he can call for it now.
+Will: Now, capital and income. The statutory power over a minor's income, section 31, applies only if the beneficiary's interest carries the intermediate income.
+Hannah: Which interests carry the intermediate income?
+Will: Vested interests do. Contingent interests in residue, and specific gifts, generally do. But a contingent pecuniary legacy generally does not, subject to limited exceptions.
+Hannah: What happens to income not used for a minor's maintenance?
+Will: It must be accumulated. At 18, the accumulations go to the beneficiary if his interest was vested, or if he then becomes absolutely entitled to capital; otherwise they're added to capital and follow it.
+Hannah: And what changes once a contingent beneficiary reaches 18?
+Will: The trustees must pay him the income of his share until the interest vests or fails: a right to income, not a discretionary payment. But only where the interest carries the intermediate income, and subject to any prior interest and to any contrary intention in the trust instrument.
+Hannah: Who gets what under a life interest trust?
+Will: The life tenant is entitled to the income only, not the capital; the remainderman is entitled to the capital when the life interest ends; and the trustees must act even-handedly between them.
+Hannah (summing up): From 18, a contingent beneficiary whose interest carries the intermediate income has a right to its income, subject to any prior interest or contrary intention.
+Will: Yes: income as of right, within those limits.
+## Block 6: The rule in Saunders v Vautier
+Hannah: Before the rule in Saunders v Vautier, a question on capital and income. Trustees hold a share of residue for Sam, aged 19, "if he reaches 25". Is Sam entitled to its income now?
+Will (scenario pause): <think>
+Will: Yes, as of right: he's over 18, and a contingent interest in residue generally carries the intermediate income, so he gets it until his interest vests or fails, subject to any prior interest or contrary intention. Accumulation is the trap: that's during minority.
+Hannah: Agreed: as an adult, he gets the income.
+Will: Now, the rule in Saunders v Vautier. Beneficiaries who are all adult, of full mental capacity and together absolutely entitled to the whole beneficial interest can end the trust and call for the trust property, whatever the settlor intended.
+Hannah: Who counts as adult and capable here?
+Will: Each beneficiary must be at least 18, the age of majority, and have mental capacity. If any beneficiary is a minor, unborn or lacks capacity, the rule cannot be used.
+Hannah: Can the trustees refuse to hand it over?
+Will: Once the rule is invoked, they must transfer the trust property to the beneficiaries or as they direct, and the trust ends; they cannot refuse because the settlor wanted the trust to continue.
+Hannah: What if there are several beneficiaries?
+Will: All must agree. But a beneficiary with a fixed share of property that can be divided without loss, such as cash or listed shares, may call for his own share alone. He cannot where division would harm the others, for example land or a majority holding in a private company.
+Hannah: What about a contingent beneficiary, or a discretionary object?
+Will: A beneficiary whose interest is contingent cannot call for the property alone before the condition is met, because others may still take: gift-over or default beneficiaries, or the settlor under a resulting trust. Discretionary objects can use the rule only if the class is closed and all of them, adult and of full capacity, act together; one object alone cannot.
+Hannah: Can they use the rule to control how the trust is run?
+Will: No: it only lets them end the trust and take the property. But by statute, if no one is nominated in the trust instrument to appoint new trustees, the beneficiaries can give written directions. They must be all adult and of full capacity, and together absolutely entitled. The directions can be for a trustee to retire or for the trustees to appoint a named person, or both, unless the trust instrument excludes this.
+Hannah: And when some are minors, unborn or lack capacity?
+Will: The court may approve a variation or ending of the trust on their behalf if it is for their benefit.
+Hannah (summing up): Adult beneficiaries of full capacity, together absolutely entitled and all agreeing, can end the trust and take the property, whatever the settlor intended.
+Will: Yes: together they can end it, whatever the settlor wanted.
+## Recap
+Hannah: Last question, on Saunders v Vautier: Ruth and her two sisters, all adult and of full capacity, have equal fixed shares in a cash fund. Can Ruth take hers alone?
+Will (scenario pause): <think>
+Will: Yes. Her share is fixed and cash divides without loss, so she may call for it alone. The trap is thinking all must agree: that's for ending the whole trust.
+Hannah: Well spotted: divisible cash lets her go alone. Now the quick-fire round: what's the summary for certainty of objects?
+Will (quick-fire pause): <think>
+Will: A fixed trust needs a complete list; a discretionary trust, a conceptually certain, workable class; uncertain objects leave certain property on resulting trust for the settlor.
+Hannah: What's the summary for what a beneficiary owns and can enforce?
+Will (quick-fire pause): <think>
+Will: A fixed beneficiary owns a share he can sell; a discretionary object has only a hope; while the trust continues, compensation goes into the fund.
+Hannah: What's the summary for trusts and powers of appointment?
+Will (quick-fire pause): <think>
+Will: Must distribute means a discretionary trust; may choose not to appoint means a mere power, and unappointed property passes under any gift in default, otherwise on resulting trust.
+Hannah: What's the summary for vested and contingent interests?
+Will (quick-fire pause): <think>
+Will: A vested interest survives the beneficiary's death before possession; a contingent one fails if he dies before meeting the condition; the wording decides which.
+Hannah: What's the summary for capital and income?
+Will (quick-fire pause): <think>
+Will: From 18, a contingent beneficiary whose interest carries the intermediate income has a right to its income, subject to any prior interest or contrary intention.
+Hannah: What's the summary for the rule in Saunders v Vautier?
+Will (quick-fire pause): <think>
+Will: Adult beneficiaries of full capacity, together absolutely entitled and all agreeing, can end the trust and take the property, whatever the settlor intended.
+Hannah: And what decides most of this workshop's questions, in one sentence?
+Will: Wording decides most questions: must distribute means a discretionary trust, may choose not to a mere power, a remaining condition a contingent interest; but beneficiaries all adult, of full capacity, together absolutely entitled and agreeing can end the trust.

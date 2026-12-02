@@ -1,0 +1,224 @@
+---
+id: trusts-ws09-rev-v1
+unit: u-bpp-Trusts-09
+guide_hash: f7535dbf3a
+made: 2026-12-02T08:46:10+00:00
+kind: revision
+title: Trusts WS09 · Revision · 19 min
+map:
+- Family homes: the framework, express declarations and resulting trusts
+- Joint names: the presumption of equal shares, rebutting it and quantifying
+- Sole name: establishing an interest and quantifying it
+- Proprietary estoppel: its nature and the two situations
+- The elements of proprietary estoppel, and the assurance
+- Reliance and detriment
+- Unconscionability
+- Remedy, and proprietary estoppel compared with constructive trusts
+- Also examinable: the equity and successors; improvements by spouses
+recap:
+- A signed declaration of the shares is conclusive, barring four exceptions; without one, a shared home goes by constructive trust, not resulting trust.
+- Joint names mean equal shares unless a different common intention is proved, which is unusual; contributions needn't decide the shares.
+- In sole name, the non-owner needs an actual common intention plus detrimental reliance; only the size of the share can be imputed.
+- Estoppel can succeed on an oral land deal in a family context, but not in a commercial one where both knew a formal contract was needed.
+- The assurance need only be clear enough in its context, but it must relate to identified property, though property as it exists at death can suffice.
+- The assurance must be a reason, not necessarily the only one; detriment must be substantial but needn't be financial.
+- Claims rarely fail on unconscionability, but a commercial claimant who knows the deal isn't legally binding gets no estoppel.
+- The expectation is the usual starting point and never exceeded, adjusted where meeting it would be out of all proportion to the detriment, or for early receipt of property promised on death.
+- The equity can bind a successor, subject to the priority rules; a spouse's substantial contribution to improvements may earn a share, unless otherwise agreed.
+summary: In a family home without a signed declaration, joint names start equal and sole name needs an actual common intention relied on to the claimant's detriment; a proved estoppel gives a flexible remedy, usually starting from the expectation.
+invented:
+- Sam
+- Ali
+- Priya
+- Tom
+- Jess
+- Dan
+- Ravi
+- Joe
+- Edna
+- Liam
+- Mo
+- Owen
+- Rhys
+- Gwen
+- Leila
+- Ben
+guide_only: []
+---
+## Map
+Will: Today's question: who owns a couple's home in equity, and when can a promise about land found a claim? Nine areas, in three groups.
+Hannah: What's in the family homes group?
+Will: The framework and express declarations, then joint names, then sole name.
+Hannah: And what's in the proprietary estoppel group?
+Will: Its nature, the elements and the assurance, then reliance and detriment.
+Hannah: What comes after reliance and detriment?
+Will: Unconscionability, then remedy. Also examinable: successors in title, and improvements by spouses.
+Hannah: First, a warm-up from implied trusts. A wife puts money in her husband's name for nothing. Is that presumed a gift?
+Will (scenario pause): <think>
+Will: No: advancement covers a husband's transfer to his wife, not the reverse, so he holds on presumed resulting trust for her. The tempting answer, a gift, gets advancement backwards.
+Hannah: So her transfer raises a resulting trust, not a gift.
+
+## Block 1: Family homes: the framework, express declarations and resulting trusts
+Will: Yes, one way only. Now family homes: the framework, express declarations and resulting trusts. These rules cover cohabitants, and married couples where divorce powers don't apply, say against a third party; on divorce, the court's wide redistribution powers apply instead. Outside divorce, a declaration of the beneficial interests in signed writing is conclusive, and contributions are then irrelevant.
+Hannah: How can a signed declaration be undone?
+Will: Four ways. It can be set aside for fraud or mistake, and also for undue influence. It can be rectified, or varied by agreement. And proprietary estoppel can affect it.
+Hannah: What about an unsigned agreement on share sizes?
+Will: It's given effect if the claimant relied on it to their detriment. Shares can later be varied by agreement too, via a constructive trust without signed writing, again only with detrimental reliance.
+Hannah: Why not a resulting trust, based on who paid?
+Will: A purchase money resulting trust presumes property in another's name, or joint names, is held for whoever paid towards the price, proportionately. It doesn't apply to a shared family home.
+Hannah: Where is the resulting trust still used?
+Will: For investment or commercial purchases, though even then the parties' actual intentions may lead to the constructive trust; in the family home, the common intention constructive trust replaces it.
+Hannah (summing up): A signed declaration of the shares is conclusive, barring four exceptions; without one, a shared home goes by constructive trust, not resulting trust.
+Will: Yes: signed writing first, then the constructive trust.
+
+## Block 2: Joint names: the presumption of equal shares, rebutting it and quantifying
+Hannah: Before joint names, a question on declarations. Sam and Ali's signed transfer declares equal shares, though Sam paid nearly everything. Do they share equally?
+Will (scenario pause): <think>
+Will: They do: the declaration is conclusive, so contributions are irrelevant. Shares matching what Sam paid is the tempting answer, but that's resulting trust thinking.
+Hannah: So the signed declaration beats the money.
+Will: Yes, writing wins. Now joint names with no declaration. Equity follows the law: they're beneficial joint tenants in equal shares, and whoever claims unequal shares must prove a different common intention.
+Hannah: How hard is that to prove?
+Will: Displacing it is unusual, and the court looks at the whole course of dealing over the property. Intentions can also change over time, for example after separation when one alone pays the mortgage and outgoings.
+Hannah: How are the shares then worked out?
+Will: Not by resulting trust arithmetic, so shares needn't match financial contributions; and contributions after purchase, like mortgage instalments or substantial improvements, can count.
+Hannah: What if no actual intention about the size of the shares is found?
+Will: With none, express or inferred, the court may impute fair shares on the whole course of dealing, but only to size shares, never to decide whether there's any interest.
+Hannah (summing up): Joint names mean equal shares unless a different common intention is proved, which is unusual; contributions needn't decide the shares.
+Will: Yes: equal to start, burden on whoever wants more.
+
+## Block 3: Sole name: establishing an interest and quantifying it
+Hannah: Before sole name, a question on joint names. Since splitting from Tom, Priya alone pays the mortgage on their joint home. Can she get more than an equal share?
+Will (scenario pause): <think>
+Will: Possibly: intentions can change after separation, though she bears the burden and it's unusual. The tempting answer, that joint title fixes equal shares, forgets that's only the start.
+Hannah: So a changed intention can shift shares, with Priya bearing the burden.
+Will: Yes, her burden. Now sole name. The legal owner starts with the whole beneficial interest; the non-owner must prove a common intention that they should share it, and detrimental reliance on it. That intention can't be imputed: at acquisition it must be actual, express or inferred from conduct.
+Hannah: And once there's an interest, how big is it?
+Will: Its size follows the whole course of dealing, and a fair share can be imputed if no actual intention about shares is found.
+Hannah: What makes an express common intention?
+Will: An agreement, arrangement or understanding to share beneficially, from actual discussions, however imprecise. Without a written declaration, it founds a constructive trust if the claimant then relies on it to their detriment. The discussions must be about sharing ownership: general assurances, or decorating and supervising building work without an agreement to share, aren't enough. But an excuse for leaving the claimant off the title is evidence of a common intention to share.
+Hannah: What counts as detrimental reliance here?
+Will: Conduct they wouldn't reasonably have undertaken unless they believed they had an interest; not necessarily paying towards the price. Heavy building work counts, or paying household expenses so the other can pay the mortgage.
+Hannah: With no express agreement, how is an intention inferred?
+Will: Most readily from direct contributions to the deposit, price or mortgage. Rosset doubted less would do, but the highest courts now look at the whole course of dealing, so indirect contributions can support it too.
+Hannah: What's an indirect contribution, then?
+Will: A payment freeing the owner to pay the mortgage, like household bills. It may support an inferred intention, and counts towards quantification. And a direct contribution can both prove the intention and be the detrimental reliance.
+Hannah (summing up): In sole name, the non-owner needs an actual common intention plus detrimental reliance; only the size of the share can be imputed.
+Will: Yes: real intention for the interest, imputing only for size.
+
+## Block 4: Proprietary estoppel: its nature and the two situations
+Hannah: Before proprietary estoppel, a question on sole name. Jess pays the bills so Dan, the sole owner, can pay the mortgage; ownership was never discussed. Can she have an interest?
+Will (scenario pause): <think>
+Will: She may: that indirect contribution can support an inferred common intention. Rosset's doubt about anything short of direct contributions is the tempting answer, but it's been overtaken.
+Hannah: So paying bills can found an inferred intention, never an imputed one.
+Will: Yes, inferred, not imputed. Now proprietary estoppel: its nature and the two situations. It can found a cause of action: a sword, unlike promissory estoppel.
+Hannah: What about an oral land agreement that fails the writing rule?
+Will: The statute saves only resulting, implied and constructive trusts, so the claim succeeds where the facts also give rise to a constructive trust. In a domestic or family context, estoppel can succeed without a contract; but in a commercial context where the parties knew they still needed a formal contract, it can't.
+Hannah: What's the second situation?
+Will: Acquiescence: an owner who stands by, knowing the claimant is acting in the mistaken belief that he has a right in the owner's land, can be estopped, though no assurance was given.
+Hannah (summing up): Estoppel can succeed on an oral land deal in a family context, but not in a commercial one where both knew a formal contract was needed.
+Will: Yes: family deals can succeed without a contract; knowing commercial parties can't.
+
+## Block 5: The elements of proprietary estoppel, and the assurance
+Hannah: Before the elements and the assurance, a question on acquiescence. Ravi builds on Joe's land, wrongly thinking it's his; Joe knows and says nothing. Can Joe be estopped?
+Will (scenario pause): <think>
+Will: Yes, by acquiescence: he stood by knowing of Ravi's mistake. The tempting answer, no estoppel without an assurance, misses this second situation.
+Hannah: So knowing silence can estop Joe without any assurance.
+Will: Yes, by standing by. Now the elements of proprietary estoppel, and the assurance. All four elements are needed: first, an assurance by the owner that the claimant has or will acquire a right in the owner's property; second, reliance on it; then detriment as a result, and that it would be unconscionable for the owner to go back on the assurance.
+Hannah: How clear must the assurance be?
+Will: Clear enough in its context. It can be inferred from conduct and hints over a long period. The property it concerns must be identified, though that can mean the property as it stands at death.
+Hannah: Can a promise to leave property by will count?
+Will: Yes, even though wills are revocable, if the claimant reasonably relied on it as a promise.
+Hannah (summing up): The assurance need only be clear enough in its context, but it must relate to identified property, though property as it exists at death can suffice.
+Will: Yes: clear in context, tied to identified property, even as it stands at death.
+
+## Block 6: Reliance and detriment
+Hannah: Before reliance and detriment, a question on the assurance. Edna promised her nephew Liam her farm on her death, then left it by will to charity. Does revocability defeat him?
+Will (scenario pause): <think>
+Will: No: a promise to leave property by will can found an estoppel though wills are revocable, if he reasonably relied on it as a promise. Treating revocability as fatal is the tempting mistake.
+Hannah: So reasonable reliance on the promise counts, despite the revocable will.
+Will: Yes, as a promise. Now reliance and detriment. The assurance must be a reason for the claimant's conduct, but needn't be the only one. Where an assurance and later detriment are shown, reliance may be inferred, putting the burden on the owner to disprove it.
+Hannah: What counts as detriment?
+Will: Something substantial, though not necessarily financial: examples include years of working for little or nothing, and caring. Giving up a career or home counts too. The court weighs any benefits received against it.
+Hannah (summing up): The assurance must be a reason, not necessarily the only one; detriment must be substantial but needn't be financial.
+Will: Yes: one reason among several, detriment beyond money.
+
+## Block 7: Unconscionability
+Hannah: Before unconscionability, a question on reliance. Mo worked for low wages on his uncle's farm, partly for the promised farm, partly for love of the work. Is reliance defeated?
+Will (scenario pause): <think>
+Will: No: the promise needn't be his only reason, and with assurance and detriment shown, reliance may be inferred. The tempting answer, that Mo would have worked anyway, is for the uncle to prove.
+Hannah: So a mixed motive still counts, and the burden is the uncle's.
+Will: Yes, the uncle's burden. Now unconscionability. It's judged on the whole picture and links the elements; it's shown where the owner repudiates an assurance the claimant relied on to his detriment.
+Hannah: Can a claim fail on that alone?
+Will: Rarely. Even with assurance, reliance and detriment, the claim fails if going back isn't unconscionable, judged on the whole relationship as it stands when the owner seeks to renege.
+Hannah: What happens in a commercial deal?
+Will: In a commercial context, where the claimant knows the agreement isn't legally binding, say it's subject to contract or still being negotiated, there's no estoppel: he took the risk.
+Hannah (summing up): Claims rarely fail on unconscionability, but a commercial claimant who knows the deal isn't legally binding gets no estoppel.
+Will: Yes: rare failures, except the knowing commercial claimant.
+
+## Block 8: Remedy, and proprietary estoppel compared with constructive trusts
+Hannah: Before remedy, a question mixing two areas. Owen orally promises his brother Rhys part of the family farm if he quits his job, and he does. Does having no contract defeat Rhys?
+Will (scenario pause): <think>
+Will: No: in a family context, estoppel can succeed without a contract. The commercial rule is the tempting answer, but it bars only a claimant who knew a commercial deal wasn't legally binding.
+Hannah: So no contract is no bar in a family setting.
+Will: Yes, the setting decides. Now remedy, and estoppel compared with constructive trusts. The court satisfies the equity flexibly and at its discretion. Its usual starting point is the claimant's expectation, or its money value.
+Hannah: When is that expectation adjusted?
+Will: Where fulfilling it would be out of all proportion to the detriment. It's also adjusted to reflect early receipt of property promised on death.
+Hannah: Can the claimant ever get more than the expectation?
+Will: Never, in amount or by early receipt without a discount. Where more than one remedy would remove the unconscionability, the defendant should in principle choose.
+Hannah: When is holding the defendant to his promise inappropriate?
+Will: For example, where he no longer owns the property, or it would force warring parties to live together. The court then gives the remedy that does justice, such as money or a lesser interest, testing whether the defendant would act unconscionably in conferring it.
+Hannah: What range of remedies is there?
+Will: At the top, a transfer of the freehold or a right to occupy for life.
+Hannah: And what comes further down?
+Will: Including a lease, an easement, a charge or lien, or a money award.
+Hannah: How does estoppel differ from a constructive trust?
+Will: Estoppel rests on an assurance and gives a discretionary remedy; the common intention constructive trust rests on a shared intention about beneficial ownership of the home, and gives a share in it.
+Hannah (summing up): The expectation is the usual starting point and never exceeded, adjusted where meeting it would be out of all proportion to the detriment, or for early receipt of property promised on death.
+Will: Yes: the expectation caps the award and usually starts it, adjusted where meeting it would be out of all proportion to the detriment, or for early receipt.
+
+## Block 9: Also examinable: the equity and successors; improvements by spouses
+Hannah: Before successors and spouses, a question on remedy. Gwen is promised a cottage on her aunt's death, moves in to care for her full time, then after a few weeks the aunt reneges and Gwen goes straight back to her old job and flat. Does Gwen get the cottage?
+Will (scenario pause): <think>
+Will: Probably not: the cottage would be out of all proportion to so short a detriment, so money is likelier. The tempting answer treats the expectation as guaranteed, but it's only the start.
+Hannah: So a brief detriment can shrink the remedy to money.
+Will: Yes, in proportion. Now, also examinable: the equity and successors, and improvements by spouses. The equity arising before the court's order is an interest in registered land, capable of binding a successor in title, subject to the priority rules.
+Hannah: Can a spouse or civil partner earn a share by improving property?
+Will: Yes, as can an engaged person: a substantial contribution in money or money's worth to improving property may earn a share or an enlarged share, unless they agreed otherwise.
+Hannah (summing up): The equity can bind a successor, subject to the priority rules; a spouse's substantial contribution to improvements may earn a share, unless otherwise agreed.
+Will: Yes: priority rules for successors, improvements for spouses.
+
+## Recap
+Hannah: Before the summaries, a question on spouses. Leila pays for a substantial extension to her husband Ben's house, in his sole name. Can she get a share?
+Will (scenario pause): <think>
+Will: She may: a wife's substantial contribution in money or money's worth to improving property can earn her a share, unless they agreed otherwise. The tempting answer, nothing without a common intention to share, misses this separate route for spouses.
+Hannah: So as a spouse, Leila's substantial improvements may win her a share, unless the couple agreed otherwise.
+Will: Yes, a separate route. Now the quick-fire round.
+Hannah: What's the summary for family homes, express declarations and resulting trusts?
+Will (quick-fire pause): <think>
+Will: A signed declaration of the shares is conclusive, barring four exceptions; without one, a shared home goes by constructive trust, not resulting trust.
+Hannah: What's the summary for homes in joint names?
+Will (quick-fire pause): <think>
+Will: Joint names mean equal shares unless a different common intention is proved, which is unusual; contributions needn't decide the shares.
+Hannah: What's the summary for homes in one partner's sole name?
+Will (quick-fire pause): <think>
+Will: In sole name, the non-owner needs an actual common intention plus detrimental reliance; only the size of the share can be imputed.
+Hannah: What's the summary for the nature of proprietary estoppel?
+Will (quick-fire pause): <think>
+Will: Estoppel can succeed on an oral land deal in a family context, but not in a commercial one where both knew a formal contract was needed.
+Hannah: What's the summary for the elements and the assurance?
+Will (quick-fire pause): <think>
+Will: The assurance need only be clear enough in its context, but it must relate to identified property, though property as it exists at death can suffice.
+Hannah: What's the summary for reliance and detriment?
+Will (quick-fire pause): <think>
+Will: The assurance must be a reason, not necessarily the only one; detriment must be substantial but needn't be financial.
+Hannah: What's the summary for unconscionability?
+Will (quick-fire pause): <think>
+Will: Claims rarely fail on unconscionability, but a commercial claimant who knows the deal isn't legally binding gets no estoppel.
+Hannah: What's the summary for the remedy?
+Will (quick-fire pause): <think>
+Will: The expectation is the usual starting point and never exceeded, adjusted where meeting it would be out of all proportion to the detriment, or for early receipt of property promised on death.
+Hannah: What's the summary for successors and improvements by spouses?
+Will (quick-fire pause): <think>
+Will: The equity can bind a successor, subject to the priority rules; a spouse's substantial contribution to improvements may earn a share, unless otherwise agreed.
+Hannah: And what single sentence decides most of this workshop's questions?
+Will: In a family home without a signed declaration, joint names start equal and sole name needs an actual common intention relied on to the claimant's detriment; a proved estoppel gives a flexible remedy, usually starting from the expectation.

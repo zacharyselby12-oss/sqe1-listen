@@ -1,0 +1,185 @@
+---
+id: trusts-ws10-rev-v1
+unit: u-bpp-Trusts-10
+guide_hash: 21b1a46e15
+made: 2026-12-02T08:46:10+00:00
+kind: revision
+title: Trusts WS10 · Revision · 18 min
+map:
+- Trustees' role: the office, pay and core duties
+- Appointment of trustees
+- Removal and retirement of trustees
+- Dispositive duties and powers
+- Power of advancement
+- Power of maintenance
+recap:
+- Trustees act unpaid unless remuneration is authorised, and private trustees unanimously unless the instrument says otherwise; exemption clauses can exclude gross negligence, never actual fraud.
+- Appointment goes in order: the trust instrument's nominee, if able and willing; then the surviving or continuing trustees; then the last one's personal representatives.
+- A trustee can retire by deed without a replacement if a trust corporation or at least two persons remain, and the co-trustees and anyone with power to appoint consent by deed.
+- Paying the wrong person is a breach even if honest, and contrary intention in the trust instrument displaces maintenance and advancement.
+- Trustees may advance capital to anyone entitled to capital, but never prejudicing a prior interest unless its holder exists, is of full age and consents in writing.
+- Maintenance lets trustees use income for a beneficiary under 18 only if the interest carries the intermediate income; unused income is accumulated.
+summary: Most questions turn on who holds the power and whether its conditions are met, and the trust instrument leads: its nominee, if able and willing, appoints first, and its contrary intention displaces maintenance and advancement.
+invented:
+- Ann
+- Ben
+- Tom
+- Priya
+- Omar
+- Carl
+- Dan
+- Ella
+- Grace
+- Harry
+- Isla
+- 25
+guide_only:
+- P:TR-8.1-13 (disclaiming the trusteeship before acceptance: not in this workshop's guide text)
+---
+## Map
+Will: Who can be a trustee, how do trustees come and go, and when must or may they pay out? Six areas in two groups: the trustees' role, appointment, and removal and retirement; then dispositive duties and powers, advancement and maintenance.
+Hannah: First, one from last time, on family homes. Ann and Ben buy in joint names with no declared shares, and Ann paid most of the price. Does she get more?
+Will (scenario pause): <think>
+Will: Not automatically: in joint names shares start equal, and Ann must prove a different common intention. A resulting trust by contribution is tempting, but it doesn't apply to a shared family home.
+Hannah: Yes: equal to start, and the burden is on her.
+
+## Block 1: Trustees' role: the office, pay and core duties
+Will: First, the trustees' role. Trustees of a private trust must act unanimously unless the trust instrument provides otherwise; charitable trustees may act by majority.
+Hannah: Can a trustee charge for their work?
+Will: They act unpaid unless remuneration is authorised in one of four ways: a charging clause, the court, all the beneficiaries, or statute. Under statute, a trust corporation, other than one of a charitable trust, is entitled to reasonable remuneration automatically.
+Hannah: What about a professional trustee?
+Will: Acting in a professional capacity, and not as a sole or charity trustee, they're entitled only if each other trustee agrees in writing. And the statute doesn't apply where the trust instrument makes provision about remuneration, nor to lay trustees.
+Hannah: Are a trustee's expenses treated the same way?
+Will: No: any trustee may be reimbursed from the trust fund for expenses properly incurred acting for the trust; that isn't remuneration.
+Hannah: What standard of care does a trustee owe?
+Will: Such care and skill as is reasonable in the circumstances, having regard to any special knowledge or experience they have or claim. A trustee acting in the course of a business or profession is held to the special knowledge or experience reasonably expected of a person in it.
+Hannah: Can the trust instrument exclude liability?
+Will: An exemption clause can exclude liability for negligence, even gross negligence. It can't exclude actual fraud, meaning dishonesty: the irreducible core of honesty and good faith stays. So carelessness can be covered; dishonesty can't.
+Hannah (summing up): Trustees act unpaid unless remuneration is authorised, and private trustees unanimously unless the instrument says otherwise; exemption clauses can exclude gross negligence, never actual fraud.
+Will: Yes: authority for pay, and no cover for dishonesty.
+
+## Block 2: Appointment of trustees
+Hannah: Before appointing trustees, one on their role. A deed excludes liability for any loss, and Tom, a trustee, loses money through gross negligence. Is he liable?
+Will (scenario pause): <think>
+Will: No: an exemption clause can cover even gross negligence. It's tempting to think that goes too far, but only actual fraud is beyond it.
+Hannah: Right: only dishonesty is beyond its reach.
+Will: Now appointment: who can act, and who appoints? Any adult with mental capacity, or a trust corporation, can be a trustee. Adult means 18 or over: appointing a minor as trustee of an express trust is void.
+Hannah: How many trustees can there be?
+Will: For a trust of land, four at most: if more are named, the first four able and willing to act hold the legal title. That limit excludes land held for charitable, ecclesiastical or public purposes, and personalty has no maximum. A sale of trust land needs two trustees, or a trust corporation, to give a valid receipt for capital money, so the buyer overreaches.
+Hannah: What if the settlor is the trustee, or there's no trustee at all?
+Will: A settlor who declares himself trustee constitutes the trust at once on a valid declaration, with the required writing for land. And a trust doesn't fail for want of a trustee: if none is appointed or all refuse, the settlor or the testator's personal representatives hold on trust until trustees are appointed, and the court can appoint.
+Hannah: What about a gift by will to a minor?
+Will: A minor can't give a good receipt, so paying the minor direct doesn't discharge the personal representatives. Unless the will allows payment to the minor or a parent, they pay a parent or guardian, appoint trustees of the share, or hold it on trust until 18.
+Hannah: When can a trustee be replaced?
+Will: On six grounds, in writing, in two groups of three. The trustee is dead, remains outside the UK for more than twelve months, or wishes to be discharged. Or the trustee refuses to act, is unfit or incapable of acting, or is a minor.
+Hannah: And who makes that appointment?
+Will: It's an order. First, the person the trust instrument nominates, if able and willing. Then the surviving or continuing trustees, including a refusing or retiring trustee willing to act. Then the personal representatives of the last surviving or continuing trustee.
+Hannah: Can you add trustees without replacing anyone?
+Will: Yes, in writing, where there are no more than three trustees, but not so as to take the number above four.
+Hannah: Where do the beneficiaries come in?
+Will: Two look-alike rules. Under Saunders v Vautier, beneficiaries who are all adult, of full mental capacity and together absolutely entitled to the whole beneficial interest can end the trust and call for the property, whatever the settlor intended. The deciding one is the statutory direction: the same beneficiaries can direct the trustees in writing to retire, to appoint a named person, or both.
+Hannah: Is there a catch with the direction?
+Will: Two. It's unavailable where the trust instrument nominates someone to appoint new trustees, and the settlor can exclude it. So ask: do they want to end the trust, or change the trustees?
+Hannah: Must a trustee directed to retire simply go?
+Will: He must retire by deed only if three conditions are met: reasonable arrangements protect his rights; a trust corporation or at least two persons will remain as trustees; and a new trustee is to be appointed, or the continuing trustees consent by deed.
+Hannah: And when does the court appoint?
+Will: Where it's expedient, and it's inexpedient, difficult or impracticable to do so without the court, for example when no one is able to use the statutory power.
+Hannah (summing up): Appointment goes in order: the trust instrument's nominee, if able and willing; then the surviving or continuing trustees; then the last one's personal representatives.
+Will: Yes: nominee, trustees, then personal representatives.
+
+## Block 3: Removal and retirement of trustees
+Hannah: Before removal and retirement, one on appointment. Priya, nominated in the deed to appoint, is able and willing when a trustee dies. Can the surviving trustees appoint their friend instead?
+Will (scenario pause): <think>
+Will: No: Priya appoints, in writing, as the nominee comes first. The surviving trustees are tempting, but they act only if no nominee is able and willing.
+Hannah: Yes: a willing nominee beats the trustees.
+Will: Now removal and retirement. A trustee can be removed in four ways: by appointing a replacement on the statutory grounds, under an express power in the deed, by a beneficiaries' direction, or by the court under its inherent jurisdiction.
+Hannah: What guides the court there?
+Will: Mainly the welfare of the beneficiaries; friction alone isn't enough unless it prevents proper administration. Don't confuse this with the separate statutory power to appoint a new trustee in substitution for one who lacks capacity, is bankrupt, or is a corporation in liquidation or dissolved, so removing him.
+Hannah: Can a trustee retire without being replaced?
+Will: Yes, by deed, if a trust corporation or at least two persons will remain to act as trustees, and the co-trustees and anyone with power to appoint consent by deed. The two persons needn't be individuals. Say three individual trustees, no one else able to appoint: one retires by deed, the other two consent by deed, and she can go. With only two, she can't retire that way, as only one would remain; she can still retire if a replacement is appointed.
+Hannah: And otherwise, how can a trustee retire?
+Will: In four other ways: by the appointment of a replacement under the statutory power, a beneficiaries' direction, a court order, or the consent of all the beneficiaries.
+Hannah: How does the trust property pass to new trustees?
+Will: An appointment by deed vests it in the new and continuing trustees without a separate conveyance, with three exceptions: land held by way of mortgage; leases with a covenant against assignment without consent, unless consent came before the deed; and shares, which need the transfer registered. Registered land also needs registering at the Land Registry.
+Hannah (summing up): A trustee can retire by deed without a replacement if a trust corporation or at least two persons remain, and the co-trustees and anyone with power to appoint consent by deed.
+Will: Yes: the retiring trustee's deed, who's left, and their consents by deed decide it.
+
+## Block 4: Dispositive duties and powers
+Hannah: Before dispositive duties, one on retirement. Omar and a trust corporation are the trustees, and no one else can appoint. Can Omar retire by deed without a replacement, the corporation consenting by deed?
+Will (scenario pause): <think>
+Will: Yes: a trust corporation remains, and that's enough alone. It's tempting to require two persons, but either will do.
+Hannah: Right: a trust corporation alone suffices.
+Will: Now dispositive duties and powers: must trustees pay, or only may they? A breach of trust is any act or omission contrary to the trust's terms or the duties imposed by law, such as paying the wrong person, even honestly and with no gain.
+Hannah: When must trustees pay out income?
+Will: Once a beneficiary with a contingent interest reaches 18, the trustees must pay them the income of their share until the interest vests or fails, as a right. There are three limits: the interest must carry the intermediate income, it's subject to any prior interest, and it yields to contrary intention in the trust instrument.
+Hannah: What does a discretionary trust demand of its trustees?
+Will: They must consider whether and how to exercise their discretion, survey the range of objects, and consider individual appointments. If they fail to distribute, the court may appoint new trustees, direct representative beneficiaries to prepare a scheme, or itself direct distribution.
+Hannah: How far can the trust instrument displace the statutory powers?
+Will: Contrary intention in the trust instrument displaces both maintenance and advancement. A prior gift of income, or a direction to accumulate, displaces maintenance for the beneficiary whose interest is subject to it. But advancement still applies.
+Hannah: And what if an advance would prejudice that prior interest?
+Will: Then its holder must be in existence, of full age, and consent in writing.
+Hannah (summing up): Paying the wrong person is a breach even if honest, and contrary intention in the trust instrument displaces maintenance and advancement.
+Will: Yes: an honest mistake is still a breach, and the instrument rules.
+
+## Block 5: Power of advancement
+Hannah: Before advancement, one on paying income. Ella's interest is contingent on reaching 25 and carries the intermediate income, with no prior interest or contrary intention. At 18, must the trustees pay her the income?
+Will (scenario pause): <think>
+Will: Yes: the income of her share is now hers as of right, until her interest vests or fails. A discretion is tempting, but that's maintenance, which is only for minors.
+Hannah: Right: at 18 the income becomes hers as of right.
+Will: Now the power of advancement. Trustees may pay or apply capital for the advancement or benefit of any beneficiary entitled to capital, whether absolutely or contingently, in possession or in remainder. That's so even if the interest could be defeated by a power of appointment or the birth of more beneficiaries.
+Hannah: Who can't benefit from it?
+Will: Anyone not entitled to capital: a life tenant with only an income interest, or a mere object of a discretion, needs an express power or the discretion itself.
+Hannah: Whose consent does an advance need?
+Will: No advancement may prejudice a person with a prior life or other interest unless that person is in existence, of full age, and consents in writing.
+Hannah: How much capital can go?
+Will: The cut-off is 1 October 2014. For trusts created or interests arising after it, up to the whole of the beneficiary's presumptive or vested share; for earlier trusts, one half.
+Hannah: What counts as a benefit?
+Will: Any use improving the beneficiary's material situation, including school fees, a business or a home. Even resettling on new trusts, saving tax or discharging a moral obligation can count.
+Hannah: Can the trustees just hand the money over?
+Will: Not for a stated purpose: they must take steps to ensure it's applied for that purpose, and can't pay it over knowing it will be used otherwise.
+Hannah: And what happens to an advance later?
+Will: It's brought into account, called hotchpot, when the beneficiary becomes absolutely entitled; and if their interest later fails, the advance isn't recoverable.
+Hannah (summing up): Trustees may advance capital to anyone entitled to capital, but never prejudicing a prior interest unless its holder exists, is of full age and consents in writing.
+Will: Yes: entitled to capital, and prior interests consent in writing.
+
+## Block 6: Power of maintenance
+Hannah: Before maintenance, one on advancement. Grace has a life interest in income only, and Harry takes the capital after her. Can the trustees advance capital to Grace under the statutory power?
+Will (scenario pause): <think>
+Will: No: the power benefits only those entitled to capital. It's tempting to think any beneficiary qualifies, but Grace would need an express power.
+Hannah: Right: income only, so no statutory advance.
+Will: Now the power of maintenance. While a beneficiary is under 18, the trustees may apply the income of their share for their maintenance, education or benefit.
+Hannah: How freely can they use that income?
+Will: For trusts created or arising after 1 October 2014, as the trustees think fit; for earlier trusts, as is reasonable in all the circumstances.
+Hannah: When does the power apply at all?
+Will: Only where the beneficiary's interest carries the intermediate income. Vested interests do; contingent interests in residue and specific gifts generally do; a contingent pecuniary legacy generally doesn't, subject to limited exceptions.
+Hannah: What happens to the income they don't use?
+Will: It must be accumulated. The accumulations go to the beneficiary at 18 if their interest was vested, or if they then become absolutely entitled to capital; otherwise they're added to capital and follow it.
+Hannah (summing up): Maintenance lets trustees use income for a beneficiary under 18 only if the interest carries the intermediate income; unused income is accumulated.
+Will: Yes: no intermediate income, no maintenance.
+
+## Recap
+Hannah: One last question, mixing maintenance with paying income. Isla's interest in residue is contingent on reaching 25, and the trustees have accumulated income. At 18, does she take the accumulations?
+Will (scenario pause): <think>
+Will: No: she's still contingent and not then absolutely entitled to capital, so they're added to capital. It's tempting to think accumulations always go at 18. But as residue generally carries the intermediate income, her future income is hers as of right, until her interest vests or fails.
+Hannah: Yes: accumulations to capital, future income to her.
+Will: Now the quick-fire round, one summary for each area.
+Hannah: What's the summary for the trustees' role?
+Will (quick-fire pause): <think>
+Will: Trustees act unpaid unless remuneration is authorised, and private trustees unanimously unless the instrument says otherwise; exemption clauses can exclude gross negligence, never actual fraud.
+Hannah: What's the summary for appointing new trustees?
+Will (quick-fire pause): <think>
+Will: Appointment goes in order: the trust instrument's nominee, if able and willing; then the surviving or continuing trustees; then the last one's personal representatives.
+Hannah: What's the summary for removal and retirement?
+Will (quick-fire pause): <think>
+Will: A trustee can retire by deed without a replacement if a trust corporation or at least two persons remain, and the co-trustees and anyone with power to appoint consent by deed.
+Hannah: What's the summary for duties to distribute?
+Will (quick-fire pause): <think>
+Will: Paying the wrong person is a breach even if honest, and contrary intention in the trust instrument displaces maintenance and advancement.
+Hannah: What's the summary for the power of advancement?
+Will (quick-fire pause): <think>
+Will: Trustees may advance capital to anyone entitled to capital, but never prejudicing a prior interest unless its holder exists, is of full age and consents in writing.
+Hannah: What's the summary for the power of maintenance?
+Will (quick-fire pause): <think>
+Will: Maintenance lets trustees use income for a beneficiary under 18 only if the interest carries the intermediate income; unused income is accumulated.
+Hannah: And what decides most of this workshop's questions, in one sentence?
+Will: Most questions turn on who holds the power and whether its conditions are met, and the trust instrument leads: its nominee, if able and willing, appoints first, and its contrary intention displaces maintenance and advancement.
