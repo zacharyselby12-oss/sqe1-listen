@@ -8421,7 +8421,7 @@
       ],
       "summary": "Most questions turn on timing: registration, not completion, passes a registered title; lateness gives damages and compensation, but termination only once time is of the essence; and SDLT runs from the effective date.",
       "madeAt": "2026-12-02T21:44:15+00:00",
-      "status": "queued",
+      "status": "published",
       "pilot": false,
       "approved": false,
       "checks": "Written (v1) from the guide as applied. Code ok (check_script_v23 0 errors; revcheck covers 116/116, about 19 min); known-error scan: 2 phrase hits (ke-ke-ftb-england-only, ke-priority-search-no-s72-3-exception) judged not the error by the Opus check, cleared; Opus episode-check and line-by-line check: 14 fixes merged, 4 applied by fixflow, the rest by one script-revise; Opus changed-lines verify found 2 turns; targeted round 1 (with one repeat-run fix) and a fresh Opus verify found 1 turn; targeted round 2 and a fresh Opus verify: pass; code checks and scan clean. Re-stamped 2026-12-02T11:30:20Z (run r202612021049) after the guide changed (3 lines changed, 3 added, in b1, b3, b5, b8, b11): Opus re-stamp check of the changed lines: pass; known-error scan: 2 phrase hits judged not the error by an Opus triage, cleared; guideHash 1f8ba68366 -> 8316bbe059, fp anew.",
@@ -8440,7 +8440,16 @@
         "b10",
         "b11"
       ],
-      "spec": "2.2"
+      "spec": "2.2",
+      "bytes": 9749892,
+      "seconds": 1219,
+      "words": 2641,
+      "renderedHash": "9d9045bacc97",
+      "renderedAt": "2026-12-02T21:48:30+00:00",
+      "voices": "pair:voice_7636x92kz2nd+voice_7hvws5hbx3yt",
+      "audioUrl": "https://github.com/zacharyselby12-oss/sqe1-listen/releases/download/audio/pp-ws05-rev-v1-b1cfd584.mp3",
+      "siteAudio": "audio/pp-ws05-rev-v1-b1cfd584.mp3",
+      "pubDate": "2026-12-02T21:48:30+00:00"
     }
   ],
   "replays": [
