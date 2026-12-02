@@ -8291,7 +8291,7 @@
       ],
       "summary": "The grant goes to whoever ranks first once those above are cleared off or passed over, comes after the IHT account and the tax due on delivery unless the estate is excepted, and covers only the succession estate.",
       "madeAt": "2026-12-02T12:44:16+00:00",
-      "status": "queued",
+      "status": "published",
       "pilot": false,
       "approved": false,
       "checks": "Written (v1) from the guide as applied. Code ok (check_script_v23 0 errors; revcheck covers 119/119, about 18.6 min by revcheck). Two Opus checks (accuracy, line by line): 17 fixes merged and applied (fixflow), copies synced; known-error scan: 3 hits judged not the error by the ke-triage check (cleared); check of the changed lines: 1 narrow finding, fixed in targeted round 1, its fresh check passed. Code checks and known-error scan clean on the final script.",
@@ -8311,7 +8311,16 @@
         "b11",
         "b12"
       ],
-      "spec": "2.2"
+      "spec": "2.2",
+      "bytes": 9600056,
+      "seconds": 1200,
+      "words": 2464,
+      "renderedHash": "58ad7249a8bd",
+      "renderedAt": "2026-12-02T12:45:47+00:00",
+      "voices": "pair:voice_7636x92kz2nd+voice_7hvws5hbx3yt",
+      "audioUrl": "https://github.com/zacharyselby12-oss/sqe1-listen/releases/download/audio/wae-ws04-rev-v1-54d3cc5c.mp3",
+      "siteAudio": "audio/wae-ws04-rev-v1-54d3cc5c.mp3",
+      "pubDate": "2026-12-02T12:45:47+00:00"
     },
     {
       "id": "wae-ws05-rev-v1",
@@ -8347,7 +8356,7 @@
       ],
       "summary": "PRs are personally liable for loss their breach causes, so they pay debts from the right property, distribute only after the protective waits and searches, and pay only those entitled.",
       "madeAt": "2026-12-02T12:44:16+00:00",
-      "status": "queued",
+      "status": "published",
       "pilot": false,
       "approved": false,
       "checks": "Written (v1) from the guide as applied. Code ok (check_script_v23 0 errors; revcheck covers 156/156, about 19 min by revcheck); known-error scan: 3 phrase hits on one correct sentence (s 35 contrary intention by will, deed or other document) cleared by the Opus ke-triage, 0 left; opus x2 (accuracy 7, line by line 15) via fixflow; one script-revise (turn order, a five-item list, copies); changed lines: 4 narrow findings, fixed in targeted round 1, its check passed. Re-stamped r202612020849 after the guide changed (b1, b4): known-error scan clean (3 phrase hits cleared by Opus triage), restamp check pass.",
@@ -8365,7 +8374,16 @@
         "b9",
         "b10"
       ],
-      "spec": "2.2"
+      "spec": "2.2",
+      "bytes": 9447710,
+      "seconds": 1181,
+      "words": 2636,
+      "renderedHash": "8916f3e28a33",
+      "renderedAt": "2026-12-02T12:45:47+00:00",
+      "voices": "pair:voice_7636x92kz2nd+voice_7hvws5hbx3yt",
+      "audioUrl": "https://github.com/zacharyselby12-oss/sqe1-listen/releases/download/audio/wae-ws05-rev-v1-6d20b936.mp3",
+      "siteAudio": "audio/wae-ws05-rev-v1-6d20b936.mp3",
+      "pubDate": "2026-12-02T12:45:47+00:00"
     }
   ],
   "replays": [
