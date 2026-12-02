@@ -8384,6 +8384,63 @@
       "audioUrl": "https://github.com/zacharyselby12-oss/sqe1-listen/releases/download/audio/wae-ws05-rev-v1-6d20b936.mp3",
       "siteAudio": "audio/wae-ws05-rev-v1-6d20b936.mp3",
       "pubDate": "2026-12-02T12:45:47+00:00"
+    },
+    {
+      "id": "pp-ws05-rev-v1",
+      "unitId": "u-bpp-PP-05",
+      "title": "PP WS05 · Revision · 18 min",
+      "guideHash": "8316bbe059",
+      "script": "scripts/pp-ws05-rev-v1.txt",
+      "scriptHash": "9d9045bacc97",
+      "audio": "audio/pp-ws05-rev-v1.mp3",
+      "recap": [
+        "Registered title passes only on registration; unregistered land passes on completion, but needs first registration within 2 months, or longer by order.",
+        "Delay gives damages and, under the Standard Conditions, compensation from whoever's more in default; terminating needs time of the essence, as after an expired notice to complete.",
+        "SDLT is due within 14 days and LTT within 30, from the effective date, which substantial performance can bring forward.",
+        "Replacing a main residence sold within the previous 3 years avoids the higher rates; first-time buyer relief stops above its limit.",
+        "A home that was always the only or main residence is wholly exempt; otherwise occupation counts, plus the final 9 months if ever the main residence.",
+        "Completion money goes out only once cleared in client account, and never beyond what the firm holds for that client.",
+        "The seller always signs the transfer; the buyer signs too for a declaration of trust, buyer's covenants or other additional provisions.",
+        "Registered land: an application within the priority period takes free of entries made or applied for during it, unless protected by an earlier search ranking ahead; unregistered land: completion within the K15's period takes free of entries after the search.",
+        "The TA13 completion requisitions secure the seller's solicitor's undertaking to redeem the mortgages.",
+        "Under the Standard Conditions the deposit is held as stakeholder, unless before completion the seller uses it as the deposit on buying its own residence in England and Wales, held on terms to the same effect.",
+        "Contracting out must be done before the agreement for lease is exchanged; an auction deposit goes to the auctioneer as the seller's agent."
+      ],
+      "map": [
+        "Completion and the Code for Completion by Post",
+        "Delay and failure to complete: compensation, notice to complete and remedies",
+        "Post-completion steps: SDLT and LTT returns, Companies House and the Land Registry application",
+        "Calculating SDLT and LTT",
+        "Capital gains tax and private residence relief",
+        "Pre-completion steps: the solicitors' checklists and the money",
+        "The transfer deed: drafting, the TR1 and execution",
+        "Pre-completion searches",
+        "Requisitions on title (TA13) and the undertaking to redeem the seller's mortgage",
+        "Holding the deposit: stakeholder, or a related purchase",
+        "Agreements for lease, completing the grant of a lease, and auction deposits"
+      ],
+      "summary": "Most questions turn on timing: registration, not completion, passes a registered title; lateness gives damages and compensation, but termination only once time is of the essence; and SDLT runs from the effective date.",
+      "madeAt": "2026-12-02T21:44:15+00:00",
+      "status": "queued",
+      "pilot": false,
+      "approved": false,
+      "checks": "Written (v1) from the guide as applied. Code ok (check_script_v23 0 errors; revcheck covers 116/116, about 19 min); known-error scan: 2 phrase hits (ke-ke-ftb-england-only, ke-priority-search-no-s72-3-exception) judged not the error by the Opus check, cleared; Opus episode-check and line-by-line check: 14 fixes merged, 4 applied by fixflow, the rest by one script-revise; Opus changed-lines verify found 2 turns; targeted round 1 (with one repeat-run fix) and a fresh Opus verify found 1 turn; targeted round 2 and a fresh Opus verify: pass; code checks and scan clean. Re-stamped 2026-12-02T11:30:20Z (run r202612021049) after the guide changed (3 lines changed, 3 added, in b1, b3, b5, b8, b11): Opus re-stamp check of the changed lines: pass; known-error scan: 2 phrase hits judged not the error by an Opus triage, cleared; guideHash 1f8ba68366 -> 8316bbe059, fp anew.",
+      "part": 1,
+      "of": 1,
+      "blocks": [
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6",
+        "b7",
+        "b8",
+        "b9",
+        "b10",
+        "b11"
+      ],
+      "spec": "2.2"
     }
   ],
   "replays": [

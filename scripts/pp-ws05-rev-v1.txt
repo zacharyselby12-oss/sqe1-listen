@@ -1,0 +1,282 @@
+---
+id: pp-ws05-rev-v1
+unit: u-bpp-PP-05
+guide_hash: 8316bbe059
+made: 2026-12-02T21:44:15+00:00
+kind: revision
+title: PP WS05 · Revision · 18 min
+map:
+- Completion and the Code for Completion by Post
+- Delay and failure to complete: compensation, notice to complete and remedies
+- Post-completion steps: SDLT and LTT returns, Companies House and the Land Registry application
+- Calculating SDLT and LTT
+- Capital gains tax and private residence relief
+- Pre-completion steps: the solicitors' checklists and the money
+- The transfer deed: drafting, the TR1 and execution
+- Pre-completion searches
+- Requisitions on title (TA13) and the undertaking to redeem the seller's mortgage
+- Holding the deposit: stakeholder, or a related purchase
+- Agreements for lease, completing the grant of a lease, and auction deposits
+recap:
+- Registered title passes only on registration; unregistered land passes on completion, but needs first registration within 2 months, or longer by order.
+- Delay gives damages and, under the Standard Conditions, compensation from whoever's more in default; terminating needs time of the essence, as after an expired notice to complete.
+- SDLT is due within 14 days and LTT within 30, from the effective date, which substantial performance can bring forward.
+- Replacing a main residence sold within the previous 3 years avoids the higher rates; first-time buyer relief stops above its limit.
+- A home that was always the only or main residence is wholly exempt; otherwise occupation counts, plus the final 9 months if ever the main residence.
+- Completion money goes out only once cleared in client account, and never beyond what the firm holds for that client.
+- The seller always signs the transfer; the buyer signs too for a declaration of trust, buyer's covenants or other additional provisions.
+- Registered land: an application within the priority period takes free of entries made or applied for during it, unless protected by an earlier search ranking ahead; unregistered land: completion within the K15's period takes free of entries after the search.
+- The TA13 completion requisitions secure the seller's solicitor's undertaking to redeem the mortgages.
+- Under the Standard Conditions the deposit is held as stakeholder, unless before completion the seller uses it as the deposit on buying its own residence in England and Wales, held on terms to the same effect.
+- Contracting out must be done before the agreement for lease is exchanged; an auction deposit goes to the auctioneer as the seller's agent.
+summary: Most questions turn on timing: registration, not completion, passes a registered title; lateness gives damages and compensation, but termination only once time is of the essence; and SDLT runs from the effective date.
+invented:
+- Ana
+- three months
+- Ben
+- 95%
+- Cara
+- Dee
+- 8 months
+- Eve
+- Finn
+- Hal
+- a month
+- Ivy
+- Jo
+- Kai
+guide_only:
+- P:PP-9.1-01 (left to the guide for time)
+- P:PP-9.1-02 (left to the guide for time)
+- P:PP-2.1-06 (left to the guide for time)
+- P:PP-9.2-06 (left to the guide for time)
+- P:PP-9.1-08 (left to the guide for time)
+- P:PP-9.2-07 (left to the guide for time)
+- P:PP-10.1-02 (left to the guide for time)
+- P:PP-10.2-06 (left to the guide for time)
+- P:PP-10.2-05 (left to the guide for time)
+- P:PP-10.2-04 (left to the guide for time)
+- P:PP-10.2-03 (left to the guide for time)
+- P:PP-10.3-01 (left to the guide for time)
+- P:PP-10.3-05 (left to the guide for time)
+- P:PP-10.3-06 (left to the guide for time)
+- P:PP-10.4-01 (left to the guide for time)
+- P:PP-10.4-02 (left to the guide for time)
+- P:PP-10.1-04 (left to the guide for time)
+- P:PP-10.4-03 (left to the guide for time)
+- P:PP-9.2-01 (left to the guide for time)
+- P:PP-13.2-05 (left to the guide for time)
+- P:PP-26-03 (left to the guide for time)
+- P:PP-9.2-08 (not in the guide's checked text)
+- P:PP-27.1.2-02 (left to the guide for time)
+- P:PP-27.1.1-01 (left to the guide for time)
+- P:PP-27.1.1-02 (left to the guide for time)
+- P:PP-7.1.2-06 (left to the guide for time)
+- P:PP-27.1.1-04 (left to the guide for time)
+- P:PP-27.1.2-01 (left to the guide for time)
+- P:PP-27.1.2-05 (left to the guide for time)
+- P:PP-13.6-02 (left to the guide for time)
+- P:PP-29.1-03 (left to the guide for time)
+- P:PP-29.1-05 (left to the guide for time)
+- P:PP-29.2-06 (left to the guide for time)
+- P:PP-29.2-04 (left to the guide for time)
+- P:PP-2.1-05 (not in the guide's checked text)
+- P:PP-7.2-01 (not in the guide's checked text)
+- P:PP-8.3-06 (left to the guide for time)
+- P:PP-8.3-03 (left to the guide for time)
+- P:PP-8.3-11 (left to the guide for time)
+- P:PP-8.1-02 (left to the guide for time)
+- P:PP-8.1-01 (left to the guide for time)
+- P:LL-1.5-04 (left to the guide for time)
+- P:PP-8.1-06 (left to the guide for time)
+- P:PP-8.2-08 (not in the guide's checked text)
+- P:PP-8.2-03 (left to the guide for time)
+- P:PP-8.2-05 (left to the guide for time)
+- P:PP-7.1.1.a-05 (left to the guide for time)
+- P:PP-8.3-02 (not in the guide's checked text)
+- P:PP-2.3-05 (left to the guide for time)
+- P:PP-13.2-03 (left to the guide for time)
+- P:PP-13.2-02 (not in the guide's checked text)
+- P:PP-13.6-01 (not in the guide's checked text)
+- add:1 (left to the guide for time)
+- add:2 (left to the guide for time)
+- add:3 (left to the guide for time)
+- add:4 (left to the guide for time)
+- add:6 (left to the guide for time)
+- add:8 (left to the guide for time)
+- add:14 (left to the guide for time)
+- add:22 (left to the guide for time)
+- add:27 (left to the guide for time)
+- add:28 (left to the guide for time)
+- add:32 (left to the guide for time)
+- add:33 (left to the guide for time)
+- add:35 (left to the guide for time)
+- add:36 (left to the guide for time)
+- add:37 (left to the guide for time)
+- add:38 (left to the guide for time)
+- add:39 (left to the guide for time)
+- add:42 (left to the guide for time)
+---
+## Map
+Will: Today: getting from exchange to a registered title. Eleven areas, in three groups: completion and after, with two taxes; the steps before completion; then deposits and leases.
+Hannah: A warm-up from exchange: which goes to the lender after exchange, the certificate of title or the report on title?
+Will (scenario pause): <think>
+Will: The certificate of title, after exchange and before completion. The report on title goes to the buyer client, before exchange.
+Hannah: Right: certificate to the lender, report to the client.
+## Block 1: Completion and the Code for Completion by Post
+Will: First, completion, usually by post under the Code for Completion by Post. Before sending the money, the buyer's solicitor should verify the seller's solicitor's bank details independently, never relying on emailed changes.
+Hannah: Does the buyer hold the legal title once it completes?
+Will: Not for registered land: the legal title passes only on registration, and until then the seller holds it on bare trust for the buyer. For unregistered land, the legal estate passes on completion. First registration is due within 2 months, or any longer period the registrar allows by order.
+Hannah: And what happens if that first registration deadline is missed?
+Will: The transfer becomes void as to the legal estate, which then reverts to the seller, on bare trust for the buyer.
+Hannah (summing up): Registered title passes only on registration; unregistered land passes on completion, but needs first registration within 2 months, or longer by order.
+Will: Yes: registration, not completion, passes a registered title.
+## Block 2: Delay and failure to complete: compensation, notice to complete and remedies
+Hannah: Before delay, one on completion. Ana completes on unregistered land, and nobody applies for first registration for three months. Who holds the legal estate?
+Will (scenario pause): <think>
+Will: Unless the registrar allowed longer, the seller does, on bare trust for Ana: the transfer is void as to the legal estate. Completing alone didn't secure it.
+Hannah: Yes: the legal estate reverts to the seller.
+Will: Now, delay and failure to complete. Completing late is a breach even though time isn't of the essence. So the innocent party can claim damages for loss caused by the delay, but can't terminate unless time has been made of the essence.
+Hannah: Who pays compensation under the Standard Conditions?
+Will: The party whose total period of default is greater pays the other: the contract rate on the purchase price, less any deposit where the buyer is paying. That runs for the days by which the payer's default exceeds the other's or, if shorter, the actual delay.
+Hannah: How does a party make time of the essence?
+Will: By a notice to complete. Only a party who is ready, able and willing to complete, or would be but for the other's default, can serve one. Served before 2pm on the completion date, it's invalid. Completion is then due within 10 working days, excluding the day it's given, with time of the essence.
+Hannah: Does that deadline bind the party who served the notice as well?
+Will: Yes: it binds both parties, so the server, too, must be ready to complete by the deadline.
+Hannah: Does a seller who rescinds after an expired notice lose its damages?
+Will: No: rescission after an expired notice is termination for breach, not rescission from the start, so loss-of-bargain damages survive. Don't confuse it with rescission for misrepresentation, which unwinds the contract.
+Hannah (summing up): Delay gives damages and, under the Standard Conditions, compensation from whoever's more in default; terminating needs time of the essence, as after an expired notice to complete.
+Will: Right: no termination unless time is of the essence.
+## Block 3: Post-completion steps: SDLT and LTT returns, Companies House and the Land Registry application
+Hannah: Before the post-completion steps, one on delay. Under the Standard Conditions, the seller was one day late with a reply, the buyer three days late with the money. Who pays compensation, and for how long?
+Will (calculation pause): <think>
+Will: The buyer, for two days, on the price less its deposit. Not the whole delay: the seller's late reply is netted off.
+Hannah: Right: it pays only for the excess of its default.
+Will: Now the post-completion steps. For SDLT, return and tax are due within 14 days of the effective date. For LTT, it's 30 days, to the Welsh Revenue Authority. Late filing and late payment attract penalties and interest.
+Hannah: When is the effective date?
+Will: Normally completion. But earlier substantial performance makes that earlier date the effective date, and the deadlines run from it.
+Hannah: What counts as substantial performance?
+Will: For example, the buyer takes possession. Or it pays substantially all the consideration, meaning 90% or more.
+Hannah (summing up): SDLT is due within 14 days and LTT within 30, from the effective date, which substantial performance can bring forward.
+Will: Yes: the clock starts at the effective date.
+## Block 4: Calculating SDLT and LTT
+Hannah: Before calculating SDLT, one on the effective date. Ben's buyer pays 95% of the price at exchange. When does the SDLT deadline start?
+Will (scenario pause): <think>
+Will: At that payment: it's substantial performance, so that's the effective date. Completion is only the default.
+Hannah: Yes: substantial performance brings the effective date forward.
+Will: Now, calculating SDLT and LTT, starting with first-time buyer relief. It's an SDLT relief, so Wales has none. Every buyer must be an individual who has never acquired a major interest in a dwelling, or the equivalent, anywhere in the world, and who intends to live there as their only or main residence. Above the relief's limit there's no relief at all. Within it, the first slice is tax-free and the rest is at a reduced rate; the exam gives the figures.
+Hannah: When does a buyer escape the higher rates for additional dwellings?
+Will: When replacing a main residence. The new dwelling must be intended as the only or main residence, and a previous main residence must already have been sold. That sale must be within the previous 3 years. Buy before selling, and the higher rates are paid, but they can be reclaimed if the old one sells within 3 years of buying the new one.
+Hannah: And is there an equivalent for LTT in Wales?
+Will: Yes: a refund if the previous main residence is sold within 3 years of the new purchase, extended in limited cases.
+Hannah (summing up): Replacing a main residence sold within the previous 3 years avoids the higher rates; first-time buyer relief stops above its limit.
+Will: Yes: sell first, and there's no surcharge.
+## Block 5: Capital gains tax and private residence relief
+Hannah: Before capital gains tax, one on the higher rates. Cara buys her new only home and completes before her old home sells. Does she pay the higher rates?
+Will (scenario pause): <think>
+Will: Yes, but she can reclaim them if the old home sells within 3 years of buying the new one. Replacement avoids them only once the old home is sold.
+Hannah: Right: she pays now and reclaims later.
+Will: Now capital gains tax and private residence relief. Under a contract, the date of disposal is exchange, not completion, or, for a conditional contract, when the condition is satisfied.
+Hannah: When is the gain on a home wholly exempt?
+Will: When it was the owner's only or main residence throughout the ownership. Garden and grounds are covered up to 0.5 hectare, or more where needed for the house's reasonable enjoyment.
+Hannah: And when the owner didn't live there throughout?
+Will: Relief is apportioned by time to actual and deemed occupation. The final 9 months always count, if the house was at some time the main residence. It's 36 months for a disabled owner, or one in long-term care, with no other relief-eligible property.
+Hannah (summing up): A home that was always the only or main residence is wholly exempt; otherwise occupation counts, plus the final 9 months if ever the main residence.
+Will: Yes: occupation decides the relief.
+## Block 6: Pre-completion steps: the solicitors' checklists and the money
+Hannah: Before the pre-completion steps, one on relief. Dee moves out of the house that was always her only home, and sells it 8 months later. Is any gain chargeable?
+Will (scenario pause): <think>
+Will: No: the final 9 months always count as occupation. Her months away fall inside that final period.
+Hannah: Yes: the whole gain stays exempt.
+Will: Now the pre-completion steps. Completion money can be paid out only once it's cleared in client account. The firm must not pay out more for a client than it holds for that client, and the mortgage advance is client money held for the lender until completion.
+Hannah (summing up): Completion money goes out only once cleared in client account, and never beyond what the firm holds for that client.
+Will: Yes: cleared funds only.
+## Block 7: The transfer deed: drafting, the TR1 and execution
+Hannah: Before the transfer deed, one on the money. The advance reaches Eve's firm, but the buyer's own funds haven't cleared. Can the firm send the full sum?
+Will (scenario pause): <think>
+Will: No: money must be cleared before it's paid out, and the advance is held for the lender. Arrival isn't enough.
+Hannah: Right: uncleared money can't go out.
+Will: Now the transfer deed. The seller always executes it. The buyer must execute it too where it contains a declaration of trust, or buyer's covenants or other additional provisions.
+Hannah (summing up): The seller always signs the transfer; the buyer signs too for a declaration of trust, buyer's covenants or other additional provisions.
+Will: Yes: the buyer signs only for those extras.
+## Block 8: Pre-completion searches
+Hannah: Before the searches, one on the transfer. Finn gives the seller a new restrictive covenant in the transfer. Who must execute it?
+Will (scenario pause): <think>
+Will: Both: the seller always, and Finn too, as it contains a buyer's covenant. The seller alone suffices only without additional provisions.
+Hannah: Yes: a buyer's covenant needs the buyer's signature.
+Will: Now the pre-completion searches. For registered land, an official search with priority reveals entries made since the date of the official copies, and gives a priority period. It's an OS1 for the whole, or an OS2 for part. That period is 30 working days. The buyer's and lender's application to register must reach the Land Registry within it.
+Hannah: What does that priority give the buyer?
+Will: An application lodged within the period takes priority over any entry made or applied for during it, so the buyer takes free of it, unless that entry is protected by an earlier search whose priority period ranks ahead.
+Hannah: Does a fresh search extend the priority period?
+Will: No: a fresh search gives a new period from its own date, but doesn't extend the first, so it won't protect against entries made after the first period expired.
+Hannah: And what's the search for unregistered land?
+Will: A K15 land charges search, against all the estate owners on the title for their periods of ownership. Completion must take place within 15 working days of the certificate date. Then the buyer takes free of entries made after the search.
+Hannah (summing up): Registered land: an application within the priority period takes free of entries made or applied for during it, unless protected by an earlier search ranking ahead; unregistered land: completion within the K15's period takes free of entries after the search.
+Will: Yes: in time, the application beats entries made or applied for during the period, and completion beats entries after the search; for registered land, an entry protected by an earlier search ranking ahead still wins.
+## Block 9: Requisitions on title (TA13) and the undertaking to redeem the seller's mortgage
+Hannah: Before requisitions, one on searches. Hal completes a month after his K15 certificate date. Is he protected against a land charge registered after the search?
+Will (scenario pause): <think>
+Will: No: completion had to be within 15 working days of the certificate date. The registered-land rule, about the application arriving, doesn't apply.
+Hannah: Right: completion must beat the K15 period.
+Will: Now requisitions and the seller's mortgage. After exchange, the buyer's solicitor raises completion requisitions on the standard form TA13. They cover the completion arrangements, the keys, and the seller's solicitor's undertaking to redeem the seller's mortgages and send evidence of discharge.
+Hannah (summing up): The TA13 completion requisitions secure the seller's solicitor's undertaking to redeem the mortgages.
+Will: Yes: the TA13 brings the undertaking.
+## Block 10: Holding the deposit: stakeholder, or a related purchase
+Hannah: Before the deposit, one on requisitions. How does Ivy's solicitor make sure the seller's mortgage is paid off on completion?
+Will (scenario pause): <think>
+Will: By the seller's solicitor's undertaking to redeem, given in the TA13 completion requisitions. The seller's own promise isn't the answer.
+Hannah: Yes: the undertaking comes via the TA13.
+Will: Now holding the deposit. Under the Standard Conditions, the seller's conveyancer holds it as stakeholder, paying it to the seller with accrued interest on completion. But where, before completion, the seller agrees to buy another property in England and Wales for its residence, it may use all or part of it as the deposit on that purchase, held on terms to the same effect.
+Hannah (summing up): Under the Standard Conditions the deposit is held as stakeholder, unless before completion the seller uses it as the deposit on buying its own residence in England and Wales, held on terms to the same effect.
+Will: Yes: stakeholder, unless it moves on as the deposit for the seller's new home.
+## Block 11: Agreements for lease, completing the grant of a lease, and auction deposits
+Hannah: Before leases, one on the deposit. Jo, selling under the Standard Conditions, agrees before completion to buy her next home in Wales. Can the buyer's deposit go towards it?
+Will (scenario pause): <think>
+Will: Yes, all or part of it, as the deposit on her purchase, held on terms to the same effect. Keeping it as stakeholder is only the default.
+Hannah: Right: her home purchase lets it move up the chain.
+Will: Now agreements for lease and auction deposits. To contract a lease out of the 1954 Act, the warning notice and the tenant's declaration must be completed before the tenant is contractually bound: before exchange of the agreement for lease, not just before the grant.
+Hannah: And who holds a deposit paid at auction?
+Will: The auctioneer, as agent for the seller.
+Hannah (summing up): Contracting out must be done before the agreement for lease is exchanged; an auction deposit goes to the auctioneer as the seller's agent.
+Will: Yes: contracting out comes before the tenant is bound.
+## Recap
+Hannah: Last, one on leases. Kai signs his contracting-out declaration the day after exchanging his agreement for lease. Is the lease contracted out?
+Will (scenario pause): <think>
+Will: No: the steps had to come before Kai was bound, at exchange. The grant still being ahead doesn't help.
+Hannah: Yes: after exchange, it's too late to contract out.
+Will: Now the quick-fire round: one summary an area.
+Hannah: What's the summary for completion itself?
+Will (quick-fire pause): <think>
+Will: Registered title passes only on registration; unregistered land passes on completion, but needs first registration within 2 months, or longer by order.
+Hannah: What's the summary for delay and notices to complete?
+Will (quick-fire pause): <think>
+Will: Delay gives damages and, under the Standard Conditions, compensation from whoever's more in default; terminating needs time of the essence, as after an expired notice to complete.
+Hannah: What's the summary for the steps after completion?
+Will (quick-fire pause): <think>
+Will: SDLT is due within 14 days and LTT within 30, from the effective date, which substantial performance can bring forward.
+Hannah: What's the summary for calculating SDLT and LTT?
+Will (quick-fire pause): <think>
+Will: Replacing a main residence sold within the previous 3 years avoids the higher rates; first-time buyer relief stops above its limit.
+Hannah: What's the summary for capital gains tax on a home?
+Will (quick-fire pause): <think>
+Will: A home that was always the only or main residence is wholly exempt; otherwise occupation counts, plus the final 9 months if ever the main residence.
+Hannah: What's the summary for the money before completion?
+Will (quick-fire pause): <think>
+Will: Completion money goes out only once cleared in client account, and never beyond what the firm holds for that client.
+Hannah: What's the summary for the transfer deed?
+Will (quick-fire pause): <think>
+Will: The seller always signs the transfer; the buyer signs too for a declaration of trust, buyer's covenants or other additional provisions.
+Hannah: What's the summary for the pre-completion searches?
+Will (quick-fire pause): <think>
+Will: Registered land: an application within the priority period takes free of entries made or applied for during it, unless protected by an earlier search ranking ahead; unregistered land: completion within the K15's period takes free of entries after the search.
+Hannah: What's the summary for requisitions and the mortgage?
+Will (quick-fire pause): <think>
+Will: The TA13 completion requisitions secure the seller's solicitor's undertaking to redeem the mortgages.
+Hannah: What's the summary for holding the deposit?
+Will (quick-fire pause): <think>
+Will: Under the Standard Conditions the deposit is held as stakeholder, unless before completion the seller uses it as the deposit on buying its own residence in England and Wales, held on terms to the same effect.
+Hannah: What's the summary for leases and auction deposits?
+Will (quick-fire pause): <think>
+Will: Contracting out must be done before the agreement for lease is exchanged; an auction deposit goes to the auctioneer as the seller's agent.
+Hannah: And in one sentence, what decides most of this workshop's questions?
+Will: Most questions turn on timing: registration, not completion, passes a registered title; lateness gives damages and compensation, but termination only once time is of the essence; and SDLT runs from the effective date.
