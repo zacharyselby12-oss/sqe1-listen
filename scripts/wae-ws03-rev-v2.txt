@@ -1,0 +1,315 @@
+---
+id: wae-ws03-rev-v2
+unit: u-bpp-WAE-03
+guide_hash: 0b430a7b56
+made: 2026-12-07T17:43:54+00:00
+kind: revision
+title: WAE WS03 · Revision · 25 min
+map:
+- The charge to IHT: who is taxed, transfers of value and the trigger events
+- Nil rate bands: the NRB, the transferable NRB and the residence NRB
+- Cumulation and the tax on lifetime transfers
+- IHT on the death estate: what is in it, its value and the calculation
+- Liability and burden: who pays the IHT, and whose share bears it
+- Exemptions and reliefs: the lifetime-only exemptions
+- Spouse and charity exemptions, and the 36% rate
+- Charities, political parties and other exempt bodies
+- Business property relief
+- Agricultural property relief, and its priority over BPR
+- Death-only reliefs: woodlands relief and quick succession relief
+- Reporting and paying IHT
+- Post-death arrangements: gifts by beneficiaries and variations
+- Disclaimers
+- Precatory trusts
+recap:
+- Non-exempt gifts to individuals, bare or disabled person's trusts are PETs, exempt after seven years' survival; other trusts are taxed now above the band.
+- The residence band needs a home, or a downsizing addition, closely inherited by direct descendants; unused bands pass to a spouse as percentages, the residence band helping only a qualifying survivor's estate.
+- Each chargeable transfer uses the band left after the previous seven years; taper cuts tax, not value.
+- The tax estate includes joint shares and reserved gifts, not a remainder while the life tenant lives; all at open market value just before death.
+- Liability is who HMRC can pursue; burden is who bears the tax: residue, for UK free estate vesting in the PRs, unless the will says otherwise.
+- Five exemptions apply to lifetime gifts only, and anything exempt leaves the band untouched.
+- Spouse gifts are exempt without limit, unless only the giver is a long-term UK resident and the spouse doesn't elect to be treated as one.
+- Gifts to UK charities, qualifying political parties and national institutions are exempt in lifetime or on death.
+- Business relief normally needs two years' ownership; a business or unlisted trading shares get full relief within the shared allowance and half above it.
+- Agricultural relief needs two years' farming by the transferor or seven years' ownership while anyone farmed it, and comes before business relief.
+- Quick succession relief credits a percentage of the tax paid on an earlier chargeable transfer within five years before death; taper needs death more than three and within seven years.
+- The IHT account is due twelve months after the end of the month of death, or three months after the PRs first act, if later.
+- A written variation within two years, with a statement and no consideration, is read back to the death.
+- A disclaimer refuses a gift before any benefit, can't choose who takes, and needs no statement.
+- A non-binding wish carried out within two years is read back for inheritance tax, not capital gains tax.
+summary: The recipient and the donor's survival decide a gift's tax, exemptions and reliefs come before the bands, and qualifying changes within two years of death are read back.
+invented:
+- Gail
+- Priya
+- Mo
+- Rhys
+- Nia
+- Ivo
+- Zoe
+- £300
+- Ola
+- Tess
+- Una
+- Vic
+- Wyn
+- Kit
+- Lou
+- Bea
+- Sid
+guide_only:
+- P:WE-13-01 (death is not a CGT disposal; PRs' income tax and CGT: not in the guide's text)
+- P:WE-14.1-07 (a failed PET is valued at the date of the gift: not in the guide's text)
+- P:WE-14.2-04 (the full list of lineal descendants, guardians included: not in the guide's text)
+- P:NEW-BLP-B-WE-C-05 (the due date of extra tax on death: not in the guide's text)
+- P:WE-14.3-17 (fall in value relief: not in the guide's text)
+- P:WE-8.4-03 (relevant property trusts outside a beneficiary's estate: not in the guide's text)
+- P:WE-10.4-04 (valuing life policies: not in the guide's text)
+- P:WE-8.3-03 (pension benefits payable as of right: not in the guide's text)
+- P:WE-14.1-11 (gifts with reservation at death or released in lifetime: not in the guide's text)
+- P:WE-14.4-03 (related property valuation: not in the guide's text)
+- P:WE-10.4-05 (which liabilities are deductible: not in the guide's text)
+- P:NEW-WE-A-B-02 (liabilities repaid out of the estate; loans for relievable property: not in the guide's text)
+- P:WE-10.7.1-01 (incidence: not in the guide's text)
+- P:WE-10.7.1-02 (the PRs' liability limit on the death estate: not in the guide's text)
+- P:WE-10.7.2-02 (liability for a gift with reservation: not in the guide's text)
+- P:WE-10.7.3-03 (the settlor's liability for lifetime tax: not in the guide's text)
+- P:WE-10.7.3-01 (trustees' liability for settled property: not in the guide's text)
+- P:WE-10.7.3-02 (discretionary trust property on a beneficiary's death: not in the guide's text)
+- P:WE-10.7.2-03 (liability of those in whom property vests: not in the guide's text)
+- P:WE-10.7.1-04 (gifts subject to tax: not in the guide's text)
+- P:WE-10.7.2-05 (tax-free specific gifts and residue: not in the guide's text)
+- P:WE-10.7.1-05 (exempt residue: not in the guide's text)
+- P:WE-10.7.2-04 (the estate rate: not in the guide's text)
+- P:WE-10.7.4-01 (the surviving joint tenant's liability: not in the guide's text)
+- P:WE-10.7.4-02 (burden of tax on joint property: not in the guide's text)
+- P:WE-10.7.4-03 (tenancy in common shares and burden: not in the guide's text)
+- P:WE-10.7.4-04 (joint property passing to a spouse: not in the guide's text)
+- P:WE-10.7.4-05 (instalments on co-owned land; joint bank accounts: not in the guide's text)
+- P:WE-14.3-04 (order of the annual exemption with PETs: not in the guide's text)
+- P:WE-14.3-05 (small gifts not combined with the annual exemption: not in the guide's text)
+- P:WE-14.3-06 (the normal expenditure conditions: not in the guide's text)
+- P:WE-10.5-03 (the exempt estate's gross limit, a look-up figure: left out for time)
+- P:WE-10.5-04 (the full list of what ends excepted status: left out for time)
+- P:WE-10.6-05 (sale of instalment property: not in the guide's text)
+- P:WE-10.6-02 (the Direct Payment Scheme: not in the guide's text)
+- P:WE-10.6-03 (other sources of funds: not in the guide's text)
+- P:WE-13-04 (no read-back for income tax: not in the guide's text)
+- P:WE-13-03 (a disclaimed gift passes as if the beneficiary had predeceased: not in the guide's text)
+- P:WE-6.2-12 (where a disclaimed gift goes: not in the guide's text)
+- P:WE-14.2-11 (discretionary will trust appointments read back: left out for time)
+- P:WE-10.5-01 (excepted estate figures go in the probate application: left out for time)
+- P:WE-10.5-02 (the low value excepted estate test: left out for time)
+- D17.11 (the corrective account and its 6-month limit: left out for time)
+- add:30 (6 months for a corrective account: left out for time)
+---
+## Map
+Will: Today, fifteen areas, in four groups: the charge to tax, exemptions and reliefs, reporting and paying, and changing the distribution after death.
+Hannah: A warm-up from last time. Gail's father dies, and before her 1975 Act claim is heard she loses her job. Does that count?
+Will (scenario pause): <think>
+Will: Yes: facts are taken at the hearing.
+Hannah: Right: the hearing date governs.
+## Block 1: The charge to IHT: who is taxed, transfers of value and the trigger events
+Will: Now the charge to inheritance tax. A long-term UK resident, resident for ten of the previous twenty tax years, is taxed on worldwide property; anyone else, on UK property only. A transfer of value is a disposition that reduces the donor's estate, valued by that loss, and not a genuine commercial deal or family maintenance.
+Hannah: Then what decides how a gift is taxed?
+Will: If it isn't exempt, who receives it. An outright gift to another individual, or into a bare or disabled person's trust, is a PET: no tax when made, and exempt if the donor survives seven years. Into another trust, or to a company, it's a lifetime chargeable transfer, taxed at once at the lifetime rate on any excess over the nil rate band. Death is the third trigger.
+Hannah (summing up): Non-exempt gifts to individuals, bare or disabled person's trusts are PETs, exempt after seven years' survival; other trusts are taxed now above the band.
+Will: Yes: if it isn't exempt, the recipient decides it.
+## Block 2: Nil rate bands: the NRB, the transferable NRB and the residence NRB
+Hannah: Before nil rate bands: Priya gives £200,000 to a discretionary trust. Is that a PET?
+Will (scenario pause): <think>
+Will: No, it's chargeable now: a discretionary trust isn't bare. On death, the deceased's own band is increased by any unused percentage of a late spouse's band, up to one extra band, applied to the band at the second death, not the cash unused. The PRs claim it within two years of the end of the month of death, or three months after first acting, if later; HMRC may allow longer.
+Hannah: What uses up the first spouse's band?
+Will: Chargeable transfers in the seven years before the first death, failed PETs included, and chargeable death gifts; spouse and charity gifts use none.
+Hannah: And when does the residence band apply?
+Will: On deaths from 6 April 2017, when a home the deceased lived in is closely inherited by direct descendants or their spouses, or a downsizing addition applies, claimed within the same period as the transferred band. Those include step-, adopted and foster children; not siblings, parents, nieces or nephews.
+Hannah: How is the residence band set, and how does it taper?
+Will: Against the whole estate, never lifetime gifts, losing one pound for every two that the net estate, before exemptions and reliefs, exceeds the threshold.
+Hannah: Can an unused residence band pass to a spouse?
+Will: Yes, as a percentage, even if the first death was before 6 April 2017. But, unlike the transferred nil rate band, the survivor's estate must itself qualify.
+Hannah (summing up): The residence band needs a home, or a downsizing addition, closely inherited by direct descendants; unused bands pass to a spouse as percentages, the residence band helping only a qualifying survivor's estate.
+Will: Yes: descendants for the home or downsizing, a qualifying estate for the transfer.
+## Block 3: Cumulation and the tax on lifetime transfers
+Hannah: Before cumulation: Mo leaves his home to his niece. Does his estate get the residence band?
+Will (scenario pause): <think>
+Will: No: a niece isn't a direct descendant. Each chargeable transfer gets the nil rate band left after the chargeable transfers of the seven years before it; PETs are ignored while the donor lives, and join in date order on death.
+Hannah: How is the lifetime tax worked out?
+Will: Two phases. At the gift: take the loss to the donor's estate, apply business or agricultural relief, then exemptions, and tax the excess over the band at the lifetime rate. On death within seven years: recalculate at the death rate with the band at death, apply taper, and deduct the lifetime tax, which is never refunded.
+Hannah: What changes if the donor pays the lifetime tax?
+Will: The gift is grossed up: the excess is taxed at twenty-five per cent of the net gift; if the trustees pay, it isn't. Either way, the trustees pay any extra tax on death. Lifetime tax is due six months after the end of the month of the transfer.
+Hannah: And for a transfer between 6 April and 30 September?
+Will: Then it's due on the following 30 April.
+Hannah: What does taper relief reduce?
+Will: The tax, not the value, where death is more than three years after the gift. So a gift within the band gains nothing, and still uses it up.
+Hannah (summing up): Each chargeable transfer uses the band left after the previous seven years; taper cuts tax, not value.
+Will: Yes: tax, never value.
+## Block 4: IHT on the death estate: what is in it, its value and the calculation
+Hannah: Before the death estate: Rhys's trustees paid lifetime tax on his discretionary trust, and he dies four years later. Who pays the extra tax?
+Will (scenario pause): <think>
+Will: The trustees, after taper, with credit for the lifetime tax. The death estate includes a joint tenancy share, as an equal share, property subject to a reservation, and trust property where the deceased had a qualifying interest in possession. A policy in trust for others, discretionary pension death benefits and, while the life tenant lives, a remainder interest are outside it.
+Hannah: How is co-owned land valued?
+Will: Held with a non-spouse, it's a proportionate share less a discount; between spouses there's no discount.
+Hannah: And how is the death tax calculated?
+Will: Four steps. Recalculate the last seven years' lifetime transfers, in date order. Value the estate at open market value immediately before death, less debts and reasonable funeral expenses. Deduct exemptions and reliefs. Then apply the residence band, then the nil rate band left.
+Hannah (summing up): The tax estate includes joint shares and reserved gifts, not a remainder while the life tenant lives; all at open market value just before death.
+Will: Yes: a different estate, valued just before death.
+## Block 5: Liability and burden: who pays the IHT, and whose share bears it
+Hannah: Before liability and burden: Nia's joint tenancy share of a cottage passes to her sister by survivorship. Is it in her tax estate?
+Will (scenario pause): <think>
+Will: Yes: the tax estate includes the joint share. Liability is who HMRC can pursue, such as the PRs for the death estate; burden is who bears the tax: UK free estate vesting in the PRs bears it out of residue, unless the will says otherwise.
+Hannah: Who is liable on lifetime gifts?
+Will: The donee of a failed PET primarily, and the trustees for extra tax on a chargeable transfer. If tax on these, or on a gift with reservation, is unpaid twelve months after the end of the month of death, the PRs are liable too, up to the estate assets.
+Hannah (summing up): Liability is who HMRC can pursue; burden is who bears the tax: residue, for UK free estate vesting in the PRs, unless the will says otherwise.
+Will: Yes: two separate questions.
+## Block 6: Exemptions and reliefs: the lifetime-only exemptions
+Hannah: Before the lifetime-only exemptions: Ivo gives his son £100,000 and dies two years later. Who is primarily liable for any tax?
+Will (scenario pause): <think>
+Will: His son, as donee. Five exemptions apply only to lifetime transfers, never the death estate, in two groups: the annual and small gifts exemptions; then marriage, normal expenditure out of income, and family maintenance. An exempt transfer never uses the nil rate band.
+Hannah: What about a gift over the small gifts limit?
+Will: It gets no small gifts exemption at all, though the annual exemption can apply. A gift conditional on a marriage or civil partnership is exempt up to a limit: highest from a parent, lower from a grandparent or remoter ancestor or one party to the other, and lowest from anyone else.
+Hannah (summing up): Five exemptions apply to lifetime gifts only, and anything exempt leaves the band untouched.
+Will: Yes: lifetime gifts only.
+## Block 7: Spouse and charity exemptions, and the 36% rate
+Hannah: Before spouse and charity gifts: Zoe gives her nephew £300. Is part of it a small gift?
+Will (scenario pause): <think>
+Will: No: it's over the limit, so none of it. A spouse gift is exempt without limit, unless the transferor is a long-term UK resident and the spouse isn't; then it's capped, unless the spouse elects to be treated as long-term resident. A cohabitant gets no exemption.
+Hannah: And a will trust for the spouse?
+Will: A spouse who is life tenant is exempt; one taking only the remainder, or as a discretionary object, isn't.
+Hannah: What about conditions, and the reduced charity rate?
+Will: A conditional gift to a spouse or charity needs its condition met within twelve months. Charity gifts are exempt in any amount, and leaving at least ten per cent of the baseline amount to charity earns the reduced rate. The baseline is the estate after the nil rate band, exemptions and reliefs, other than the charity exemption.
+Hannah (summing up): Spouse gifts are exempt without limit, unless only the giver is a long-term UK resident and the spouse doesn't elect to be treated as one.
+Will: Yes: one exception, which an election lifts.
+## Block 8: Charities, political parties and other exempt bodies
+Hannah: Before the other exempt bodies: Ola leaves everything to her partner of twenty years, never married. Is it exempt?
+Will (scenario pause): <think>
+Will: No: a cohabitant gets no exemption. In lifetime or on death, a gift is exempt when it goes to a UK charity, a qualifying political party or a national institution, or when it's UK land given to a registered housing association.
+Hannah (summing up): Gifts to UK charities, qualifying political parties and national institutions are exempt in lifetime or on death.
+Will: Yes: lifetime or death alike.
+## Block 9: Business property relief
+Hannah: Before business property relief: Tess leaves a fifth of her baseline amount to charity. What rate applies to the rest?
+Will (scenario pause): <think>
+Will: The reduced rate, thirty-six per cent: she clears ten per cent of the baseline.
+Hannah: Yes: the baseline test is met.
+Will: Business relief needs relevant business property, normally owned for two years, in a business not wholly or mainly investment or dealing.
+Hannah: And at what rates?
+Will: One hundred per cent within the allowance shared with agricultural relief, and fifty per cent above. The allowance is per person, and unused allowance passes to a surviving spouse.
+Hannah: Which property gets only half?
+Will: AIM shares, quoted shares giving control, and assets owned personally but used by your partnership or a company you control, if that interest or those shares qualify too. Quoted shares without control get nothing; businesses and unlisted trading shares get the full rate.
+Hannah: What counts as control?
+Will: More than half the votes, counting a spouse's shares; exactly half isn't control. For replacement property, two of the last five years is enough, and on inheritance from a spouse, the spouse's ownership counts.
+Hannah: What else can stop relief?
+Will: A binding contract for sale, like a partnership buy-sell agreement; use put and call options instead. On a lifetime gift, relief on the donor's death within seven years needs the donee to have owned it, or a replacement, throughout until the donor's death or the donee's earlier death, still qualifying, though the donee needs no ownership period of their own.
+Hannah (summing up): Business relief normally needs two years' ownership; a business or unlisted trading shares get full relief within the shared allowance and half above it.
+Will: Yes: ownership first, then the rate.
+## Block 10: Agricultural property relief, and its priority over BPR
+Hannah: Before agricultural relief: Raj owns forty per cent of an unlisted trading company, his wife fifteen, and Raj owns the factory it uses. What relief does the factory get?
+Will (scenario pause): <think>
+Will: Half: with his wife's shares, he controls the company. Now agricultural relief, on the agricultural value of UK farmland. A farmhouse must be occupied for agriculture, so a retired farmer letting the land gets none on the house.
+Hannah: How long must the land have been held?
+Will: Farmed by the transferor for two years, or owned for seven years while anyone farmed it; owner and tenant periods add up.
+Hannah: And at what rate?
+Will: Full within the shared allowance, and half above it, with vacant possession, or the right to it within twelve months.
+Hannah: And if the land is let?
+Will: The same, for a tenancy beginning on or after 1 September 1995. Most earlier tenancies get half, unless transitional relief applies. Agricultural relief comes first; business relief can cover the rest.
+Hannah (summing up): Agricultural relief needs two years' farming by the transferor or seven years' ownership while anyone farmed it, and comes before business relief.
+Will: Yes: his own farming, or ownership.
+## Block 11: Death-only reliefs: woodlands relief and quick succession relief
+Hannah: Before the death-only reliefs: Una owned a farm for ten years, farmed it for six, then let it to a farmer. Does relief apply?
+Will (scenario pause): <think>
+Will: Yes: seven years' ownership while farmed.
+Hannah: Yes: the ownership route.
+Will: Woodlands relief lets the person liable elect, in writing within two years or longer if HMRC allow, to leave trees on UK land that isn't agricultural property out of the estate, if the deceased owned the land for the five years before death or didn't acquire it for value; the land is still taxed, and the timber is taxed when disposed of, except to a spouse, before a later death on which the land is taxed.
+Hannah: And how does quick succession relief work?
+Will: Where tax was paid on an earlier chargeable transfer in the five years before death, a percentage of it is credited.
+Hannah: Is five years the taper window too?
+Will: No. Taper needs death more than three years after the gift, and within seven.
+Hannah (summing up): Quick succession relief credits a percentage of the tax paid on an earlier chargeable transfer within five years before death; taper needs death more than three and within seven years.
+Will: Yes: a percentage, within five years.
+## Block 12: Reporting and paying IHT
+Hannah: Before reporting and paying: Vic inherited shares taxed on his aunt's death, and dies four years later. Taper or quick succession relief?
+Will (scenario pause): <think>
+Will: Quick succession relief. Tax is due six months after the end of the month of death, with interest after that, and the PRs pay it on non-instalment property when they deliver the account, before the grant.
+Hannah: When is the account itself due?
+Will: Within twelve months of the end of the month of death, or three months after the PRs first act, if later.
+Hannah: What can be paid by instalments?
+Will: Property including land, a business, and controlling or some unquoted shares, over ten equal yearly instalments. They're interest-free for a business, qualifying shares and farmland's agricultural value; other land pays interest on all the unpaid tax, and a late instalment always does.
+Hannah: When is no full account needed?
+Will: When the estate is excepted. But an estate that needs the residence band to pay no tax isn't excepted, and nor is one with a gift with reservation at death, or one released within seven years and not exempt, whatever its value.
+Hannah: Can a fall in value after death help?
+Will: Through loss relief: quoted shares sold within twelve months of death, all sales added together, or land within four years, in the fourth year only at a loss. Chattels get none.
+Hannah (summing up): The IHT account is due twelve months after the end of the month of death, or three months after the PRs first act, if later.
+Will: Yes: whichever of the two dates is later; the tax itself is due earlier.
+## Block 13: Post-death arrangements: gifts by beneficiaries and variations
+Hannah: Before post-death arrangements: Wyn's PRs pay the tax on her let investment house by instalments. Are they interest-free?
+Will (scenario pause): <think>
+Will: No: interest runs on the whole unpaid tax. A beneficiary who simply gives an inheritance away makes their own transfer, usually a PET. For capital gains tax, a non-cash gift, or any sale to a connected person, is a disposal at market value; inheritance tax values a gift by the donor's loss.
+Hannah: How does a variation avoid that?
+Will: Four conditions: in writing by the original beneficiary; within two years of death; with a read-back statement for each tax; and not for consideration. Then the deceased is treated as giver, so the beneficiary makes no transfer, and the estate tax is recalculated.
+Hannah: When must the PRs join in?
+Will: Only when it produces extra tax; they can refuse only for lack of assets, and HMRC gets a copy within six months. A joint tenancy share can be varied, but the same property is read back once only; a second variation is the beneficiary's own PET.
+Hannah: And with a capital gains statement?
+Will: The new recipient takes at probate value, and the original makes no disposal.
+Hannah (summing up): A written variation within two years, with a statement and no consideration, is read back to the death.
+Will: Yes: all four conditions.
+## Block 14: Disclaimers
+Hannah: Before disclaimers: eighteen months after her father's death, Kit varies the house she inherited from him to her children, with a read-back statement, then lives there rent-free. Is that a gift with reservation?
+Will (scenario pause): <think>
+Will: No: read-back makes her father the donor. A disclaimer must come before any benefit is accepted, and the will or intestacy decides who takes. In writing within two years and not for consideration, it's read back without a statement. Disclaiming a will gift doesn't disclaim intestacy rights on a partial intestacy, and for capital gains tax the new beneficiary takes at probate value, the original making no disposal.
+Hannah (summing up): A disclaimer refuses a gift before any benefit, can't choose who takes, and needs no statement.
+Will: Yes: refuse it early.
+## Block 15: Precatory trusts
+Hannah: Before precatory trusts: Lou has accepted a benefit from her legacy and wants her brother to have it. Disclaim or vary?
+Will (scenario pause): <think>
+Will: Vary: she's accepted a benefit. Now precatory trusts: a will asking, without binding the legatee, that a gift be passed on. Done within two years of death, inheritance tax treats it as left by the will, with no statement; capital gains tax treats it as the legatee's own disposal.
+Hannah (summing up): A non-binding wish carried out within two years is read back for inheritance tax, not capital gains tax.
+Will: Yes: one tax reads it back.
+## Recap
+Hannah: One last question, on precatory gifts. Bea's will leaves Sid her paintings, hoping he'll give one to his niece, and he does within a year. Has Sid made a PET?
+Will (scenario pause): <think>
+Will: No: it's read back as left by the will.
+Hannah: Yes: no PET. Now the quick-fire round. What's the summary for the charge to inheritance tax?
+Will (quick-fire pause): <think>
+Will: Non-exempt gifts to individuals, bare or disabled person's trusts are PETs, exempt after seven years' survival; other trusts are taxed now above the band.
+Hannah: What's the summary for nil rate bands?
+Will (quick-fire pause): <think>
+Will: The residence band needs a home, or a downsizing addition, closely inherited by direct descendants; unused bands pass to a spouse as percentages, the residence band helping only a qualifying survivor's estate.
+Hannah: What's the summary for cumulation and lifetime tax?
+Will (quick-fire pause): <think>
+Will: Each chargeable transfer uses the band left after the previous seven years; taper cuts tax, not value.
+Hannah: What's the summary for the death estate?
+Will (quick-fire pause): <think>
+Will: The tax estate includes joint shares and reserved gifts, not a remainder while the life tenant lives; all at open market value just before death.
+Hannah: What's the summary for liability and burden?
+Will (quick-fire pause): <think>
+Will: Liability is who HMRC can pursue; burden is who bears the tax: residue, for UK free estate vesting in the PRs, unless the will says otherwise.
+Hannah: What's the summary for the lifetime-only exemptions?
+Will (quick-fire pause): <think>
+Will: Five exemptions apply to lifetime gifts only, and anything exempt leaves the band untouched.
+Hannah: What's the summary for spouse and charity gifts?
+Will (quick-fire pause): <think>
+Will: Spouse gifts are exempt without limit, unless only the giver is a long-term UK resident and the spouse doesn't elect to be treated as one.
+Hannah: What's the summary for the other exempt bodies?
+Will (quick-fire pause): <think>
+Will: Gifts to UK charities, qualifying political parties and national institutions are exempt in lifetime or on death.
+Hannah: What's the summary for business property relief?
+Will (quick-fire pause): <think>
+Will: Business relief normally needs two years' ownership; a business or unlisted trading shares get full relief within the shared allowance and half above it.
+Hannah: What's the summary for agricultural relief?
+Will (quick-fire pause): <think>
+Will: Agricultural relief needs two years' farming by the transferor or seven years' ownership while anyone farmed it, and comes before business relief.
+Hannah: What's the summary for the death-only reliefs?
+Will (quick-fire pause): <think>
+Will: Quick succession relief credits a percentage of the tax paid on an earlier chargeable transfer within five years before death; taper needs death more than three and within seven years.
+Hannah: What's the summary for reporting and paying?
+Will (quick-fire pause): <think>
+Will: The IHT account is due twelve months after the end of the month of death, or three months after the PRs first act, if later.
+Hannah: What's the summary for variations?
+Will (quick-fire pause): <think>
+Will: A written variation within two years, with a statement and no consideration, is read back to the death.
+Hannah: What's the summary for disclaimers?
+Will (quick-fire pause): <think>
+Will: A disclaimer refuses a gift before any benefit, can't choose who takes, and needs no statement.
+Hannah: What's the summary for precatory trusts?
+Will (quick-fire pause): <think>
+Will: A non-binding wish carried out within two years is read back for inheritance tax, not capital gains tax.
+Hannah: And in one sentence, what decides most of this workshop's questions?
+Will: The recipient and the donor's survival decide a gift's tax, exemptions and reliefs come before the bands, and qualifying changes within two years of death are read back.

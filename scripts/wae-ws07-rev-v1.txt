@@ -1,0 +1,284 @@
+---
+id: wae-ws07-rev-v1
+unit: u-bpp-WAE-07
+guide_hash: 49e183296f
+made: 2026-12-07T17:43:54+00:00
+kind: revision
+title: WAE WS07 · Revision · 24 min
+map:
+- Exempt beneficiaries and qualifying assets: spouse, charity, BPR and APR
+- Partly exempt estates: who bears the tax, and grossing up
+- Using the nil rate bands
+- Will trusts: discretionary, two-year and life interest
+- Avoidance, evasion, the Ramsay principle and associated operations
+- Restrictions on deducting loans and debts
+- Gifts with reservation of benefit
+- The pre-owned assets charge
+- The general anti-abuse rule and DOTAS
+- Lifetime planning: client goals and professional conduct
+- Lifetime planning: using the exemptions and reliefs
+- Lifetime planning: assets outside the estate
+- Lifetime planning: PETs and lifetime chargeable transfers
+- Lifetime planning: remainder interests and interests in possession
+recap:
+- Spouse and civil partner gifts are exempt, but capped if only the giver is long-term UK resident, unless the spouse elects; cohabitants and former spouses never qualify.
+- Unless the will says otherwise, residue bears the tax on UK free-estate property vesting in the PRs, but an exempt share never bears a chargeable share's tax.
+- A spouse's unused nil rate band passes to the survivor on a claim, up to one extra band.
+- A spouse's immediate life interest is exempt; a discretionary will trust isn't, unless the trustees appoint to the spouse within 2 years of death.
+- Avoidance is lawful but may be counteracted, evasion is a crime, and linked steps can be taxed as one transfer.
+- An unpaid debt isn't deducted, unless there's a real commercial reason for not paying and no tax advantage.
+- A gift the donor keeps benefiting from stays in their estate if the reservation exists at death, unless an exception applies or it's, say, a spouse or charity gift; the annual or normal expenditure exemption isn't enough.
+- Gifted cash buying the donor's home escapes reservation, but can bring annual income tax unless the donor elects into reservation.
+- A tax arrangement no one could reasonably regard as a reasonable course of action is abusive, and HMRC can counteract it, though not for VAT.
+- Adapt to the client; take work only if you're competent, or can become so in time or with help, and can do it promptly.
+- Gifts to one person over the small gifts limit lose that exemption entirely, and it never combines with the annual exemption for them.
+- For now, a discretionary pension lump sum is outside the estate; one payable as of right, or by binding nomination, isn't.
+- A PET is taxed only if the donor dies within 7 years; a gift into a discretionary trust is chargeable at once.
+- A qualifying life tenant's death brings trust capital into their estate; a remainder interest is normally excluded until it vests.
+summary: Most questions turn on who takes a gift and whether the donor keeps a benefit: lifetime gifts to individuals, not otherwise exempt, are PETs, taxed only on death within 7 years; a kept benefit can still be taxed.
+invented:
+- Leah
+- Sam
+- Raj
+- Gemma
+- Owen
+- Rhys
+- Huw
+- Ffion
+- Ian
+- eighteen months
+- Carl
+- Fay
+- Kate
+- Lowri
+- 3 years
+- Seren
+- £300
+- £50
+- Bryn
+- Gwen
+- 5 years
+- Lena
+guide_only:
+- P:WE-14.3-03 (the charity, political party, national institution and housing association exemptions; homed in WAE WS03)
+- P:WE-14.3-12 (agricultural property relief in full; homed in WAE WS03)
+- P:BLP-14.1-01 (business property relief: rates, allowance and order; homed in BLP WS06)
+- P:BLP-14.1-05 (business property relief: ownership period and its exceptions; homed in BLP WS06)
+- add:6 (business property relief: 2 years' ownership, or 2 of the last 5 for replacement property)
+- add:7 (agricultural property relief: 2 years' occupation or 7 years' ownership)
+- P:WE-14.2-02 (the five-step death calculation; homed in WAE WS03)
+- P:WE-14.2-04 (residence nil rate band: conditions and who inherits closely; homed in WAE WS03)
+- P:TR-2.1-02 (an object's rights under a discretionary trust; homed in Trusts WS02)
+- P:WE-11.2.3-04 (protective or discretionary trust against creditors; homed in WAE WS05)
+- P:TR-2.1-08 (life tenant and remainderman, and even-handedness; homed in Trusts WS02)
+- P:TR-8.4-12 (section 32 and capital for a life tenant; homed in Trusts WS03)
+- P:BLP-10.4-05 (DOTAS, accelerated payment and follower notices; homed in BLP WS07)
+- P:WE-14.3-04 (the annual exemption's workings; homed in WAE WS03)
+- P:WE-14.3-07 (marriage and civil partnership gifts; homed in WAE WS03)
+- P:WE-14.3-06 (normal expenditure out of income; homed in WAE WS03)
+- P:WE-8.2-03 (premiums on a policy in trust; homed in WAE WS06)
+- P:BLP-11.2-04 (CGT between spouses and civil partners; homed in BLP WS06)
+- add:16 (maintenance, education or training of a child: until 18, or the end of full-time education)
+- P:WE-8.2-02 (a life policy written in trust; homed in WAE WS01)
+- P:WE-14.3-14 (taper relief in full; homed in WAE WS03)
+- add:18 (taper relief: death more than 3 but less than 7 years after the gift)
+- P:BLP-11.4-02 (CGT market value on gifts; homed in BLP WS06)
+- P:BLP-11.2-02 (CGT chargeable and exempt assets; homed in BLP WS06)
+- add:21 (CGT wasting chattels: 50 years)
+- P:WE-10.7.3-03 (who pays lifetime tax on a gift into trust, and grossing up; homed in WAE WS03)
+- P:BLP-10.4-04 (the Ramsay principle; homed in BLP WS07)
+- P:WE-14.3-08 (the order of reliefs and exemptions on a lifetime gift; homed in WAE WS06)
+- P:WE-14.1-08 (death within 7 years of a chargeable lifetime transfer; homed in WAE WS03)
+- P:WE-10.7.3-04 (the trustees' liability for extra tax on the settlor's death; homed in WAE WS03)
+- add:19 (chargeable lifetime transfer: death within 7 years)
+---
+## Map
+Will: Today's question: how can wills and lifetime gifts cut inheritance tax, and where does anti-avoidance stop them? Fourteen areas in three parts: four on tax planning in wills, five on anti-avoidance, and five on lifetime tax planning.
+Hannah: A warm-up from last time. Leah's will says she expects to marry Sam and wants it to survive that marriage, but she marries Raj. Is her will revoked?
+Will (scenario pause): <think>
+Will: Yes: the exception covers only marriage to the particular person expected, with that intention shown in the will. Her stated wish is the tempting answer, but she married someone else.
+Hannah: Right: marrying anyone else revokes it.
+## Block 1: Exempt beneficiaries and qualifying assets: spouse, charity, BPR and APR
+Will: First, exempt beneficiaries. Gifts between spouses or civil partners are exempt, in lifetime or on death, without limit, including a will trust giving the spouse an immediate post-death interest. But if the transferor is a long-term UK resident and the spouse isn't, there's a cap the exam gives, unless the spouse elects to be treated as long-term resident. Separated spouses qualify; cohabitants and former spouses never do.
+Hannah: And how can a charity gift cut the rate?
+Will: The reduced death rate needs at least 10% of the baseline amount left to charity. That's the net estate after deducting the nil rate band, exemptions and reliefs, other than the charity exemption itself.
+Hannah (summing up): Spouse and civil partner gifts are exempt, but capped if only the giver is long-term UK resident, unless the spouse elects; cohabitants and former spouses never qualify.
+Will: Yes: marriage or civil partnership, never cohabitation.
+## Block 2: Partly exempt estates: who bears the tax, and grossing up
+Hannah: Before partly exempt estates, one on exemptions. Gemma leaves everything to Owen, her long-term partner; they never married. Is it exempt?
+Will (scenario pause): <think>
+Will: No: it needs marriage or civil partnership. A long relationship, the tempting answer, doesn't count.
+Hannah: Exactly: Owen gets no exemption.
+Will: Now, who bears the tax? Unless the will says otherwise, tax on UK property in the free estate that vests in the PRs is a testamentary expense borne by residue. So specific legatees take free of tax, and that can wipe residue out. A gift expressed subject to tax bears its own, at the estate rate, so drafting decides who suffers.
+Hannah: And if part of residue is exempt?
+Will: The deciding rule: tax on a chargeable share of residue can't fall on an exempt share, whatever the will says. So the chargeable share bears its own tax, as in Re Ratcliffe, unless the will shows that each should get an equal amount after tax; then it's grossed up, as in Re Benham.
+Hannah (summing up): Unless the will says otherwise, residue bears the tax on UK free-estate property vesting in the PRs, but an exempt share never bears a chargeable share's tax.
+Will: Right: what vests in the PRs; an exempt share's protected.
+## Block 3: Using the nil rate bands
+Hannah: Before the nil rate bands, one on residue. Rhys leaves residue equally to his wife and nephew, silent on tax. Who bears the nephew's tax?
+Will (scenario pause): <think>
+Will: The nephew's half: it can't fall on the wife's exempt share. Equal after-tax shares, the tempting answer, needs the will to say so.
+Hannah: Yes: the nephew's share bears it.
+Will: Now using the nil rate bands. The band at death is reduced by chargeable transfers in the 7 years before death. The deciding rule: where a spouse or civil partner died earlier without using all their band, say by leaving everything to the survivor, the unused percentage is added to the survivor's band at the survivor's death, up to one extra full band, whenever the first death was. The survivor's PRs must claim it.
+Hannah: And how does the residence band taper?
+Will: By £1 for every £2 over the taper threshold. That's measured on the net estate before reliefs and exemptions. And a predeceased spouse or civil partner's unused residence band can pass to the survivor as a percentage.
+Hannah (summing up): A spouse's unused nil rate band passes to the survivor on a claim, up to one extra band.
+Will: That's right: it follows to the survivor, once claimed.
+## Block 4: Will trusts: discretionary, two-year and life interest
+Hannah: Before will trusts, one on the nil rate band. Huw leaves everything to his wife, Ffion, who dies later. Is Huw's band wasted?
+Will (scenario pause): <think>
+Will: No: Ffion's PRs can claim his unused percentage. The tempting answer, that leaving everything to a spouse wastes it, is backwards.
+Hannah: Spot on: Huw's band follows to Ffion.
+Will: Now will trusts. Property in a discretionary trust, or a post-2006 lifetime interest in possession trust, isn't part of a beneficiary's estate on death; it bears its own periodic and exit charges. But a gift to a discretionary will trust gets no spouse exemption, even with the spouse as an object.
+Hannah: So how can the spouse exemption still be won?
+Will: Two ways. Trustees' appointments within 2 years of death count as if made by the will. So one to the spouse is exempt, but there's no reading back for income tax. Or give the spouse a life interest, an immediate post-death interest, exempt on the first death, with the capital then taxed in the spouse's estate.
+Hannah (summing up): A spouse's immediate life interest is exempt; a discretionary will trust isn't, unless the trustees appoint to the spouse within 2 years of death.
+Will: Correct: an immediate interest is exempt; a mere hope isn't, without an appointment.
+## Block 5: Avoidance, evasion, the Ramsay principle and associated operations
+Hannah: Before avoidance and evasion, one on will trusts. Eighteen months after Ian's death, his discretionary will trustees appoint everything to his wife. Is that exempt?
+Will (scenario pause): <think>
+Will: Yes: within 2 years of death, it counts as made by the will. The tempting no applies only to the gift into the trust.
+Hannah: Right: Ian's trustees acted in time.
+Will: Now avoidance and evasion. Avoidance, lawfully arranging affairs to pay less tax, is legal, though anti-avoidance rules may counteract it; evasion, dishonestly not paying tax that's due, is a crime.
+Hannah: And when can linked steps be taxed as one?
+Will: The deciding rule: under the associated operations rules, linked transactions affecting the same property can be treated as one transfer of value from the original transferor, as with a gift to a spouse pre-arranged to pass straight to a child.
+Hannah (summing up): Avoidance is lawful but may be counteracted, evasion is a crime, and linked steps can be taxed as one transfer.
+Will: Yes: and pre-arranged steps can collapse into one.
+## Block 6: Restrictions on deducting loans and debts
+Hannah: Before restrictions on deducting debts, one mixing two areas. Carl gives shares to his wife, pre-arranged so she passes them to their daughter. Is the spouse exemption safe?
+Will (scenario pause): <think>
+Will: Not safely: associated operations can treat it as one transfer from Carl to his daughter. Spouse gifts being exempt is the tempting answer, but it ignores the pre-arrangement.
+Hannah: True: the pre-arrangement puts it at risk.
+Will: Now restrictions on deducting debts. The deciding rule: a liability is deductible only if it's actually repaid out of the estate after death, unless there's a real commercial reason for non-payment and no tax advantage. And a loan used to acquire excluded or relievable property reduces that property's value first.
+Hannah (summing up): An unpaid debt isn't deducted, unless there's a real commercial reason for not paying and no tax advantage.
+Will: Yes: repayment normally earns the deduction.
+## Block 7: Gifts with reservation of benefit
+Hannah: Before gifts with reservation, one on debts. Fay's debt to her brother is left unpaid after her death, purely to save tax. Can it be deducted?
+Will (scenario pause): <think>
+Will: No: it isn't repaid out of the estate, and there's no commercial reason. Any genuine debt counting is the tempting answer.
+Hannah: Right: no repayment, no deduction.
+Will: Now gifts with reservation of benefit. A gift, including into trust, is caught if the donee doesn't take possession and enjoyment. It's also caught if the donor isn't excluded, or virtually excluded, from benefit. That's tested over the 7 years before death, or since the gift where that's later. Exempt gifts, such as to a spouse or charity, or small or marriage gifts, are outside the rules; not ones covered only by the annual or normal expenditure exemption.
+Hannah: What are the classic examples of a reservation?
+Will: A donor who gives her house to her child and keeps living there rent-free: the house is treated as still in her estate on death. And the deciding one: a settlor who is, or can be added as, a potential beneficiary of their own discretionary trust has reserved a benefit, even if nothing is paid.
+Hannah: When is there no reservation despite a benefit?
+Will: Four cases. Full market rent, never a token or below-market rent. A minimal benefit. A relative donee's reasonable care in the land given, after a change unforeseeable when the gift was made; that's land only. And sharing a gifted share of land, the donor paying at least their share of running costs.
+Hannah: And if the reservation lasts until death?
+Will: The property is treated as in the donor's estate at its value at death, with the donee primarily liable and the PRs secondarily. If it ends in lifetime, that's a PET then, so the 7 years run from the release. If the original gift was also a failed PET, only the higher charge applies.
+Hannah (summing up): A gift the donor keeps benefiting from stays in their estate if the reservation exists at death, unless an exception applies or it's, say, a spouse or charity gift; the annual or normal expenditure exemption isn't enough.
+Will: Spot on: an annual-exempt gift is still caught.
+## Block 8: The pre-owned assets charge
+Hannah: Before the pre-owned assets charge, one on reservation. Kate gives her son a painting covered only by her annual exemption, but keeps it on her wall rent-free until death. Is that a reservation?
+Will (scenario pause): <think>
+Will: Yes. Calling it exempt is tempting, but the annual exemption doesn't take a gift outside the rules; exemptions such as spouse, charity, small gifts and marriage do.
+Hannah: Yes, that's the trap: the annual exemption doesn't help.
+Will: Now the pre-owned assets charge: annual income tax on someone who keeps using or benefiting from land or chattels they've given away or funded, or intangibles in a settlor-interested trust, where the reservation rules don't apply. It's based on rental value for land, or official-rate interest on the value of chattels and intangibles, less payments for the use.
+Hannah: Where does it typically bite?
+Will: The deciding case: cash given to a child who buys a house the donor lives in rent-free. Reservation misses it, but this charge can apply, unless the cash was given at least 7 years before the donor first occupied the house. And there's no charge at or below a small annual de minimis, which the exam gives, but above it the whole amount is charged. Or the donor can elect for reservation treatment instead.
+Hannah: Is there a deadline for that election?
+Will: Yes: by 31 January after the end of the first tax year of charge, or later if HMRC allow.
+Hannah (summing up): Gifted cash buying the donor's home escapes reservation, but can bring annual income tax unless the donor elects into reservation.
+Will: Yes: income tax steps in where reservation misses.
+## Block 9: The general anti-abuse rule and DOTAS
+Hannah: Before the general anti-abuse rule, one on that charge. Lowri gave her son cash 3 years ago; he bought a cottage she's lived in rent-free since. Its rental value is £6,000 a year, and the exam gives the de minimis as £5,000. What's charged each year?
+Will (calculation pause): <think>
+Will: All £6,000, unless she elects for reservation treatment: above the de minimis, all of it is charged, not just the £1,000 excess, the tempting answer.
+Hannah: Correct: Lowri pays on the whole rental value.
+Will: Now the general anti-abuse rule. It applies to tax arrangements, where a tax advantage is one of the main purposes, that are abusive: they cannot reasonably be regarded as a reasonable course of action. That's the double reasonableness test. HMRC may counteract the advantage on a just and reasonable basis, and a penalty can follow. It covers income tax, capital gains tax and corporation tax; inheritance tax and national insurance too; but not VAT.
+Hannah (summing up): A tax arrangement no one could reasonably regard as a reasonable course of action is abusive, and HMRC can counteract it, though not for VAT.
+Will: Right: double reasonableness decides abuse, outside VAT.
+## Block 10: Lifetime planning: client goals and professional conduct
+Hannah: Before lifetime planning, one on that rule. A VAT scheme plainly fails the double reasonableness test. Can HMRC use the anti-abuse rule?
+Will (scenario pause): <think>
+Will: No: the rule doesn't cover VAT. The tempting yes, based on the failed test, ignores its reach.
+Hannah: Yes: VAT is outside it.
+Will: Now client goals and professional conduct. A solicitor must take account of each client's needs and circumstances. They must adapt how they communicate and deliver the service, which must be competent and timely: no work beyond your competence unless you can become competent in time or get appropriate help, and none you can't handle promptly.
+Hannah (summing up): Adapt to the client; take work only if you're competent, or can become so in time or with help, and can do it promptly.
+Will: That's it: the client shapes the service.
+## Block 11: Lifetime planning: using the exemptions and reliefs
+Hannah: Before using the lifetime exemptions, one on conduct. A solicitor new to tax planning is asked for lifetime planning advice. Must she refuse?
+Will (scenario pause): <think>
+Will: Not necessarily: she can act if she can become competent in time or get help, and can do it promptly. A flat refusal is the tempting answer.
+Hannah: Right: help or training lets her act.
+Will: Now the lifetime exemptions, and the deciding one: small gifts. It covers outright gifts up to a set amount per recipient per tax year, lifetime only. If gifts to one person go over it, none is exempt under this head, and it can't be combined with the annual exemption for that recipient.
+Hannah (summing up): Gifts to one person over the small gifts limit lose that exemption entirely, and it never combines with the annual exemption for them.
+Will: Yes: an oversized small gift gets nothing under that head.
+## Block 12: Lifetime planning: assets outside the estate
+Hannah: Before assets outside the estate, one on small gifts. Seren gives her grandson £300 in a tax year, and the exam gives the limit as £250. How much is a small gift?
+Will (scenario pause): <think>
+Will: None of it: over the limit, none is exempt under this head. £250 exempt and £50 caught is the tempting answer.
+Hannah: That's right: Seren loses it entirely.
+Will: Now assets outside the estate. Pension lump sums payable at the trustees' discretion pass outside the will or intestacy with no grant, and, as at 11 September 2026, aren't in the estate for inheritance tax. But two kinds are. One payable to the estate as of right is part of it and passes under the will or intestacy. One paid as the member directs under a binding nomination is in the estate for inheritance tax, though it goes to the nominee, not under the will.
+Hannah (summing up): For now, a discretionary pension lump sum is outside the estate; one payable as of right, or by binding nomination, isn't.
+Will: Yes: trustee discretion keeps it out.
+## Block 13: Lifetime planning: PETs and lifetime chargeable transfers
+Hannah: Before PETs and chargeable transfers, one on pensions. Bryn's lump sum goes to his sister under his binding nomination. Is it in his estate for inheritance tax?
+Will (scenario pause): <think>
+Will: Yes, though his sister gets it. Treating it like a discretionary lump sum is tempting, but the trustees have no discretion.
+Hannah: Right: the nomination brings it in.
+Will: Now PETs and chargeable lifetime transfers. A PET is a lifetime gift by an individual to another individual, including into a bare trust, or into a disabled person's trust, that isn't otherwise exempt. It's untaxed when made, and fully exempt if the donor survives 7 years.
+Hannah: And if the donor dies within the 7 years?
+Will: The deciding rule: it fails and becomes chargeable, valued at the date of the gift, using the nil rate band at death left after chargeable transfers in the 7 years before the gift. The donee is primarily liable. Taper relief applies if it was made more than 3 years before death.
+Hannah: Which lifetime gifts are taxed straight away?
+Will: Chargeable lifetime transfers: gifts neither exempt nor PETs, mainly into a trust other than a bare or disabled person's trust, such as a discretionary trust, or to a company. Tax is charged at once at the lifetime rate on any excess over the nil rate band then available. A lifetime interest in possession trust counts if created on or after 22 March 2006. It's then outside the life tenant's estate.
+Hannah (summing up): A PET is taxed only if the donor dies within 7 years; a gift into a discretionary trust is chargeable at once.
+Will: Correct: survival decides a PET.
+## Block 14: Lifetime planning: remainder interests and interests in possession
+Hannah: Before remainder interests, one on PETs. Gwen gives her son a house and dies 5 years later, when it's doubled in value. What value is charged?
+Will (scenario pause): <think>
+Will: Its value at the date of the gift; its value at death is the tempting wrong answer.
+Hannah: Yes: valued when given.
+Will: Last, remainder interests and interests in possession. If the deceased had a qualifying interest in possession, the trust capital is part of their estate, taxed at the estate rate and paid by the trustees.
+Hannah: And what about a remainderman's interest?
+Will: It's normally excluded property, unless it was bought or the settlor or their spouse or civil partner is or has been entitled to it. So a gift of it isn't taxed, and it's outside their estate if they die first. Once the life tenant dies it vests in possession, so give it away before then.
+Hannah (summing up): A qualifying life tenant's death brings trust capital into their estate; a remainder interest is normally excluded until it vests.
+Will: Right: the life interest pulls capital in.
+## Recap
+Hannah: A last one, on trust interests. Lena has an unbought remainder interest under her uncle's will trust, and the life tenant is alive. Is it in her estate if she dies now?
+Will (scenario pause): <think>
+Will: No: it's excluded property until the life tenant dies and it vests; its value is the tempting reason to say yes.
+Hannah: True: it stays outside her estate.
+Will: Now the quick-fire round.
+Hannah: What's the summary for exempt beneficiaries?
+Will (quick-fire pause): <think>
+Will: Spouse and civil partner gifts are exempt, but capped if only the giver is long-term UK resident, unless the spouse elects; cohabitants and former spouses never qualify.
+Hannah: What's the summary for who bears the tax?
+Will (quick-fire pause): <think>
+Will: Unless the will says otherwise, residue bears the tax on UK free-estate property vesting in the PRs, but an exempt share never bears a chargeable share's tax.
+Hannah: What's the summary for the nil rate bands?
+Will (quick-fire pause): <think>
+Will: A spouse's unused nil rate band passes to the survivor on a claim, up to one extra band.
+Hannah: What's the summary for will trusts?
+Will (quick-fire pause): <think>
+Will: A spouse's immediate life interest is exempt; a discretionary will trust isn't, unless the trustees appoint to the spouse within 2 years of death.
+Hannah: What's the summary for avoidance and evasion?
+Will (quick-fire pause): <think>
+Will: Avoidance is lawful but may be counteracted, evasion is a crime, and linked steps can be taxed as one transfer.
+Hannah: What's the summary for deducting debts?
+Will (quick-fire pause): <think>
+Will: An unpaid debt isn't deducted, unless there's a real commercial reason for not paying and no tax advantage.
+Hannah: What's the summary for gifts with reservation?
+Will (quick-fire pause): <think>
+Will: A gift the donor keeps benefiting from stays in their estate if the reservation exists at death, unless an exception applies or it's, say, a spouse or charity gift; the annual or normal expenditure exemption isn't enough.
+Hannah: What's the summary for the pre-owned assets charge?
+Will (quick-fire pause): <think>
+Will: Gifted cash buying the donor's home escapes reservation, but can bring annual income tax unless the donor elects into reservation.
+Hannah: What's the summary for the anti-abuse rule?
+Will (quick-fire pause): <think>
+Will: A tax arrangement no one could reasonably regard as a reasonable course of action is abusive, and HMRC can counteract it, though not for VAT.
+Hannah: What's the summary for client conduct?
+Will (quick-fire pause): <think>
+Will: Adapt to the client; take work only if you're competent, or can become so in time or with help, and can do it promptly.
+Hannah: What's the summary for the lifetime exemptions?
+Will (quick-fire pause): <think>
+Will: Gifts to one person over the small gifts limit lose that exemption entirely, and it never combines with the annual exemption for them.
+Hannah: What's the summary for assets outside the estate?
+Will (quick-fire pause): <think>
+Will: For now, a discretionary pension lump sum is outside the estate; one payable as of right, or by binding nomination, isn't.
+Hannah: What's the summary for PETs and chargeable transfers?
+Will (quick-fire pause): <think>
+Will: A PET is taxed only if the donor dies within 7 years; a gift into a discretionary trust is chargeable at once.
+Hannah: And what's the summary for trust interests?
+Will (quick-fire pause): <think>
+Will: A qualifying life tenant's death brings trust capital into their estate; a remainder interest is normally excluded until it vests.
+Hannah: And how would you put the whole workshop in one sentence?
+Will: Most questions turn on who takes a gift and whether the donor keeps a benefit: lifetime gifts to individuals, not otherwise exempt, are PETs, taxed only on death within 7 years; a kept benefit can still be taxed.

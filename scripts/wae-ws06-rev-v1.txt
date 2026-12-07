@@ -1,0 +1,274 @@
+---
+id: wae-ws06-rev-v1
+unit: u-bpp-WAE-06
+guide_hash: 1cb2cdf9db
+made: 2026-12-07T17:43:54+00:00
+kind: revision
+title: WAE WS06 · Revision · 18 min
+map:
+- Lifetime transfers: PETs and lifetime chargeable transfers
+- Calculating IHT on lifetime transfers: cumulation, value, reliefs, nil rate band and rates
+- Taper relief and credit for lifetime tax paid
+- Lifetime exemptions: annual, family maintenance, small gifts, marriage, normal expenditure
+- IHT liability and burden: lifetime transfers
+- IHT liability and burden: the taxable death estate
+- Lifetime tax planning: avoidance, evasion and the general anti-abuse rule
+- IHT planning with exemptions, reliefs and assets outside the estate
+- IHT planning with PETs and lifetime chargeable transfers
+- Wills professional conduct: instructions, competence, capacity and gifts to the solicitor
+- Common law duties and good practice in will-making
+- Executors' conflicts: appropriation by a PR who is also a legatee
+- Revocation by marriage or civil partnership
+recap:
+- Non-exempt gifts to individuals, or into bare or disabled person's trusts, are PETs; others are chargeable at once.
+- A failed PET looks back seven years from its own date, so chargeable transfers up to 14 years before death count.
+- Taper cuts the tax, not the value, for deaths more than three and under seven years after a gift.
+- Small gifts are all or nothing and never combine with the annual exemption for that recipient; a marriage gift can.
+- PRs are secondarily liable for lifetime gifts' tax unpaid 12 months after the month of death ends, up to the estate.
+- Unless the will says otherwise, UK free estate's tax falls on residue and a joint tenancy share bears its own.
+- Avoidance is lawful but can be counteracted, abusive schemes by the general anti-abuse rule; evasion is a crime.
+- Spouse gifts are exempt without limit, but capped if a long-term UK resident gives to a spouse who isn't one.
+- A failed PET is valued at the gift date, so later growth escapes inheritance tax.
+- Suspect the instructions aren't the client's? Don't act unless satisfied. A significant gift to you, someone at your firm or your family needs independent advice first, or you'll usually stop acting.
+- A gift to a witness, or to their spouse or civil partner at execution, is void unless the will was duly executed without that witness; the will itself stands.
+- Appropriation needs the beneficiary's consent; on intestacy, a spouse can require the home within 12 months of the grant.
+- A later marriage or civil partnership revokes a will; the main exception: the will shows the testator expected to marry that particular person and intended the will, or a gift in it, to survive.
+summary: Who receives a lifetime gift decides when it's taxed, and who must pay is a separate question from who finally bears it.
+invented:
+- Priya
+- Bea
+- nine years
+- Cal
+- five and a half years
+- Dot
+- £200
+- £100
+- Eve
+- fourteen months
+- Raj
+- Nell
+- Sam
+- Tia
+- four years
+- Uma
+- Vic
+- eighteen months
+- Ivy
+- Jack
+- Leo
+guide_only:
+- P:WE-14.1-01 (the value transferred: the loss to the donor's estate; left to the guide for time)
+- P:WE-14.3-08 (the order of reliefs and exemptions: left to the guide for time)
+- P:WE-14.2-04 (the residence nil rate band: a death-estate rule taught in depth in WAE WS03, too long to say whole in this episode)
+- P:WE-14.2-02 (the five-step death calculation: taught in WAE WS03)
+- P:WE-14.1-06 (grossing up: left to the guide for time)
+- P:WE-14.3-04 (the annual exemption's date order, PETs and carry-forward: left to the guide for time)
+- P:WE-14.3-07 (the marriage gift limits by giver: given figures; only the contrast with small gifts is said, in the one-liner)
+- add:6 (the age limit for a child's maintenance, education or training: left to the guide for time)
+- P:WE-14.3-06 (normal expenditure out of income: left to the guide for time)
+- P:WE-10.7.3-03 (the settlor's liability for lifetime tax, and grossing up: left to the guide for time)
+- P:WE-10.7.3-04 (the trustees' extra tax on the settlor's death: said once, under credit for lifetime tax)
+- P:WE-10.7.2-01 (the failed PET donee's liability: said once, under lifetime transfers)
+- P:WE-10.7.1-01 (liability, burden and incidence: left to the guide for time)
+- P:WE-10.7.1-02 (the PRs' liability on the death estate, up to the assets received: left to the guide for time)
+- P:WE-10.7.2-05 (a tax-free specific gift can wipe out residue: left to the guide for time)
+- P:WE-10.7.2-03 (who else is liable for property vesting after death: left to the guide for time)
+- P:WE-10.7.2-04 (the estate rate's definition: left to the guide for time)
+- P:WE-10.7.4-01 (who is liable for a joint tenancy share: left to the guide for time; who bears it is said)
+- P:WE-10.7.3-01 (settled property and qualifying interests in possession: left to the guide for time)
+- add:0 (the 22 March 2006 date for qualifying interests in possession: with settled property, left to the guide for time)
+- P:WE-10.7.2-02 (a gift with reservation's donee liable first: the PRs' secondary liability for it is said under lifetime transfers)
+- P:WE-14.3-03 (the charity, political party, national institution and housing association exemptions: left to the guide for time)
+- P:WE-14.2-07 (the reduced death rate for charity gifts: a given figure)
+- P:WE-14.3-12 (agricultural property relief's rates, allowance and vacant possession conditions: given and look-up figures)
+- add:10 (agricultural property relief's occupation and ownership periods: left to the guide for time)
+- P:WE-8.2-02 (a life policy written in trust passes outside the estate: left to the guide for time)
+- P:WE-8.3-01 (discretionary pension lump sums, with their exceptions: left to the guide for time)
+- P:BLP-11.2-04 (CGT no gain/no loss between spouses: taught in BLP WS06)
+- P:BLP-11.2-02 (CGT exempt and chargeable assets: a look-up list taught in BLP WS06)
+- P:BLP-11.4-02 (CGT market value on gifts and connected-person disposals: taught in BLP WS06)
+- P:ETH-CS-3-11 (competence and workload: taught in ETH WS04)
+- P:ETH-CS-3-13 (keeping competence up to date: taught in ETH WS04)
+- P:ETH-CS-3-15 (the client's needs and circumstances: taught in ETH WS04)
+- P:WE-2.1-07 (the golden rule on capacity: taught in WAE WS02)
+- P:TL-1.5-12 (the will-drafter's duty to an intended beneficiary: taught in Tort WS07)
+- P:ETH-CS-6-02 (an own interest conflict has no exceptions: taught in ETH WS07)
+- P:WE-11.1.2-04 (PRs' fiduciary duties and the self-dealing rule: not in this workshop's source)
+---
+## Map
+Will: Today: lifetime gifts and who pays. Five parts: lifetime transfers and their tax; who pays; tax planning.
+Hannah: And what are the last two parts?
+Will: Professional conduct in wills and estates, and revocation by marriage.
+Hannah: A warm-up from administration: the assets pay every debt and expense, but not every legacy. Is the estate solvent?
+Will (scenario pause): <think>
+Will: Yes: solvency asks only whether the assets pay all expenses, debts and liabilities in full. The tempting answer counts legacies.
+Hannah: Right: legacies never decide solvency.
+## Block 1: Lifetime transfers: PETs and lifetime chargeable transfers
+Will: Lifetime transfers first. A PET is a lifetime gift by an individual to another individual, or into a bare or disabled person's trust, that isn't otherwise exempt. It's tax-free when made, and fully exempt if the donor survives seven years.
+Hannah: And if the donor dies within the seven years?
+Will: It fails and becomes chargeable, valued at the gift date. It uses the nil rate band at death left after chargeable transfers in the seven years before it, gets taper if made over three years before death, and the donee is primarily liable.
+Hannah: Which gifts are chargeable at once?
+Will: Other non-exempt ones, principally into any other trust or to a company, at the lifetime rate on any excess over the nil rate band then available.
+Hannah (summing up): Non-exempt gifts to individuals, or into bare or disabled person's trusts, are PETs; others are chargeable at once.
+Will: Yes: the recipient decides.
+## Block 2: Calculating IHT on lifetime transfers: cumulation, value, reliefs, nil rate band and rates
+Hannah: Before calculating the tax: Priya gives shares to a discretionary trust. Is that a PET, or chargeable now?
+Will (scenario pause): <think>
+Will: Chargeable now: it isn't a bare or disabled person's trust. The tempting answer, a PET, needs one of those or an individual.
+Hannah: Yes: the trust type decides.
+Will: Now calculating the tax. A failed PET's nil rate band is reduced by chargeable transfers in the seven years before it, counted from its own date. So one made up to 14 years before death can count.
+Hannah: Isn't that the same seven years that makes a PET fail?
+Will: No: cumulation looks back from the gift; failure looks forward from the gift to death.
+Hannah (summing up): A failed PET looks back seven years from its own date, so chargeable transfers up to 14 years before death count.
+Will: Yes: count back from the gift.
+## Block 3: Taper relief and credit for lifetime tax paid
+Hannah: Before taper: Bea's discretionary trust gift was nine years before her death, her son's three years before. Does it count against his?
+Will (scenario pause): <think>
+Will: Yes: it's within seven years before his gift. The tempting answer, no, counts back from death.
+Hannah: Right: count from his gift.
+Will: Now taper relief. It cuts the tax, not the value, on a chargeable transfer or failed PET, where death comes more than three years after the gift but less than seven. It gives nothing within the nil rate band.
+Hannah: And what about lifetime tax already paid?
+Will: If the donor dies within seven years of a chargeable transfer, the trustees pay extra tax at the death rate, using the nil rate band at death, less taper and the lifetime tax paid, which is credited, never refunded.
+Hannah (summing up): Taper cuts the tax, not the value, for deaths more than three and under seven years after a gift.
+Will: Yes: tax, never value.
+## Block 4: Lifetime exemptions: annual, family maintenance, small gifts, marriage, normal expenditure
+Hannah: Before the exemptions: Cal dies five and a half years after a failed PET. Does taper cut its value, or its tax?
+Will (scenario pause): <think>
+Will: Its tax: taper never touches value. The tempting answer, the value, confuses the two.
+Hannah: Yes: taper comes off the tax.
+Will: Now the lifetime exemptions. Small gifts are all or nothing: outright gifts to one person up to a small limit per tax year are exempt, but above it none is, under this head. It's lifetime only, and never combines with the annual exemption for that recipient.
+Hannah (summing up): Small gifts are all or nothing and never combine with the annual exemption for that recipient; a marriage gift can.
+Will: Yes: marriage gifts can be topped up.
+## Block 5: IHT liability and burden: lifetime transfers
+Hannah: Before liability and burden: Dot gives her nephew £200, then £100, in one tax year. Is the first a small gift?
+Will (scenario pause): <think>
+Will: No: together they pass the £250 limit. The tempting answer saves the first, but it's all or nothing.
+Hannah: Right: over the limit, nothing qualifies.
+Will: Now liability and burden on lifetime transfers. The PRs are secondarily liable for tax on failed PETs, extra tax on chargeable transfers and gifts with reservation, up to the estate assets. That's if it's unpaid 12 months after the end of the month of death.
+Hannah (summing up): PRs are secondarily liable for lifetime gifts' tax unpaid 12 months after the month of death ends, up to the estate.
+Will: Yes: the PRs are the back-stop.
+## Block 6: IHT liability and burden: the taxable death estate
+Hannah: Before the death estate: tax on Eve's failed PET to her daughter is unpaid fourteen months after the end of Eve's death month. Who's liable now?
+Will (scenario pause): <think>
+Will: The daughter, and now the PRs, up to the estate assets. The tempting answer, only the daughter, misses the 12-month trigger.
+Hannah: Yes: the deadline has passed.
+Will: Now the death estate. Unless the will says otherwise, tax on UK free estate vesting in the PRs is a testamentary expense borne by residue, so specific gifts pass free of tax. A gift subject to tax bears its own, at the estate rate.
+Hannah: What if a spouse and a nephew share residue?
+Will: Tax can't fall on the exempt share, whatever the will says, so the nephew's share bears its own, unless the will shows equal amounts after tax were intended.
+Hannah: And who bears tax on a joint tenancy share?
+Will: The survivor, at the estate rate, unless the will directs residue to pay, as it never vests in the PRs.
+Hannah (summing up): Unless the will says otherwise, UK free estate's tax falls on residue and a joint tenancy share bears its own.
+Will: Yes: vesting in the PRs decides.
+## Block 7: Lifetime tax planning: avoidance, evasion and the general anti-abuse rule
+Hannah: Before tax planning: Raj leaves residue equally to his wife and nephew, with no tax clause. Who bears the tax?
+Will (scenario pause): <think>
+Will: The nephew's half: tax can't fall on the wife's exempt share. The tempting answer, pay then divide, taxes her share.
+Hannah: Right: her half stays untaxed.
+Will: Now tax planning. Avoidance, lawfully arranging affairs to pay less tax, is legal, though anti-avoidance rules can counteract it. Evasion, dishonestly not paying tax that's due, is a crime.
+Hannah (summing up): Avoidance is lawful but can be counteracted, abusive schemes by the general anti-abuse rule; evasion is a crime.
+Will: Yes: lawful, yet open to challenge.
+## Block 8: IHT planning with exemptions, reliefs and assets outside the estate
+Hannah: Before planning with exemptions: Nell hides rental income from tax. Is that avoidance or evasion?
+Will (scenario pause): <think>
+Will: Evasion, a crime: she's dishonestly not paying tax that's due. The tempting answer, avoidance, needs a lawful arrangement.
+Hannah: Yes: hiding income is never avoidance.
+Will: Now planning with exemptions and reliefs. Premiums on a life policy in trust for others are transfers of value by the settlor, usually covered by normal expenditure out of income or the annual exemption.
+Hannah: How far does the spouse exemption go?
+Will: Between spouses or civil partners, it's unlimited, in life or on death, including a will trust giving an immediate post-death interest; separated spouses count, but not cohabitants or former spouses. But if the transferor is a long-term UK resident and the spouse isn't, it's capped.
+Hannah (summing up): Spouse gifts are exempt without limit, but capped if a long-term UK resident gives to a spouse who isn't one.
+Will: Yes: residence, not domicile, decides.
+## Block 9: IHT planning with PETs and lifetime chargeable transfers
+Hannah: Before planning with PETs: Sam, a long-term UK resident, leaves everything to his wife, who isn't. Is the spouse exemption unlimited?
+Will (scenario pause): <think>
+Will: No: it's capped, here at £325,000, less amounts already exempted under it. The tempting answer looks at domicile, no longer the test.
+Hannah: Right: residence brings in the cap.
+Will: Now planning with PETs. A failed PET is valued at the date of the gift, so later growth escapes inheritance tax.
+Hannah (summing up): A failed PET is valued at the gift date, so later growth escapes inheritance tax.
+Will: Yes: value fixed at the gift.
+## Block 10: Wills professional conduct: instructions, competence, capacity and gifts to the solicitor
+Hannah: Before professional conduct: Tia's gifted shares triple before she dies four years later. Is the PET valued at the gift, or at death?
+Will (scenario pause): <think>
+Will: At the gift. The tempting answer, value at death, is how the death estate is valued.
+Hannah: Yes: the growth escapes.
+Will: Now professional conduct in wills. Act only on the client's instructions, or someone properly authorised. If you have reason to suspect they aren't the client's wishes, you mustn't act unless satisfied they are; the usual step is to see the client alone.
+Hannah: What if the client wants to leave you a big gift?
+Will: If a client wants to leave you, your family or someone at your firm a significant gift, be satisfied they've first had independent legal advice; if not, you'll usually stop acting.
+Hannah: And if someone who prepared the will, or was instrumental in it, takes a substantial benefit?
+Will: The usual challenge is lack of knowledge and approval, not undue influence: the propounder must positively prove it, and the more suspicious the circumstances, the stronger the proof. Undue influence is never presumed in wills: the challenger must prove it.
+Hannah (summing up): Suspect the instructions aren't the client's? Don't act unless satisfied. A significant gift to you, someone at your firm or your family needs independent advice first, or you'll usually stop acting.
+Will: Yes: wishes checked, advice first, or usually stop acting.
+## Block 11: Common law duties and good practice in will-making
+Hannah: Before common law duties: a client's daughter phones in will instructions leaving herself everything. Can the solicitor just act on them?
+Will (scenario pause): <think>
+Will: No: she benefits, so the solicitor mustn't act unless satisfied, usually after seeing the client alone. The tempting answer trusts the messenger.
+Hannah: Right: confirm with the client directly.
+Will: Now good practice in will-making. Advise a new will on marriage or civil partnership, or one made expressly in contemplation of it beforehand; otherwise intestacy applies.
+Hannah: What happens to a gift to a witness?
+Will: A gift to an attesting witness, or their spouse or civil partner at the time of execution, is void, but the will and the attestation stand. Marrying a witness later doesn't affect the gift, and it's saved if the will was still duly executed without that witness.
+Hannah (summing up): A gift to a witness, or to their spouse or civil partner at execution, is void unless the will was duly executed without that witness; the will itself stands.
+Will: Yes: spouse at execution, and only the gift can fail, never the will.
+## Block 12: Executors' conflicts: appropriation by a PR who is also a legatee
+Hannah: Before executors' conflicts: Uma witnesses a will leaving her a legacy, and two other independent witnesses sign. Is it void, or saved?
+Will (scenario pause): <think>
+Will: Saved: the will was duly executed without her. The tempting answer, void, misses that.
+Hannah: Yes: the other two carry the will.
+Will: Now executors' conflicts. With the beneficiary's consent, PRs can appropriate an asset towards a legacy or share. On intestacy, the spouse can require appropriation of the matrimonial home. The limit is 12 months from the grant.
+Hannah (summing up): Appropriation needs the beneficiary's consent; on intestacy, a spouse can require the home within 12 months of the grant.
+Will: Yes: consent, and a spouse's deadline.
+## Block 13: Revocation by marriage or civil partnership
+Hannah: Before revocation by marriage: Vic's widow first demands the matrimonial home eighteen months after the grant on his intestacy. Can she insist?
+Will (scenario pause): <think>
+Will: No: she had 12 months from the grant. The tempting answer ignores that; the PRs could still appropriate with her consent.
+Hannah: Right: she's simply too late.
+Will: Finally, revocation by marriage or civil partnership. It revokes an earlier will, even if the testator lacked testamentary capacity. The main exception: the will itself shows that the testator was expecting to marry that particular person, or form a civil partnership with them, and intended that the will or a gift in it not be revoked.
+Hannah: What if only one gift is protected?
+Will: That gift survives, and so does the rest, unless the will shows otherwise. Marriage also doesn't revoke an appointment under a power, unless the property would otherwise pass to the PRs, or a will where the marriage converts a civil partnership.
+Hannah (summing up): A later marriage or civil partnership revokes a will; the main exception: the will shows the testator expected to marry that particular person and intended the will, or a gift in it, to survive.
+Will: Yes: only the expected person, protecting the will or a gift in it.
+## Recap
+Hannah: Last, on revocation: Ivy's will expects marriage to Jack and isn't to be revoked by it, but she marries Leo. Does it survive?
+Will (scenario pause): <think>
+Will: Revoked: the exception covers only the particular person contemplated. The tempting answer, saved by the clause, ignores that she married Leo.
+Hannah: Yes: a different spouse defeats it.
+Will: Now the quick-fire round.
+Hannah: What's the summary for lifetime transfers?
+Will (quick-fire pause): <think>
+Will: Non-exempt gifts to individuals, or into bare or disabled person's trusts, are PETs; others are chargeable at once.
+Hannah: What's the summary for cumulation?
+Will (quick-fire pause): <think>
+Will: A failed PET looks back seven years from its own date, so chargeable transfers up to 14 years before death count.
+Hannah: What's the summary for taper relief?
+Will (quick-fire pause): <think>
+Will: Taper cuts the tax, not the value, for deaths more than three and under seven years after a gift.
+Hannah: What's the summary for the exemptions?
+Will (quick-fire pause): <think>
+Will: Small gifts are all or nothing and never combine with the annual exemption for that recipient; a marriage gift can.
+Hannah: What's the summary for lifetime liability?
+Will (quick-fire pause): <think>
+Will: PRs are secondarily liable for lifetime gifts' tax unpaid 12 months after the month of death ends, up to the estate.
+Hannah: What's the summary for who pays on death?
+Will (quick-fire pause): <think>
+Will: Unless the will says otherwise, UK free estate's tax falls on residue and a joint tenancy share bears its own.
+Hannah: What's the summary for avoidance?
+Will (quick-fire pause): <think>
+Will: Avoidance is lawful but can be counteracted, abusive schemes by the general anti-abuse rule; evasion is a crime.
+Hannah: What's the summary for planning with exemptions?
+Will (quick-fire pause): <think>
+Will: Spouse gifts are exempt without limit, but capped if a long-term UK resident gives to a spouse who isn't one.
+Hannah: What's the summary for planning with PETs?
+Will (quick-fire pause): <think>
+Will: A failed PET is valued at the gift date, so later growth escapes inheritance tax.
+Hannah: What's the summary for will-making conduct?
+Will (quick-fire pause): <think>
+Will: Suspect the instructions aren't the client's? Don't act unless satisfied. A significant gift to you, someone at your firm or your family needs independent advice first, or you'll usually stop acting.
+Hannah: What's the summary for good practice?
+Will (quick-fire pause): <think>
+Will: A gift to a witness, or to their spouse or civil partner at execution, is void unless the will was duly executed without that witness; the will itself stands.
+Hannah: What's the summary for appropriation?
+Will (quick-fire pause): <think>
+Will: Appropriation needs the beneficiary's consent; on intestacy, a spouse can require the home within 12 months of the grant.
+Hannah: What's the summary for revocation?
+Will (quick-fire pause): <think>
+Will: A later marriage or civil partnership revokes a will; the main exception: the will shows the testator expected to marry that particular person and intended the will, or a gift in it, to survive.
+Hannah: And what decides most of this workshop, in one sentence?
+Will: Who receives a lifetime gift decides when it's taxed, and who must pay is a separate question from who finally bears it.
