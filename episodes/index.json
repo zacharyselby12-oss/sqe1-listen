@@ -8495,7 +8495,7 @@
       ],
       "summary": "The recipient and the donor's survival decide a gift's tax, exemptions and reliefs come before the bands, and qualifying changes within two years of death are read back.",
       "madeAt": "2026-12-07T17:43:54+00:00",
-      "status": "queued",
+      "status": "published",
       "pilot": false,
       "approved": false,
       "checks": "r202612021249: new episode after restamp of v1 failed (guide changed in b9/b10); code checks (check_script_v23, revcheck) pass; known-error scan 0 hits; Opus accuracy + line-by-line checks, fixflow, one revise, 2 targeted rounds; final changed-lines verify pass | r202612071519: re-stamped 5c8181c027 -> 0b430a7b56 by specs/restamp.md (guide_v4.py changed exit 0: no line the part teaches moved; fp anew, its 378 line hashes unchanged); no check needed; handed back script-ready.",
@@ -8518,7 +8518,16 @@
         "b14",
         "b15"
       ],
-      "spec": "2.2"
+      "spec": "2.2",
+      "bytes": 12341868,
+      "seconds": 1543,
+      "words": 3372,
+      "renderedHash": "6144c510320d",
+      "renderedAt": "2026-12-07T17:56:41+00:00",
+      "voices": "pair:voice_7636x92kz2nd+voice_7hvws5hbx3yt",
+      "audioUrl": "https://github.com/zacharyselby12-oss/sqe1-listen/releases/download/audio/wae-ws03-rev-v2-5928c812.mp3",
+      "siteAudio": "audio/wae-ws03-rev-v2-5928c812.mp3",
+      "pubDate": "2026-12-07T17:56:41+00:00"
     },
     {
       "id": "wae-ws06-rev-v1",
@@ -8560,7 +8569,7 @@
       ],
       "summary": "Who receives a lifetime gift decides when it's taxed, and who must pay is a separate question from who finally bears it.",
       "madeAt": "2026-12-07T17:43:54+00:00",
-      "status": "queued",
+      "status": "published",
       "pilot": false,
       "approved": false,
       "checks": "r202612071519: written (v1) from the guide as applied (staged r202612011000); code ok (check_script_v23 0 errors; revcheck covers 75/75, about 18.5 min); known-error scan 0 hits; Opus episode-check and line-by-line check: 7 fixes applied by fixflow (2 SOURCE-ERROR reports on the 12-month appropriation limit, not applied: fix item fx-p-pod-wae-ws06-rev-v1-iea-para3-r202612071519 filed); one script-revise (two repeated 8-word runs); Opus changed-lines verify: 1 narrow finding, fixed in targeted round 1 of 2; final changed-lines verify pass; code checks and known-error scan clean after every change",
@@ -8581,7 +8590,16 @@
         "b12",
         "b13"
       ],
-      "spec": "2.2"
+      "spec": "2.2",
+      "bytes": 9300588,
+      "seconds": 1163,
+      "words": 2416,
+      "renderedHash": "cad3e3086176",
+      "renderedAt": "2026-12-07T17:56:41+00:00",
+      "voices": "pair:voice_7636x92kz2nd+voice_7hvws5hbx3yt",
+      "audioUrl": "https://github.com/zacharyselby12-oss/sqe1-listen/releases/download/audio/wae-ws06-rev-v1-f7faa7c6.mp3",
+      "siteAudio": "audio/wae-ws06-rev-v1-f7faa7c6.mp3",
+      "pubDate": "2026-12-07T17:56:41+00:00"
     },
     {
       "id": "wae-ws07-rev-v1",
@@ -8625,7 +8643,7 @@
       ],
       "summary": "Most questions turn on who takes a gift and whether the donor keeps a benefit: lifetime gifts to individuals, not otherwise exempt, are PETs, taxed only on death within 7 years; a kept benefit can still be taxed.",
       "madeAt": "2026-12-07T17:43:54+00:00",
-      "status": "queued",
+      "status": "published",
       "pilot": false,
       "approved": false,
       "checks": "r202612071519: written (v1) from the guide as applied (staged r202612011000); code ok (check_script_v23 0 errors; revcheck covers 73/73, about 24.7 min, under the 25-minute limit); known-error scan 0 hits; Opus episode-check and line-by-line check: 12 fixes applied by fixflow; one script-revise (closing sentence shortened to the 40-word limit; trimmed from 25.4 to 24.8 min in the spec cut order); Opus changed-lines verify: 1 narrow finding, fixed in targeted round 1 of 2; final changed-lines verify pass; code checks and known-error scan clean after every change",
@@ -8647,7 +8665,16 @@
         "b13",
         "b14"
       ],
-      "spec": "2.2"
+      "spec": "2.2",
+      "bytes": 12271860,
+      "seconds": 1534,
+      "words": 3363,
+      "renderedHash": "36bd31deda32",
+      "renderedAt": "2026-12-07T17:56:41+00:00",
+      "voices": "pair:voice_7636x92kz2nd+voice_7hvws5hbx3yt",
+      "audioUrl": "https://github.com/zacharyselby12-oss/sqe1-listen/releases/download/audio/wae-ws07-rev-v1-5b2634e9.mp3",
+      "siteAudio": "audio/wae-ws07-rev-v1-5b2634e9.mp3",
+      "pubDate": "2026-12-07T17:56:41+00:00"
     }
   ],
   "replays": [
