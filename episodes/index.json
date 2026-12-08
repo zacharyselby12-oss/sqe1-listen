@@ -8675,6 +8675,51 @@
       "audioUrl": "https://github.com/zacharyselby12-oss/sqe1-listen/releases/download/audio/wae-ws07-rev-v1-5b2634e9.mp3",
       "siteAudio": "audio/wae-ws07-rev-v1-5b2634e9.mp3",
       "pubDate": "2026-12-07T17:56:41+00:00"
+    },
+    {
+      "id": "pp-ws06-rev-v1",
+      "unitId": "u-bpp-PP-06",
+      "title": "PP WS06 · Revision · 18 min",
+      "guideHash": "e008f9349e",
+      "script": "scripts/pp-ws06-rev-v1.txt",
+      "scriptHash": "3894fa8b5ed6",
+      "audio": "audio/pp-ws06-rev-v1.mp3",
+      "recap": [
+        "Exclusive possession for a term makes a lease, whatever the label, save in exceptional cases; over 3 years needs a deed to be legal.",
+        "A term \"from\" a date presumptively ends on the anniversary, \"from and including\" a day earlier; break conditions must be strictly met.",
+        "Voluntary improvements are disregarded only if the clause says so, as it usually does; review time is presumed not of the essence.",
+        "The Code's mandatory requirements bind RICS members and regulated firms; its break conditions are only good practice, so the lease decides.",
+        "Keep in repair means put into repair first, unless a schedule of condition limits it; rent stops after insured damage only under a suspension clause.",
+        "Contracting out needs notice and the right declaration before the tenant is bound, and the lease must refer to them and the agreement; a MEES breach brings penalties but leaves the lease valid.",
+        "Out of a registered title, a registrable lease, such as one over 7 years, gets an OS1 with 30 working days' priority; a lease that is not registrable gets only an OS3, without priority."
+      ],
+      "map": [
+        "Nature of a lease, the parties and their objectives",
+        "Lease term and break clauses",
+        "Rent and rent review",
+        "Code for Leasing Business Premises",
+        "Repair and insurance",
+        "Procedure to exchange: drafting, title, searches and the agreement for lease",
+        "Pre-completion, completion and post-completion"
+      ],
+      "summary": "Most questions turn on strictness and timing: over 3 years needs a deed to be legal, break conditions are met exactly, and contracting out comes before the tenant is bound; but review time is presumed not of the essence.",
+      "madeAt": "2026-12-08T21:43:12+00:00",
+      "status": "queued",
+      "pilot": false,
+      "approved": false,
+      "checks": "Written (v1) from the guide as applied (staged r202611240650). Code ok (check_script_v23 0 errors; revcheck covers 100/100, about 19 min); known-error scan: 1 phrase hit (ke-actual-occupation-overrides-unqualified-option) judged not the error by Opus triage, cleared; Opus episode-check and line-by-line check: 13 fixes applied by fixflow; one script-revise (the map's five-item list); Opus changed-lines verify found 1 turn; targeted round 1 and a fresh Opus verify: pass; code checks and scan clean. | r202612071519: re-stamped 5558af8863 -> e008f9349e by specs/restamp.md (guide_v4.py changed exit 1: 3 lines added in b1, b6, b7; known-error scan 1 phrase hit, ke-actual-occupation-overrides-unqualified-option at line 87, judged not the error by a fresh Opus ke-triage and cleared, rescan 0 hits; fresh Opus episode-verify with restamp-check.md: pass, no problems); fp anew; handed back script-ready.",
+      "part": 1,
+      "of": 1,
+      "blocks": [
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6",
+        "b7"
+      ],
+      "spec": "2.2"
     }
   ],
   "replays": [

@@ -1,0 +1,251 @@
+---
+id: pp-ws06-rev-v1
+unit: u-bpp-PP-06
+guide_hash: e008f9349e
+made: 2026-12-08T21:43:12+00:00
+kind: revision
+title: PP WS06 · Revision · 18 min
+map:
+- Nature of a lease, the parties and their objectives
+- Lease term and break clauses
+- Rent and rent review
+- Code for Leasing Business Premises
+- Repair and insurance
+- Procedure to exchange: drafting, title, searches and the agreement for lease
+- Pre-completion, completion and post-completion
+recap:
+- Exclusive possession for a term makes a lease, whatever the label, save in exceptional cases; over 3 years needs a deed to be legal.
+- A term "from" a date presumptively ends on the anniversary, "from and including" a day earlier; break conditions must be strictly met.
+- Voluntary improvements are disregarded only if the clause says so, as it usually does; review time is presumed not of the essence.
+- The Code's mandatory requirements bind RICS members and regulated firms; its break conditions are only good practice, so the lease decides.
+- Keep in repair means put into repair first, unless a schedule of condition limits it; rent stops after insured damage only under a suspension clause.
+- Contracting out needs notice and the right declaration before the tenant is bound, and the lease must refer to them and the agreement; a MEES breach brings penalties but leaves the lease valid.
+- Out of a registered title, a registrable lease, such as one over 7 years, gets an OS1 with 30 working days' priority; a lease that is not registrable gets only an OS3, without priority.
+summary: Most questions turn on strictness and timing: over 3 years needs a deed to be legal, break conditions are met exactly, and contracting out comes before the tenant is bound; but review time is presumed not of the essence.
+invented:
+- Ravi
+- Mira
+- Dev
+- Asha
+- Tom
+- Lena
+- Zara
+- a four-year shop lease
+- a five-year lease
+- a week later
+- a month before completion
+guide_only:
+- P:PP-13.1-04 (key lease contents: look-up detail)
+- P:PP-17.4-04 (rent deposits: taught in their home workshop)
+- P:PP-12.5-04 (open market review assumptions in full)
+- P:PP-12.8-04 (the Code's insurance provisions)
+- P:PP-12.1-06 (service charge, entry and decoration)
+- P:PP-12.2-01 (insurance arrangements in the lease)
+- P:PP-12.2-02 (applying the insurance money; not vitiating it)
+- P:PP-13.1-01 (drafting and engrossing the lease)
+- P:PP-13.3-01 (deducing title under an open contract and the Standard Conditions)
+- num:N24 (Standard Conditions: deduction for a lease over 7 years)
+- P:PP-13.4-04 (what the enquiries focus on)
+- P:PP-13.2-02 (agreement for lease with landlord's works: certificate and long-stop date)
+- P:PP-7.3-05 (Formula B exchange: taught in its home workshop)
+- P:PP-13.5-04 (lender's requirements and the completion statement)
+- P:PP-13.6-01 (what is delivered on completion)
+- P:PP-9.1-02 (Code for Completion by Post: taught in its home workshop)
+- P:PP-13.6-02 (SDLT on the grant of a lease: taught in its home workshop)
+- P:PP-26-04 (the SDLT effective date: taught in its home workshop)
+- num:N23 (prescribed clauses in a lease of more than 7 years)
+- add:2 (further SDLT return 30 days after uncertain rent becomes certain)
+- P:PP-11-07 (full repairing and insuring leases: taught in their home workshop)
+- P:PP-12.5-07 (expert or arbitrator: comparison table)
+- P:PP-12.8-05 (the Code on repair and service charges)
+- P:PP-17.6-04 (tenant's damages and set-off: taught in their home workshop)
+- P:PP-17.7-04 (tenant's self-help: taught in its home workshop)
+- P:PP-12.5-01 (paying the rent: quarter days and sums reserved as rent)
+- add:4 (the usual quarter days)
+- P:PP-12.7-06 (options to renew)
+---
+## Map
+Will: Today: how is a business lease made, and how is it granted? Seven areas, in two halves.
+Hannah: What's in the first half, on the lease and its terms?
+Will: Five areas. Three on the deal itself: whether there's a lease, the term and breaks, and rent and review.
+Hannah: And the other two?
+Will: Two more: the Code for leasing business premises, and repair and insurance.
+Hannah: And what completes the map?
+Will: Then granting the lease: the procedure to exchange, and completion.
+Hannah: First, a warm-up on completion. A buyer completes late; time was never made of the essence. Can the seller terminate?
+Will (scenario pause): <think>
+Will: No, but it can claim damages: late completion is still a breach. Terminating needs time made of the essence. The tempting answer, no breach at all, is wrong.
+Hannah: That's it: damages, but no termination without time of the essence.
+
+## Block 1: Nature of a lease, the parties and their objectives
+Will: First, the nature of a lease. Exclusive possession for a certain term makes a lease, not a licence, whatever the label, save in exceptional cases, like occupation as an act of friendship. Rent is usual but not essential.
+Hannah: And what turns on the difference?
+Will: A licence gives no estate and no security of tenure. A business lease the tenant occupies for its business is protected by the 1954 Act, unless contracted out or otherwise excluded.
+Hannah: When does a lease need a deed?
+Will: Over 3 years, a lease needs a deed to be legal. A lease of 3 years or less is legal without one, even orally, provided it takes effect in possession at the best rent reasonably obtainable without a premium.
+Hannah: Isn't the deed threshold 7 years?
+Will: No, that's the trap: 7 years is for registration. A contract to grant a lease must be in writing, with all agreed terms, signed by or for both; the short lease is the exception.
+Hannah: What if a deed is needed but there's only signed writing?
+Will: Provided it meets those rules, equity treats it as an equitable lease. It binds a buyer of registered land only if protected by notice, or overriding through actual occupation, subject to the exceptions.
+Hannah: And a buyer of unregistered land?
+Will: Only as a registered Class C(iv) land charge. And where the tenant moves in and pays accepted rent, a legal periodic tenancy may be implied, depending on intention.
+Hannah (summing up): Exclusive possession for a term makes a lease, whatever the label, save in exceptional cases; over 3 years needs a deed to be legal.
+Will: Yes: possession, not the label, and a deed for a legal lease over 3 years.
+
+## Block 2: Lease term and break clauses
+Hannah: Before the term, a formalities question. Ravi and his landlord sign a four-year shop lease with all the terms, but no deed. Is it legal?
+Will (scenario pause): <think>
+Will: No: over 3 years needs a deed, so it's only equitable. The tempting answer, that writing is enough below 7 years, confuses the deed threshold with registration.
+Hannah: Spot on: no deed means only an equitable lease.
+Will: Now the lease term and break clauses. A lease over 7 years is registrable, and the term affects rent review and SDLT. A lease taking effect in possession more than 3 months after grant must be registered, whatever its length.
+Hannah: And a lease of 7 years or less?
+Will: It generally overrides without registration. Over 7 years, it must be registered with its own title.
+Hannah: How far ahead can a lease start?
+Will: A reversionary lease is void if limited to take effect more than 21 years from the date of the instrument.
+Hannah: Which short leases fall outside the 1954 Act?
+Will: A lease of 6 months or less. But not one providing for renewal or extension beyond 6 months.
+Hannah: Is there a second exception to that?
+Will: Yes: where the tenant, with any predecessor in the business, has occupied for more than 12 months.
+Hannah: How do you work out the expiry date?
+Will: A term "from" a date excludes that day, so it ends on the anniversary; "from and including", or "beginning with", includes it, so it ends the day before. So a lease from a quarter day ends on that quarter day. Clear wording can displace this presumption.
+Hannah: How strictly must a break be operated?
+Will: Time is of the essence, and every requirement and condition must be strictly met. But an obvious slip in the notice's wording needn't invalidate it: that's Mannai.
+Hannah: And how are break conditions read?
+Will: Strictly: even a trivial failure defeats the break. Vacant possession means free of people, legal interests and chattels substantially interfering with possession. Full compliance with covenants can be lost through a trivial breach.
+Hannah: What does a payment condition cover?
+Will: Every sum it describes, including interest reserved as rent. So a tenant should limit conditions to principal rent paid, giving up occupation and leaving no subtenants.
+Hannah: Is advance rent refunded on a mid-quarter break?
+Will: Not unless the lease expressly says so: the tenant pays the full quarter and can't recover the overpayment.
+Hannah: Can a landlord break a protected lease by notice alone?
+Will: No: it must also serve a section 25 notice and prove a statutory ground.
+Hannah (summing up): A term "from" a date presumptively ends on the anniversary, "from and including" a day earlier; break conditions must be strictly met.
+Will: Yes: wording fixes the date; conditions are strict.
+
+## Block 3: Rent and rent review
+Hannah: Before rent, a breaks question. Mira's break needs all sums due paid. She leaves unpaid a little interest that her lease reserves as rent. Does she break?
+Will (scenario pause): <think>
+Will: No: the condition covers every sum it describes, and a trivial shortfall defeats it. The tempting answer, Mannai, only forgives slips in a notice's wording.
+Hannah: Right: even a small unpaid sum kills the break.
+Will: Now rent and rent review. A new regulated long residential lease, of a single dwelling for more than 21 years for a premium, can reserve only a peppercorn.
+Hannah: From what date does that cap apply?
+Will: For leases granted on or after 30 June 2022.
+Hannah: And when for retirement homes?
+Will: From 1 April 2023. A higher rent is unenforceable and can bring a penalty; existing leases aren't capped.
+Hannah: What review methods are there?
+Will: Four: open market, index-linked, turnover, and fixed increases. Index-linking often has a collar and cap.
+Hannah: How does an open market review usually work?
+Will: It's typically 5-yearly and usually upwards-only, so the new rent is the higher of passing and market rent.
+Hannah: What does an open market review disregard?
+Will: Usually the tenant's occupation, goodwill and voluntary improvements. A landlord wants to assume no rent-free period; a tenant wants incentives reflected.
+Hannah: Are improvements always disregarded?
+Will: Only if the clause says so, as it usually does; otherwise the premises are valued as they are. And the usual disregard doesn't cover works done under an obligation to the landlord.
+Hannah: What's the trap with a rent-free period?
+Will: Disregards concern the actual tenant, while incentives concern a hypothetical new one. So the actual tenant's rent-free period doesn't lower the rent.
+Hannah: What if a review date is missed?
+Will: Time is presumed not of the essence for a review timetable. But it is where the lease expressly says so, the review interrelates with a break clause, or the context clearly shows it.
+Hannah: And what happens when settlement is late?
+Will: The old rent continues, then the tenant pays the shortfall back to the review date, usually with interest.
+Hannah (summing up): Voluntary improvements are disregarded only if the clause says so, as it usually does; review time is presumed not of the essence.
+Will: Yes: the clause decides; review dates are presumed not strict.
+
+## Block 4: Code for Leasing Business Premises
+Hannah: Before the Code, a review question. Dev's landlord starts the review months late; the lease is silent on time and has no break clause. Is the review lost?
+Will (scenario pause): <think>
+Will: No: time is presumed not of the essence, and nothing displaces it. The tempting answer wrongly treats it like a break notice.
+Hannah: Yes: the late review still runs, with the shortfall backdated.
+Will: Now the Code for leasing business premises. It's an RICS professional standard, not legislation. Its mandatory requirements bind RICS members and regulated firms, and it also contains best-practice guidance.
+Hannah: What must the landlord's agent do?
+Will: Give heads of terms covering the main matters, including rent and review, term and breaks. And advise an unrepresented tenant to get professional advice and read the Code's guidance.
+Hannah: Does the Code ban upwards-only reviews?
+Will: It doesn't. Heads of terms must state the rent review position; anything further is best practice.
+Hannah: And what does it say on breaks?
+Will: As good practice only: unless stricter conditions were agreed, a tenant's break should depend only on paying basic rent, giving up occupation and leaving no occupiers.
+Hannah (summing up): The Code's mandatory requirements bind RICS members and regulated firms; its break conditions are only good practice, so the lease decides.
+Will: Yes: membership brings the mandatory rules, and the lease decides.
+
+## Block 5: Repair and insurance
+Hannah: Before repair, a question mixing the Code and breaks. An RICS surveyor agrees Asha's heads of terms: her break needs full compliance with covenants, and she's in trivial breach. Does the Code save her?
+Will (scenario pause): <think>
+Will: No: the lease wording decides, and a trivial breach defeats full compliance. The tempting answer relies on the Code, but its break guidance is only good practice.
+Hannah: Yes: the Code recommends, but the lease decides.
+Will: Now repair and insurance. In a single-let building, the tenant usually repairs the whole. In a multi-let one, the landlord repairs the structure and common parts through the service charge, and each tenant only its interior, so the definition of the premises decides who repairs what.
+Hannah: Must a landlord repair business premises?
+Will: No: there's no general implied covenant, and the statutory duty covers only dwellings let for under 7 years.
+Hannah: What does "keep in repair" demand?
+Will: Putting the premises into repair if they're in disrepair at the start, so a tenant of old premises should limit it by a schedule of condition. That's the trap: it isn't just maintaining.
+Hannah: How far does repair go?
+Will: Making good damage or deterioration, a question of degree, not renewing the whole or substantially the whole, or giving back something wholly different. Remedying an inherent defect can be repair where that's the only sensible way, so the tenant should exclude inherent defects. And items are replaced only when beyond economic repair.
+Hannah: Should the tenant repair insured damage?
+Will: It should exclude it, unless its own act or default vitiates the insurance.
+Hannah: Does rent stop after a fire?
+Will: Only if the lease provides for it. Under a suspension clause, insured damage making the premises unfit for use or inaccessible suspends rent and service charge until reinstated.
+Hannah: For how long is it suspended?
+Will: Usually the loss-of-rent insurance period. That's commonly about 3 years, a market figure, not statute. There's no suspension where the tenant vitiates the insurance.
+Hannah: And what if reinstatement never happens?
+Will: The tenant, and often the landlord, should be able to end the lease if it's impossible or not done by then. For uninsured damage, the tenant should seek landlord reinstatement at its own cost, or a right to terminate.
+Hannah (summing up): Keep in repair means put into repair first, unless a schedule of condition limits it; rent stops after insured damage only under a suspension clause.
+Will: Yes: a schedule limits repair; a clause stops rent.
+
+## Block 6: Procedure to exchange: drafting, title, searches and the agreement for lease
+Hannah: Before exchange, an insurance question. An insured fire makes Tom's shop unusable, but his lease has no suspension clause. Does his rent stop?
+Will (scenario pause): <think>
+Will: No: there's no suspension unless the lease provides for it. The tempting answer, frustration, very rarely applies to leases.
+Hannah: Quite: no clause, so the rent keeps running.
+Will: Now the procedure to exchange. The tenant checks four things on the title: the landlord can grant the lease, needed easements exist, restrictive covenants don't prevent the use, and whether the mortgagee must consent. Mortgages usually exclude the statutory leasing power, so without consent the lease won't bind the lender.
+Hannah: What else comes before exchange?
+Will: The usual searches, proportionate to the lease, and the Commercial Property Standard Enquiries. There's no implied warranty of fitness or planning permission, so the tenant checks planning history and surveys.
+Hannah: Can a landlord grant a lease of an F or G unit?
+Will: Not a new lease of non-domestic premises rated below E, unless a valid exemption is registered. And the tenant must be given an EPC.
+Hannah: What about continuing an existing letting?
+Will: Since 1 April 2023 that's barred too without an exemption. But breach doesn't invalidate the lease: it brings civil penalties.
+Hannah: When is an agreement for lease used?
+Will: Where there's a gap before the grant, such as landlord's works or a condition like planning permission. The agreed lease is annexed and must be completed once the condition is met.
+Hannah: How is a lease contracted out of the 1954 Act?
+Will: The landlord serves a warning notice. With 14 days or more before the tenant is bound, a simple declaration is enough. With less, it's a statutory declaration.
+Hannah: And what else must be in place?
+Will: All of it must come before the tenant is bound, by the lease or an agreement for lease. And the lease must refer to the notice, the declaration and the agreement, or it's protected.
+Hannah (summing up): Contracting out needs notice and the right declaration before the tenant is bound, and the lease must refer to them and the agreement; a MEES breach brings penalties but leaves the lease valid.
+Will: Yes: timing and the lease's reference decide contracting out; MEES means penalties.
+
+## Block 7: Pre-completion, completion and post-completion
+Hannah: Before completion, a contracting-out question. A week after the warning notice, Lena exchanges an agreement for lease, then signs a simple declaration a month before completion. Is she contracted out?
+Will (scenario pause): <think>
+Will: No: Lena was bound at exchange of the agreement, before her declaration. The tempting answer counts from completion.
+Hannah: Yes: the declaration had to precede the agreement for lease.
+Will: Now completion and after. Where the lease is registrable, more than 7 years, the tenant makes an OS1 search with priority against the landlord's registered title.
+Hannah: How much priority does that give?
+Will: 30 working days. There's also a K15 against an unregistered landlord, a company search against a corporate one, and any lender searches.
+Hannah: What if the lease isn't registrable?
+Will: Say 7 years or less, in possession within 3 months. Then only an OS3 search is available, without priority.
+Hannah (summing up): Out of a registered title, a registrable lease, such as one over 7 years, gets an OS1 with 30 working days' priority; a lease that is not registrable gets only an OS3, without priority.
+Will: Yes: on a registered title, registrability decides the search.
+
+## Recap
+Hannah: A last question, on searches. Zara takes a five-year lease, starting at once, out of a registered title. Which search does her solicitor make?
+Will (scenario pause): <think>
+Will: An OS3, without priority, because her lease isn't registrable. The tempting OS1 needs a registrable lease.
+Hannah: Yes: no registrable lease, no priority search.
+Will: Now the quick-fire round.
+Hannah: What's the summary for whether there's a lease?
+Will (quick-fire pause): <think>
+Will: Exclusive possession for a term makes a lease, whatever the label, save in exceptional cases; over 3 years needs a deed to be legal.
+Hannah: What's the summary for term and breaks?
+Will (quick-fire pause): <think>
+Will: A term "from" a date presumptively ends on the anniversary, "from and including" a day earlier; break conditions must be strictly met.
+Hannah: What's the summary for rent review?
+Will (quick-fire pause): <think>
+Will: Voluntary improvements are disregarded only if the clause says so, as it usually does; review time is presumed not of the essence.
+Hannah: What's the summary for the Code?
+Will (quick-fire pause): <think>
+Will: The Code's mandatory requirements bind RICS members and regulated firms; its break conditions are only good practice, so the lease decides.
+Hannah: What's the summary for repair and insurance?
+Will (quick-fire pause): <think>
+Will: Keep in repair means put into repair first, unless a schedule of condition limits it; rent stops after insured damage only under a suspension clause.
+Hannah: What's the summary for exchange?
+Will (quick-fire pause): <think>
+Will: Contracting out needs notice and the right declaration before the tenant is bound, and the lease must refer to them and the agreement; a MEES breach brings penalties but leaves the lease valid.
+Hannah: What's the summary for completion?
+Will (quick-fire pause): <think>
+Will: Out of a registered title, a registrable lease, such as one over 7 years, gets an OS1 with 30 working days' priority; a lease that is not registrable gets only an OS3, without priority.
+Hannah: And what decides most of this workshop's questions?
+Will: Most questions turn on strictness and timing: over 3 years needs a deed to be legal, break conditions are met exactly, and contracting out comes before the tenant is bound; but review time is presumed not of the essence.
